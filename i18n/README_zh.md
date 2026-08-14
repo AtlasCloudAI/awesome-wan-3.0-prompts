@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-64%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-66%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [浏览提示词](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_zh.md#all-prompts) | [提交提示词](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [获取 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 
 | 指标 | 数量 |
 |--------|-------|
-| 提示词总数 | **64** |
-| 分类数 | **11** |
-| 预览视频数 | **64** |
-| 最后更新 | **2026-08-13** |
+| 提示词总数 | **66** |
+| 分类数 | **12** |
+| 预览视频数 | **66** |
+| 最后更新 | **2026-08-14** |
 
 <a id="browse-by-category"></a>
 
@@ -123,6 +123,7 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 - [`商业与产品`](#category-9): **6**
 - [`创意脑洞`](#category-10): **1**
 - [`中式古典与文学意境`](#category-11): **1**
+- [`Twitter Community`](#category-12): **2**
 
 <a id="all-prompts"></a>
 
@@ -1877,6 +1878,50 @@ H1-2026跨境电商月度GMV.xlsx
 根据该王维的百科介绍，我要给一年级的孩子们做一个“谁是王维”的动画视频
 ```
 
+<a id="category-12"></a>
+
+### Twitter Community (2)
+
+### No. 1: 动漫悬崖飞跃云海
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** Atlas Cloud
+- **语言:** `zh`
+- **视频:** [查看](https://video.twimg.com/amplify_video/2088103165594128385/vid/avc1/1080x1920/XrJPeARLeUpm-Sb7.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2088103165594128385/vid/avc1/1080x1920/XrJPeARLeUpm-Sb7.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个用于生成30秒2D动漫视频的提示，描绘了渐变天空、逆光云海以及深度透视下的悬崖飞跃场景。
+
+#### 提示词
+
+```text
+A full 30 seconds of 2D anime: gradient sky, backlit cloud sea, a cliff jump in deep perspective.
+```
+
+### No. 2: 花园转雨滴车窗
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** Atlas Cloud
+- **语言:** `zh`
+- **视频:** [查看](https://video.twimg.com/amplify_video/2087852973053632512/vid/avc1/1080x1920/x8BxF-Bjoj9cLjg8.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2087852973053632512/vid/avc1/1080x1920/x8BxF-Bjoj9cLjg8.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一段30秒的视频片段，带有35毫米胶片质感，从阳光明媚的花园过渡到雨滴落在车窗上的场景。
+
+#### 提示词
+
+```text
+35mm film texture, one 30-second clip that turns over both time and mood: a sunlit garden becoming rain on a car window.
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 精选提示词
@@ -2200,4 +2245,4 @@ npx tsc --noEmit
 
 > 所有提示词仅用于学习、整理和检索。如有内容需要移除，请提交 issue。
 
-> 此 README 为自动生成。 2026-08-13.
+> 此 README 为自动生成。 2026-08-14.

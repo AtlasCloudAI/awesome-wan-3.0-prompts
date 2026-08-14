@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-64%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-66%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [Browse prompts](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_sv.md#all-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **64** |
-| Categories | **11** |
-| Preview Videos | **64** |
-| Last Updated | **2026-08-13** |
+| Total Prompts | **66** |
+| Categories | **12** |
+| Preview Videos | **66** |
+| Last Updated | **2026-08-14** |
 
 <a id="browse-by-category"></a>
 
@@ -123,6 +123,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 - [`Commercial & Product`](#category-9): **6**
 - [`Creative Fun`](#category-10): **1**
 - [`Chinese Classical & Literary`](#category-11): **1**
+- [`Twitter Community`](#category-12): **2**
 
 <a id="all-prompts"></a>
 
@@ -1943,6 +1944,50 @@ Shot 5 [120s-150s]: Animated scene. The friendly narrator waves goodbye. Icons r
 Narrator: "So, Wang Wei was a talented artist who showed us the beauty of nature through his poems and paintings. Goodbye!"
 ```
 
+<a id="category-12"></a>
+
+### Twitter Community (2)
+
+### No. 1: Anime Cliff Jump Over Cloud Sea
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Atlas Cloud
+- **Language:** `sv`
+- **Video:** [View](https://video.twimg.com/amplify_video/2088103165594128385/vid/avc1/1080x1920/XrJPeARLeUpm-Sb7.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2088103165594128385/vid/avc1/1080x1920/XrJPeARLeUpm-Sb7.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+A prompt for generating a 30-second 2D anime video featuring a gradient sky, backlit cloud sea, and a cliff jump in deep perspective.
+
+#### Prompt
+
+```text
+A full 30 seconds of 2D anime: gradient sky, backlit cloud sea, a cliff jump in deep perspective.
+```
+
+### No. 2: Garden To Rain On Car Window
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Atlas Cloud
+- **Language:** `sv`
+- **Video:** [View](https://video.twimg.com/amplify_video/2087852973053632512/vid/avc1/1080x1920/x8BxF-Bjoj9cLjg8.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2087852973053632512/vid/avc1/1080x1920/x8BxF-Bjoj9cLjg8.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+A 30-second video clip with 35mm film texture transitioning from a sunlit garden to rain on a car window.
+
+#### Prompt
+
+```text
+35mm film texture, one 30-second clip that turns over both time and mood: a sunlit garden becoming rain on a car window.
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 Featured Prompts
@@ -2279,4 +2324,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-08-13.
+> This README is auto-generated. 2026-08-14.

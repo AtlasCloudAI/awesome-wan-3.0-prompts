@@ -1066,5 +1066,53 @@
     "source_link": "https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9",
     "language": "en",
     "featured": false
+  },
+  {
+    "id": "x_2088104360802975858",
+    "sort_order": 65,
+    "title": "Salto do Penhasco sobre o Mar de Nuvens (Anime)",
+    "description": "Um prompt para gerar um vídeo de anime 2D de 30 segundos, apresentando um céu gradiente, um mar de nuvens contra a luz e um salto de um penhasco em perspectiva profunda.",
+    "prompt": "A full 30 seconds of 2D anime: gradient sky, backlit cloud sea, a cliff jump in deep perspective.",
+    "category": "Twitter Community",
+    "video_url": "https://video.twimg.com/amplify_video/2088103165594128385/vid/avc1/1080x1920/XrJPeARLeUpm-Sb7.mp4",
+    "author_name": "Atlas Cloud",
+    "source_platform": "x",
+    "source_link": "https://x.com/atlas_cloud_ai/status/2088104360802975858",
+    "language": "pt",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088104360802975858",
+      "x_author_handle": "atlas_cloud_ai",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2088104360802975858.mp4"
+    }
+  },
+  {
+    "id": "x_2087855611505717477",
+    "sort_order": 67,
+    "title": "Do Jardim à Chuva na Janela do Carro",
+    "description": "Um clipe de vídeo de 30 segundos com textura de filme 35mm, transicionando de um jardim ensolarado para chuva caindo na janela de um carro.",
+    "prompt": "35mm film texture, one 30-second clip that turns over both time and mood: a sunlit garden becoming rain on a car window.",
+    "category": "Twitter Community",
+    "video_url": "https://video.twimg.com/amplify_video/2087852973053632512/vid/avc1/1080x1920/x8BxF-Bjoj9cLjg8.mp4",
+    "author_name": "Atlas Cloud",
+    "source_platform": "x",
+    "source_link": "https://x.com/atlas_cloud_ai/status/2087855611505717477",
+    "language": "pt",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2087855611505717477",
+      "x_author_handle": "atlas_cloud_ai",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2087855611505717477.mp4"
+    }
   }
 ]
