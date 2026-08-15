@@ -1114,5 +1114,49 @@
       "images": [],
       "video": "media/wan-3.0/x_2087855611505717477.mp4"
     }
+  },
+  {
+    "id": "x_2088448924210098446",
+    "sort_order": 68,
+    "title": "Monde 3D avec Ressources et Cartes Modifiables",
+    "description": "Un prompt pour générer un monde 3D où les objets sont des ressources séparées et modifiables, dotées de cartes de profondeur et de normales.",
+    "prompt": "Prompt a 3D world and every tree, house, cart, and lamp post comes out as its own editable asset, plus a depth map, a normal map, and an instance",
+    "category": "Twitter Community",
+    "video_url": "",
+    "author_name": "Daniel Zambrini",
+    "source_platform": "x",
+    "source_link": "https://x.com/DanielZambrini/status/2088448924210098446",
+    "language": "fr",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088448924210098446",
+      "x_author_handle": "DanielZambrini",
+      "confidence": "low",
+      "needs_preview": true
+    }
+  },
+  {
+    "id": "x_2088167737289998786",
+    "sort_order": 69,
+    "title": "Faisceau vert soulève une vache, un garçon regarde par la fenêtre",
+    "description": "Un prompt vidéo de 30 secondes dans un style peint à l'huile à la main, mettant en scène un faisceau vert soulevant une vache tandis qu'un garçon observe depuis une fenêtre à l'étage.",
+    "prompt": "a green beam lifts a cow while a boy watches from an upstairs window",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2088167737289998786.mp4",
+    "author_name": "AI Video Lab｜AI Filmmaking",
+    "source_platform": "x",
+    "source_link": "https://x.com/AI_VideoLab/status/2088167737289998786",
+    "language": "fr",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088167737289998786",
+      "x_author_handle": "AI_VideoLab",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2088167737289998786.mp4"
+    }
   }
 ]

@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-66%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-68%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [Browse prompts](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_ko.md#all-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **66** |
+| Total Prompts | **68** |
 | Categories | **12** |
-| Preview Videos | **66** |
-| Last Updated | **2026-08-14** |
+| Preview Videos | **67** |
+| Last Updated | **2026-08-15** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 - [`Commercial & Product`](#category-9): **6**
 - [`Creative Fun`](#category-10): **1**
 - [`Chinese Classical & Literary`](#category-11): **1**
-- [`Twitter Community`](#category-12): **2**
+- [`Twitter Community`](#category-12): **4**
 
 <a id="all-prompts"></a>
 
@@ -1946,7 +1946,7 @@ Narrator: "So, Wang Wei was a talented artist who showed us the beauty of nature
 
 <a id="category-12"></a>
 
-### Twitter Community (2)
+### Twitter Community (4)
 
 ### No. 1: Anime Cliff Jump Over Cloud Sea
 
@@ -1986,6 +1986,43 @@ A 30-second video clip with 35mm film texture transitioning from a sunlit garden
 
 ```text
 35mm film texture, one 30-second clip that turns over both time and mood: a sunlit garden becoming rain on a car window.
+```
+
+### No. 3: 편집 가능한 에셋과 맵이 포함된 3D 월드
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Daniel Zambrini
+- **Language:** `ko`
+
+#### Description
+
+객체들이 깊이 맵과 노멀 맵을 갖춘 별도의 편집 가능한 에셋으로 구성된 3D 월드를 생성하는 프롬프트입니다.
+
+#### Prompt
+
+```text
+Prompt a 3D world and every tree, house, cart, and lamp post comes out as its own editable asset, plus a depth map, a normal map, and an instance
+```
+
+### No. 4: 초록색 빔이 소를 들어 올리는 동안 소년이 창문을 바라봄
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** AI Video Lab｜AI Filmmaking
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2088167737289998786.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2088167737289998786.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+손으로 그린 유화 스타일의 30초 영상 프롬프트로, 초록색 빔이 소를 들어 올리는 동안 소년이 위층 창문에서 지켜보는 장면을 담고 있습니다.
+
+#### Prompt
+
+```text
+a green beam lifts a cow while a boy watches from an upstairs window
 ```
 
 <a id="featured-prompts"></a>
@@ -2324,4 +2361,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-08-14.
+> This README is auto-generated. 2026-08-15.

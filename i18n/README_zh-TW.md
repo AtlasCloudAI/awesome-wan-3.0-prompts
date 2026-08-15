@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-66%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-68%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [瀏覽提示詞](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_zh-TW.md#all-prompts) | [提交提示詞](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [取得 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Wan 3.0 是阿里通義萬相影片模型的最新一代。官方創作者手冊
 
 | 指標 | 數量 |
 |--------|-------|
-| 提示詞總數 | **66** |
+| 提示詞總數 | **68** |
 | 分類數 | **12** |
-| 預覽影片數 | **66** |
-| 最後更新 | **2026-08-14** |
+| 預覽影片數 | **67** |
+| 最後更新 | **2026-08-15** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ Wan 3.0 是阿里通義萬相影片模型的最新一代。官方創作者手冊
 - [`商業與產品`](#category-9): **6**
 - [`創意腦洞`](#category-10): **1**
 - [`中式古典與文學意境`](#category-11): **1**
-- [`Twitter Community`](#category-12): **2**
+- [`Twitter Community`](#category-12): **4**
 
 <a id="all-prompts"></a>
 
@@ -1880,7 +1880,7 @@ H1-2026跨境电商月度GMV.xlsx
 
 <a id="category-12"></a>
 
-### Twitter Community (2)
+### Twitter Community (4)
 
 ### No. 1: 動漫懸崖跳躍雲海之上
 
@@ -1920,6 +1920,43 @@ A full 30 seconds of 2D anime: gradient sky, backlit cloud sea, a cliff jump in 
 
 ```text
 35mm film texture, one 30-second clip that turns over both time and mood: a sunlit garden becoming rain on a car window.
+```
+
+### No. 3: 可編輯資產與地圖的3D世界
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Daniel Zambrini
+- **語言:** `zh-TW`
+
+#### 描述
+
+一個用於生成3D世界的提示，其中物件為獨立可編輯的資產，並附有深度圖與法線貼圖。
+
+#### 提示詞
+
+```text
+Prompt a 3D world and every tree, house, cart, and lamp post comes out as its own editable asset, plus a depth map, a normal map, and an instance
+```
+
+### No. 4: 綠光光束抬起牛 男孩從窗戶觀看
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** AI Video Lab｜AI Filmmaking
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2088167737289998786.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2088167737289998786.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個手繪油畫風格的30秒影片提示，描繪一道綠光光束抬起一頭牛，同時一個男孩從樓上的窗戶觀看。
+
+#### 提示詞
+
+```text
+a green beam lifts a cow while a boy watches from an upstairs window
 ```
 
 <a id="featured-prompts"></a>
@@ -2245,4 +2282,4 @@ npx tsc --noEmit
 
 > 所有提示詞僅用於學習、整理與檢索。如有內容需要移除，請提交 issue。
 
-> 此 README 為自動生成。 2026-08-14.
+> 此 README 為自動生成。 2026-08-15.

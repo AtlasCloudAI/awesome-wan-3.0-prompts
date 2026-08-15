@@ -1114,5 +1114,49 @@
       "images": [],
       "video": "media/wan-3.0/x_2087855611505717477.mp4"
     }
+  },
+  {
+    "id": "x_2088448924210098446",
+    "sort_order": 68,
+    "title": "Dunia 3D dengan Aset dan Peta yang Dapat Diedit",
+    "description": "Sebuah perintah untuk menghasilkan dunia 3D di mana objek-objek adalah aset terpisah yang dapat diedit dengan peta kedalaman dan peta normal.",
+    "prompt": "Prompt a 3D world and every tree, house, cart, and lamp post comes out as its own editable asset, plus a depth map, a normal map, and an instance",
+    "category": "Twitter Community",
+    "video_url": "",
+    "author_name": "Daniel Zambrini",
+    "source_platform": "x",
+    "source_link": "https://x.com/DanielZambrini/status/2088448924210098446",
+    "language": "id",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088448924210098446",
+      "x_author_handle": "DanielZambrini",
+      "confidence": "low",
+      "needs_preview": true
+    }
+  },
+  {
+    "id": "x_2088167737289998786",
+    "sort_order": 69,
+    "title": "Sinar hijau mengangkat sapi, anak laki-laki menonton dari jendela",
+    "description": "Sebuah perintah video 30 detik dengan gaya lukisan minyak yang dilukis tangan, menampilkan sinar hijau mengangkat seekor sapi sementara seorang anak laki-laki menonton dari jendela lantai atas.",
+    "prompt": "a green beam lifts a cow while a boy watches from an upstairs window",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2088167737289998786.mp4",
+    "author_name": "AI Video Lab｜AI Filmmaking",
+    "source_platform": "x",
+    "source_link": "https://x.com/AI_VideoLab/status/2088167737289998786",
+    "language": "id",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088167737289998786",
+      "x_author_handle": "AI_VideoLab",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2088167737289998786.mp4"
+    }
   }
 ]

@@ -1114,5 +1114,49 @@
       "images": [],
       "video": "media/wan-3.0/x_2087855611505717477.mp4"
     }
+  },
+  {
+    "id": "x_2088448924210098446",
+    "sort_order": 68,
+    "title": "편집 가능한 에셋과 맵이 포함된 3D 월드",
+    "description": "객체들이 깊이 맵과 노멀 맵을 갖춘 별도의 편집 가능한 에셋으로 구성된 3D 월드를 생성하는 프롬프트입니다.",
+    "prompt": "Prompt a 3D world and every tree, house, cart, and lamp post comes out as its own editable asset, plus a depth map, a normal map, and an instance",
+    "category": "Twitter Community",
+    "video_url": "",
+    "author_name": "Daniel Zambrini",
+    "source_platform": "x",
+    "source_link": "https://x.com/DanielZambrini/status/2088448924210098446",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088448924210098446",
+      "x_author_handle": "DanielZambrini",
+      "confidence": "low",
+      "needs_preview": true
+    }
+  },
+  {
+    "id": "x_2088167737289998786",
+    "sort_order": 69,
+    "title": "초록색 빔이 소를 들어 올리는 동안 소년이 창문을 바라봄",
+    "description": "손으로 그린 유화 스타일의 30초 영상 프롬프트로, 초록색 빔이 소를 들어 올리는 동안 소년이 위층 창문에서 지켜보는 장면을 담고 있습니다.",
+    "prompt": "a green beam lifts a cow while a boy watches from an upstairs window",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2088167737289998786.mp4",
+    "author_name": "AI Video Lab｜AI Filmmaking",
+    "source_platform": "x",
+    "source_link": "https://x.com/AI_VideoLab/status/2088167737289998786",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088167737289998786",
+      "x_author_handle": "AI_VideoLab",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2088167737289998786.mp4"
+    }
   }
 ]

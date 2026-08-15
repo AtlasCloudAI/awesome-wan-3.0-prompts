@@ -1114,5 +1114,49 @@
       "images": [],
       "video": "media/wan-3.0/x_2087855611505717477.mp4"
     }
+  },
+  {
+    "id": "x_2088448924210098446",
+    "sort_order": 68,
+    "title": "可編輯資產與地圖的3D世界",
+    "description": "一個用於生成3D世界的提示，其中物件為獨立可編輯的資產，並附有深度圖與法線貼圖。",
+    "prompt": "Prompt a 3D world and every tree, house, cart, and lamp post comes out as its own editable asset, plus a depth map, a normal map, and an instance",
+    "category": "Twitter Community",
+    "video_url": "",
+    "author_name": "Daniel Zambrini",
+    "source_platform": "x",
+    "source_link": "https://x.com/DanielZambrini/status/2088448924210098446",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088448924210098446",
+      "x_author_handle": "DanielZambrini",
+      "confidence": "low",
+      "needs_preview": true
+    }
+  },
+  {
+    "id": "x_2088167737289998786",
+    "sort_order": 69,
+    "title": "綠光光束抬起牛 男孩從窗戶觀看",
+    "description": "一個手繪油畫風格的30秒影片提示，描繪一道綠光光束抬起一頭牛，同時一個男孩從樓上的窗戶觀看。",
+    "prompt": "a green beam lifts a cow while a boy watches from an upstairs window",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2088167737289998786.mp4",
+    "author_name": "AI Video Lab｜AI Filmmaking",
+    "source_platform": "x",
+    "source_link": "https://x.com/AI_VideoLab/status/2088167737289998786",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088167737289998786",
+      "x_author_handle": "AI_VideoLab",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2088167737289998786.mp4"
+    }
   }
 ]
