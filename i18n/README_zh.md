@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-68%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-69%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [浏览提示词](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_zh.md#all-prompts) | [提交提示词](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [获取 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 
 | 指标 | 数量 |
 |--------|-------|
-| 提示词总数 | **68** |
+| 提示词总数 | **69** |
 | 分类数 | **12** |
 | 预览视频数 | **67** |
-| 最后更新 | **2026-08-15** |
+| 最后更新 | **2026-08-16** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 - [`商业与产品`](#category-9): **6**
 - [`创意脑洞`](#category-10): **1**
 - [`中式古典与文学意境`](#category-11): **1**
-- [`Twitter Community`](#category-12): **4**
+- [`Twitter Community`](#category-12): **5**
 
 <a id="all-prompts"></a>
 
@@ -1880,7 +1880,7 @@ H1-2026跨境电商月度GMV.xlsx
 
 <a id="category-12"></a>
 
-### Twitter Community (4)
+### Twitter Community (5)
 
 ### No. 1: 动漫悬崖飞跃云海
 
@@ -1957,6 +1957,23 @@ Prompt a 3D world and every tree, house, cart, and lamp post comes out as its ow
 
 ```text
 a green beam lifts a cow while a boy watches from an upstairs window
+```
+
+### No. 5: 从参考图创建三个可编辑镜头
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** AI Video Lab｜AI Filmmaking
+- **语言:** `zh`
+
+#### 描述
+
+一个提示，用于将单张参考图像转化为三个不同的镜头（广角、中景、特写），以实现电影叙事。
+
+#### 提示词
+
+```text
+Take one reference image and turn it into three editable shots: Wide → establish the world, Medium → drive the action, Close-up → sell the emotion.
 ```
 
 <a id="featured-prompts"></a>
@@ -2282,4 +2299,4 @@ npx tsc --noEmit
 
 > 所有提示词仅用于学习、整理和检索。如有内容需要移除，请提交 issue。
 
-> 此 README 为自动生成。 2026-08-15.
+> 此 README 为自动生成。 2026-08-16.

@@ -1158,5 +1158,25 @@
       "images": [],
       "video": "media/wan-3.0/x_2088167737289998786.mp4"
     }
+  },
+  {
+    "id": "x_2088538261518193148",
+    "sort_order": 70,
+    "title": "참조 이미지로부터 세 개의 편집 가능한 샷 만들기",
+    "description": "하나의 참조 이미지를 시네마틱 스토리텔링을 위한 세 가지 샷(와이드, 미디엄, 클로즈업)으로 변환하는 프롬프트입니다.",
+    "prompt": "Take one reference image and turn it into three editable shots: Wide → establish the world, Medium → drive the action, Close-up → sell the emotion.",
+    "category": "Twitter Community",
+    "video_url": "",
+    "author_name": "AI Video Lab｜AI Filmmaking",
+    "source_platform": "x",
+    "source_link": "https://x.com/AI_VideoLab/status/2088538261518193148",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088538261518193148",
+      "x_author_handle": "AI_VideoLab",
+      "confidence": "low",
+      "needs_preview": true
+    }
   }
 ]

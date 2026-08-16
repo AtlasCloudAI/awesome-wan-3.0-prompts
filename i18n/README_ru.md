@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-68%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-69%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [Browse prompts](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_ru.md#all-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **68** |
+| Total Prompts | **69** |
 | Categories | **12** |
 | Preview Videos | **67** |
-| Last Updated | **2026-08-15** |
+| Last Updated | **2026-08-16** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 - [`Commercial & Product`](#category-9): **6**
 - [`Creative Fun`](#category-10): **1**
 - [`Chinese Classical & Literary`](#category-11): **1**
-- [`Twitter Community`](#category-12): **4**
+- [`Twitter Community`](#category-12): **5**
 
 <a id="all-prompts"></a>
 
@@ -1946,7 +1946,7 @@ Narrator: "So, Wang Wei was a talented artist who showed us the beauty of nature
 
 <a id="category-12"></a>
 
-### Twitter Community (4)
+### Twitter Community (5)
 
 ### No. 1: Аниме: Прыжок с утеса над облачным морем
 
@@ -2023,6 +2023,23 @@ Prompt a 3D world and every tree, house, cart, and lamp post comes out as its ow
 
 ```text
 a green beam lifts a cow while a boy watches from an upstairs window
+```
+
+### No. 5: Создание трех редактируемых кадров по референсу
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** AI Video Lab｜AI Filmmaking
+- **Language:** `ru`
+
+#### Description
+
+Запрос на преобразование одного референсного изображения в три различных кадра (общий, средний, крупный план) для кинематографического повествования.
+
+#### Prompt
+
+```text
+Take one reference image and turn it into three editable shots: Wide → establish the world, Medium → drive the action, Close-up → sell the emotion.
 ```
 
 <a id="featured-prompts"></a>
@@ -2361,4 +2378,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-08-15.
+> This README is auto-generated. 2026-08-16.

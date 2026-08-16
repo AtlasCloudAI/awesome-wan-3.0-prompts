@@ -1158,5 +1158,25 @@
       "images": [],
       "video": "media/wan-3.0/x_2088167737289998786.mp4"
     }
+  },
+  {
+    "id": "x_2088538261518193148",
+    "sort_order": 70,
+    "title": "Tạo Ba Cảnh Quay Có Thể Chỉnh Sửa Từ Hình Tham Chiếu",
+    "description": "Một gợi ý để biến đổi một hình ảnh tham chiếu duy nhất thành ba cảnh quay riêng biệt (toàn cảnh, trung cảnh, cận cảnh) cho việc kể chuyện điện ảnh.",
+    "prompt": "Take one reference image and turn it into three editable shots: Wide → establish the world, Medium → drive the action, Close-up → sell the emotion.",
+    "category": "Twitter Community",
+    "video_url": "",
+    "author_name": "AI Video Lab｜AI Filmmaking",
+    "source_platform": "x",
+    "source_link": "https://x.com/AI_VideoLab/status/2088538261518193148",
+    "language": "vi",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088538261518193148",
+      "x_author_handle": "AI_VideoLab",
+      "confidence": "low",
+      "needs_preview": true
+    }
   }
 ]
