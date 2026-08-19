@@ -1178,5 +1178,29 @@
       "confidence": "low",
       "needs_preview": true
     }
+  },
+  {
+    "id": "x_2089899857733616124",
+    "sort_order": 71,
+    "title": "30-секундный современный городской чёрный комедийный короткометражный фильм",
+    "description": "Запрос на создание 30-секундного короткометражного фильма в соотношении сторон 9:16, выполненного в кинематографическом стиле современной городской чёрной комедии с профессиональным киноосвещением.",
+    "prompt": "30秒短劇，9:16，電影感，現代都市黑色喜劇風格，電影級光影。",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2089899857733616124.mp4",
+    "author_name": "The Anxious Mind",
+    "source_platform": "x",
+    "source_link": "https://x.com/drjoetw/status/2089899857733616124",
+    "language": "ru",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089899857733616124",
+      "x_author_handle": "drjoetw",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2089899857733616124.mp4"
+    }
   }
 ]

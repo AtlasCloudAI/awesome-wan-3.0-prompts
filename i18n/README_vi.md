@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-69%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-70%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [Browse prompts](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_vi.md#all-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **69** |
+| Total Prompts | **70** |
 | Categories | **12** |
-| Preview Videos | **67** |
-| Last Updated | **2026-08-18** |
+| Preview Videos | **68** |
+| Last Updated | **2026-08-19** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 - [`Commercial & Product`](#category-9): **6**
 - [`Creative Fun`](#category-10): **1**
 - [`Chinese Classical & Literary`](#category-11): **1**
-- [`Twitter Community`](#category-12): **5**
+- [`Twitter Community`](#category-12): **6**
 
 <a id="all-prompts"></a>
 
@@ -1946,7 +1946,7 @@ Narrator: "So, Wang Wei was a talented artist who showed us the beauty of nature
 
 <a id="category-12"></a>
 
-### Twitter Community (5)
+### Twitter Community (6)
 
 ### No. 1: Anime Nhảy Vách Đá Trên Biển Mây
 
@@ -2040,6 +2040,26 @@ Một gợi ý để biến đổi một hình ảnh tham chiếu duy nhất th�
 
 ```text
 Take one reference image and turn it into three editable shots: Wide → establish the world, Medium → drive the action, Close-up → sell the emotion.
+```
+
+### No. 6: Phim ngắn 30 giây hài đen hiện đại đô thị
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** The Anxious Mind
+- **Language:** `vi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2089899857733616124.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2089899857733616124.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Một đề xuất cho một bộ phim ngắn 30 giây với tỷ lệ khung hình 9:16, mang phong cách hài đen hiện đại đô thị mang tính điện ảnh và ánh sáng đạt chuẩn điện ảnh.
+
+#### Prompt
+
+```text
+30秒短劇，9:16，電影感，現代都市黑色喜劇風格，電影級光影。
 ```
 
 <a id="featured-prompts"></a>
@@ -2378,4 +2398,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-08-18.
+> This README is auto-generated. 2026-08-19.

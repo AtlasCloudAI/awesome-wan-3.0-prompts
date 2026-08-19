@@ -1178,5 +1178,29 @@
       "confidence": "low",
       "needs_preview": true
     }
+  },
+  {
+    "id": "x_2089899857733616124",
+    "sort_order": 71,
+    "title": "30-सेकंड का आधुनिक शहरी ब्लैक कॉमेडी लघु फिल्म",
+    "description": "9:16 पहलू अनुपात में एक 30-सेकंड की लघु फिल्म के लिए एक प्रॉम्प्ट, जिसमें सिनेमाई, आधुनिक शहरी ब्लैक कॉमेडी शैली और फिल्म-ग्रेड प्रकाश व्यवस्था है।",
+    "prompt": "30秒短劇，9:16，電影感，現代都市黑色喜劇風格，電影級光影。",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2089899857733616124.mp4",
+    "author_name": "The Anxious Mind",
+    "source_platform": "x",
+    "source_link": "https://x.com/drjoetw/status/2089899857733616124",
+    "language": "hi",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089899857733616124",
+      "x_author_handle": "drjoetw",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2089899857733616124.mp4"
+    }
   }
 ]
