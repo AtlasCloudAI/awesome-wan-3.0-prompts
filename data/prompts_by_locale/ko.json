@@ -1202,5 +1202,53 @@
       "images": [],
       "video": "media/wan-3.0/x_2089899857733616124.mp4"
     }
+  },
+  {
+    "id": "x_2092390606157058552",
+    "sort_order": 72,
+    "title": "애플 키노트 제품 영화 스타일",
+    "description": "애플 키노트 제품 영화 스타일의 사실적인 CGI와 실사가 혼합된 영상을 생성하기 위한 프롬프트입니다.",
+    "prompt": "一、STYLE LOCK\n[STYLE LOCK]\nStyle: Apple keynote-grade product film, photoreal CGI blended with live-action",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2092390606157058552.mp4",
+    "author_name": "岚叔",
+    "source_platform": "x",
+    "source_link": "https://x.com/LufzzLiz/status/2092390606157058552",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2092390606157058552",
+      "x_author_handle": "LufzzLiz",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2092390606157058552.mp4"
+    }
+  },
+  {
+    "id": "x_2092378457657483772",
+    "sort_order": 73,
+    "title": "돌리 파튼 드래그 쇼 트리뷰트",
+    "description": "돌리 파튼을 닮은 사람이 드래그 쇼 트리뷰트를 공연하는 영상을 생성하기 위한 프롬프트입니다.",
+    "prompt": "Dolly Parton look a like singing we miss you dolly and thank you for loving us make it a drag show",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2092378457657483772.mp4",
+    "author_name": "💙Sheri Dee💙",
+    "source_platform": "x",
+    "source_link": "https://x.com/SheriBanks/status/2092378457657483772",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2092378457657483772",
+      "x_author_handle": "SheriBanks",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2092378457657483772.mp4"
+    }
   }
 ]

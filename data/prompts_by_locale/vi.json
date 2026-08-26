@@ -1202,5 +1202,53 @@
       "images": [],
       "video": "media/wan-3.0/x_2089899857733616124.mp4"
     }
+  },
+  {
+    "id": "x_2092390606157058552",
+    "sort_order": 72,
+    "title": "Phong Cách Phim Sản Phẩm Apple Keynote",
+    "description": "Một gợi ý để tạo ra video pha trộn CGI chân thực và quay thực tế theo phong cách phim sản phẩm trong sự kiện Apple Keynote.",
+    "prompt": "一、STYLE LOCK\n[STYLE LOCK]\nStyle: Apple keynote-grade product film, photoreal CGI blended with live-action",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2092390606157058552.mp4",
+    "author_name": "岚叔",
+    "source_platform": "x",
+    "source_link": "https://x.com/LufzzLiz/status/2092390606157058552",
+    "language": "vi",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2092390606157058552",
+      "x_author_handle": "LufzzLiz",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2092390606157058552.mp4"
+    }
+  },
+  {
+    "id": "x_2092378457657483772",
+    "sort_order": 73,
+    "title": "Buổi Biểu Diễn Tôn Vinh Dolly Parton Theo Phong Cách Drag Show",
+    "description": "Một gợi ý để tạo video về một người giống Dolly Parton biểu diễn trong một buổi trình diễn drag show nhằm tôn vinh bà.",
+    "prompt": "Dolly Parton look a like singing we miss you dolly and thank you for loving us make it a drag show",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2092378457657483772.mp4",
+    "author_name": "💙Sheri Dee💙",
+    "source_platform": "x",
+    "source_link": "https://x.com/SheriBanks/status/2092378457657483772",
+    "language": "vi",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2092378457657483772",
+      "x_author_handle": "SheriBanks",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2092378457657483772.mp4"
+    }
   }
 ]

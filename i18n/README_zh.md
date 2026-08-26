@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-70%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-72%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [浏览提示词](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_zh.md#all-prompts) | [提交提示词](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [获取 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 
 | 指标 | 数量 |
 |--------|-------|
-| 提示词总数 | **70** |
+| 提示词总数 | **72** |
 | 分类数 | **12** |
-| 预览视频数 | **68** |
-| 最后更新 | **2026-08-25** |
+| 预览视频数 | **70** |
+| 最后更新 | **2026-08-26** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 - [`商业与产品`](#category-9): **6**
 - [`创意脑洞`](#category-10): **1**
 - [`中式古典与文学意境`](#category-11): **1**
-- [`Twitter Community`](#category-12): **6**
+- [`Twitter Community`](#category-12): **8**
 
 <a id="all-prompts"></a>
 
@@ -1880,7 +1880,7 @@ H1-2026跨境电商月度GMV.xlsx
 
 <a id="category-12"></a>
 
-### Twitter Community (6)
+### Twitter Community (8)
 
 ### No. 1: 动漫悬崖飞跃云海
 
@@ -1994,6 +1994,48 @@ Take one reference image and turn it into three editable shots: Wide → establi
 
 ```text
 30秒短劇，9:16，電影感，現代都市黑色喜劇風格，電影級光影。
+```
+
+### No. 7: 苹果发布会产品影片风格
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** 岚叔
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2092390606157058552.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092390606157058552.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个用于生成具有苹果发布会产品影片风格、融合了照片级真实感CGI与实拍内容的视频提示。
+
+#### 提示词
+
+```text
+一、STYLE LOCK
+[STYLE LOCK]
+Style: Apple keynote-grade product film, photoreal CGI blended with live-action
+```
+
+### No. 8: 多莉·帕顿变装秀致敬表演
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** 💙Sheri Dee💙
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2092378457657483772.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092378457657483772.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个用于生成酷似多莉·帕顿的表演者进行变装秀致敬表演的视频提示。
+
+#### 提示词
+
+```text
+Dolly Parton look a like singing we miss you dolly and thank you for loving us make it a drag show
 ```
 
 <a id="featured-prompts"></a>
@@ -2319,4 +2361,4 @@ npx tsc --noEmit
 
 > 所有提示词仅用于学习、整理和检索。如有内容需要移除，请提交 issue。
 
-> 此 README 为自动生成。 2026-08-25.
+> 此 README 为自动生成。 2026-08-26.

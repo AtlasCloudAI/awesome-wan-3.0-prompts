@@ -1202,5 +1202,53 @@
       "images": [],
       "video": "media/wan-3.0/x_2089899857733616124.mp4"
     }
+  },
+  {
+    "id": "x_2092390606157058552",
+    "sort_order": 72,
+    "title": "苹果发布会产品影片风格",
+    "description": "一个用于生成具有苹果发布会产品影片风格、融合了照片级真实感CGI与实拍内容的视频提示。",
+    "prompt": "一、STYLE LOCK\n[STYLE LOCK]\nStyle: Apple keynote-grade product film, photoreal CGI blended with live-action",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2092390606157058552.mp4",
+    "author_name": "岚叔",
+    "source_platform": "x",
+    "source_link": "https://x.com/LufzzLiz/status/2092390606157058552",
+    "language": "zh",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2092390606157058552",
+      "x_author_handle": "LufzzLiz",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2092390606157058552.mp4"
+    }
+  },
+  {
+    "id": "x_2092378457657483772",
+    "sort_order": 73,
+    "title": "多莉·帕顿变装秀致敬表演",
+    "description": "一个用于生成酷似多莉·帕顿的表演者进行变装秀致敬表演的视频提示。",
+    "prompt": "Dolly Parton look a like singing we miss you dolly and thank you for loving us make it a drag show",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2092378457657483772.mp4",
+    "author_name": "💙Sheri Dee💙",
+    "source_platform": "x",
+    "source_link": "https://x.com/SheriBanks/status/2092378457657483772",
+    "language": "zh",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2092378457657483772",
+      "x_author_handle": "SheriBanks",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2092378457657483772.mp4"
+    }
   }
 ]

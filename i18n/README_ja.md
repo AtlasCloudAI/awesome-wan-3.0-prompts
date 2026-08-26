@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-70%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-72%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [Browse prompts](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_ja.md#all-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **70** |
+| Total Prompts | **72** |
 | Categories | **12** |
-| Preview Videos | **68** |
-| Last Updated | **2026-08-25** |
+| Preview Videos | **70** |
+| Last Updated | **2026-08-26** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 - [`Commercial & Product`](#category-9): **6**
 - [`Creative Fun`](#category-10): **1**
 - [`Chinese Classical & Literary`](#category-11): **1**
-- [`Twitter Community`](#category-12): **6**
+- [`Twitter Community`](#category-12): **8**
 
 <a id="all-prompts"></a>
 
@@ -1946,7 +1946,7 @@ Narrator: "So, Wang Wei was a talented artist who showed us the beauty of nature
 
 <a id="category-12"></a>
 
-### Twitter Community (6)
+### Twitter Community (8)
 
 ### No. 1: Anime Cliff Jump Over Cloud Sea
 
@@ -2060,6 +2060,48 @@ Take one reference image and turn it into three editable shots: Wide → establi
 
 ```text
 30秒短劇，9:16，電影感，現代都市黑色喜劇風格，電影級光影。
+```
+
+### No. 7: Apple キーノート製品フィルムスタイル
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** 岚叔
+- **Language:** `ja`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2092390606157058552.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092390606157058552.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Apple キーノートの製品紹介フィルムのような、フォトリアルなCGIと実写を融合させた動画を生成するためのプロンプトです。
+
+#### Prompt
+
+```text
+一、STYLE LOCK
+[STYLE LOCK]
+Style: Apple keynote-grade product film, photoreal CGI blended with live-action
+```
+
+### No. 8: ドリー・パートン ドラァグショートリビュート
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** 💙Sheri Dee💙
+- **Language:** `ja`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2092378457657483772.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092378457657483772.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+ドリー・パートンに似た人物がドラァグショーのトリビュートを披露する動画を生成するためのプロンプトです。
+
+#### Prompt
+
+```text
+Dolly Parton look a like singing we miss you dolly and thank you for loving us make it a drag show
 ```
 
 <a id="featured-prompts"></a>
@@ -2398,4 +2440,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-08-25.
+> This README is auto-generated. 2026-08-26.

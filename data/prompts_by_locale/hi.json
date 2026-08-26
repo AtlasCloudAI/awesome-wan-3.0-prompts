@@ -1202,5 +1202,53 @@
       "images": [],
       "video": "media/wan-3.0/x_2089899857733616124.mp4"
     }
+  },
+  {
+    "id": "x_2092390606157058552",
+    "sort_order": 72,
+    "title": "Apple Keynote उत्पाद फिल्म शैली",
+    "description": "Apple की keynote उत्पाद फिल्म की शैली में एक फोटोरियलिस्टिक CGI और लाइव-एक्शन मिश्रित वीडियो बनाने के लिए एक प्रॉम्प्ट।",
+    "prompt": "一、STYLE LOCK\n[STYLE LOCK]\nStyle: Apple keynote-grade product film, photoreal CGI blended with live-action",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2092390606157058552.mp4",
+    "author_name": "岚叔",
+    "source_platform": "x",
+    "source_link": "https://x.com/LufzzLiz/status/2092390606157058552",
+    "language": "hi",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2092390606157058552",
+      "x_author_handle": "LufzzLiz",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2092390606157058552.mp4"
+    }
+  },
+  {
+    "id": "x_2092378457657483772",
+    "sort_order": 73,
+    "title": "Dolly Parton ड्रैग शो श्रद्धांजलि",
+    "description": "Dolly Parton की तरह दिखने वाले कलाकार द्वारा ड्रैग शो श्रद्धांजलि प्रस्तुत करते हुए एक वीडियो बनाने के लिए एक प्रॉम्प्ट।",
+    "prompt": "Dolly Parton look a like singing we miss you dolly and thank you for loving us make it a drag show",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2092378457657483772.mp4",
+    "author_name": "💙Sheri Dee💙",
+    "source_platform": "x",
+    "source_link": "https://x.com/SheriBanks/status/2092378457657483772",
+    "language": "hi",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2092378457657483772",
+      "x_author_handle": "SheriBanks",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2092378457657483772.mp4"
+    }
   }
 ]
