@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-72%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-75%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [Browse prompts](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_hi.md#all-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **72** |
+| Total Prompts | **75** |
 | Categories | **12** |
-| Preview Videos | **70** |
-| Last Updated | **2026-08-26** |
+| Preview Videos | **73** |
+| Last Updated | **2026-08-27** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 - [`Commercial & Product`](#category-9): **6**
 - [`Creative Fun`](#category-10): **1**
 - [`Chinese Classical & Literary`](#category-11): **1**
-- [`Twitter Community`](#category-12): **8**
+- [`Twitter Community`](#category-12): **11**
 
 <a id="all-prompts"></a>
 
@@ -1946,7 +1946,7 @@ Narrator: "So, Wang Wei was a talented artist who showed us the beauty of nature
 
 <a id="category-12"></a>
 
-### Twitter Community (8)
+### Twitter Community (11)
 
 ### No. 1: Anime Cliff Jump Over Cloud Sea
 
@@ -2102,6 +2102,66 @@ Dolly Parton की तरह दिखने वाले कलाकार �
 
 ```text
 Dolly Parton look a like singing we miss you dolly and thank you for loving us make it a drag show
+```
+
+### No. 9: Mystical Abyssal Meadow Single Take
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** mini singh
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2092777113149747205.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092777113149747205.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+A prompt for a continuous 30-second video of a photorealistic, biologically impossible deep-sea meadow.
+
+#### Prompt
+
+```text
+A single unbroken 30-second take, 16:9, mystical abyssal meadow, photoreal textures mixed with impossible biology, ultra-detailed, no cuts. Global look: a silent basin of black volcanic sand and still, clear water. No sunlight from the surface. No ordinary fish, no sharks, no
+```
+
+### No. 10: Cinematic Medium Shot of Averted Gaze
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** 𝐙𝐞𝐧𝐠 💜
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2092765776394518556.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092765776394518556.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+A prompt for a cinematic video shot of a woman with averted gaze, wearing a flowing silk gown.
+
+#### Prompt
+
+```text
+A cinematic medium shot continuing from the reference frame, featuring the woman maintaining her gaze completely averted downward and away from the lens throughout the shot. The soft silk gown gently ripples and flows with natural physics as she breathes subtly
+```
+
+### No. 11: Glass Heels on Black Water with Flowers
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Talinka
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2092658854282596609.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092658854282596609.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+A video prompt describing a person walking on water with glass heels, leaving a trail of flowers.
+
+#### Prompt
+
+```text
+Walking on the impossible. Glass heels, black water, and flowers born from every step.
 ```
 
 <a id="featured-prompts"></a>
@@ -2440,4 +2500,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-08-26.
+> This README is auto-generated. 2026-08-27.

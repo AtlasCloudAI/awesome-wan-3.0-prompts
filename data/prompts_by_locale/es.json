@@ -1250,5 +1250,77 @@
       "images": [],
       "video": "media/wan-3.0/x_2092378457657483772.mp4"
     }
+  },
+  {
+    "id": "x_2092777113149747205",
+    "sort_order": 82,
+    "title": "Mystical Abyssal Meadow Single Take",
+    "description": "A prompt for a continuous 30-second video of a photorealistic, biologically impossible deep-sea meadow.",
+    "prompt": "A single unbroken 30-second take, 16:9, mystical abyssal meadow, photoreal textures mixed with impossible biology, ultra-detailed, no cuts. Global look: a silent basin of black volcanic sand and still, clear water. No sunlight from the surface. No ordinary fish, no sharks, no",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2092777113149747205.mp4",
+    "author_name": "mini singh",
+    "source_platform": "x",
+    "source_link": "https://x.com/KaminiKamini222/status/2092777113149747205",
+    "language": "es",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2092777113149747205",
+      "x_author_handle": "KaminiKamini222",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2092777113149747205.mp4"
+    }
+  },
+  {
+    "id": "x_2092765776394518556",
+    "sort_order": 85,
+    "title": "Cinematic Medium Shot of Averted Gaze",
+    "description": "A prompt for a cinematic video shot of a woman with averted gaze, wearing a flowing silk gown.",
+    "prompt": "A cinematic medium shot continuing from the reference frame, featuring the woman maintaining her gaze completely averted downward and away from the lens throughout the shot. The soft silk gown gently ripples and flows with natural physics as she breathes subtly",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2092765776394518556.mp4",
+    "author_name": "𝐙𝐞𝐧𝐠 💜",
+    "source_platform": "x",
+    "source_link": "https://x.com/zeng_wt/status/2092765776394518556",
+    "language": "es",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2092765776394518556",
+      "x_author_handle": "zeng_wt",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2092765776394518556.mp4"
+    }
+  },
+  {
+    "id": "x_2092658854282596609",
+    "sort_order": 88,
+    "title": "Glass Heels on Black Water with Flowers",
+    "description": "A video prompt describing a person walking on water with glass heels, leaving a trail of flowers.",
+    "prompt": "Walking on the impossible. Glass heels, black water, and flowers born from every step.",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2092658854282596609.mp4",
+    "author_name": "Talinka",
+    "source_platform": "x",
+    "source_link": "https://x.com/talinkacreator/status/2092658854282596609",
+    "language": "es",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2092658854282596609",
+      "x_author_handle": "talinkacreator",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2092658854282596609.mp4"
+    }
   }
 ]
