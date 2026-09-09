@@ -103,27 +103,26 @@ Every prompt record keeps its category, source platform, author, source link, in
 | Metric | Count |
 |--------|-------|
 | Total Prompts | **75** |
-| Categories | **12** |
+| Categories | **11** |
 | Preview Videos | **73** |
-| Last Updated | **2026-09-08** |
+| Last Updated | **2026-09-09** |
 
 <a id="browse-by-category"></a>
 
 ## 🏷️ Browse by Category
 
 
-- [`Character Performance`](#category-1): **6**
-- [`Cinematic Lighting & Color`](#category-2): **3**
-- [`Camera Movement & One-Take`](#category-3): **5**
-- [`Stylized & Non-Real`](#category-4): **10**
+- [`Character Performance`](#category-1): **7**
+- [`Cinematic Lighting & Color`](#category-2): **5**
+- [`Camera Movement & One-Take`](#category-3): **6**
+- [`Stylized & Non-Real`](#category-4): **13**
 - [`Multi-Shot Storytelling`](#category-5): **11**
-- [`Reference-Driven Generation`](#category-6): **10**
+- [`Reference-Driven Generation`](#category-6): **13**
 - [`Audio-Synced Dialogue`](#category-7): **3**
 - [`VFX & Transitions`](#category-8): **8**
-- [`Commercial & Product`](#category-9): **6**
+- [`Commercial & Product`](#category-9): **7**
 - [`Creative Fun`](#category-10): **1**
 - [`Chinese Classical & Literary`](#category-11): **1**
-- [`Twitter Community`](#category-12): **11**
 
 <a id="all-prompts"></a>
 
@@ -132,7 +131,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 <a id="category-1"></a>
 
-### Character Performance (6)
+### Character Performance (7)
 
 ### No. 1: Graduation Day Worry
 
@@ -273,9 +272,29 @@ The clip shows a man picking up a guitar and beginning to play a piece of music,
 Reshape the plot of @Video1 so that the man directly picks up the guitar and starts playing a piece of music.
 ```
 
+### No. 7: Трибьют-шоу в стиле Долли Партон
+
+- **Category:** `Character Performance`
+- **Source:** `x`
+- **Author:** 💙Sheri Dee💙
+- **Language:** `ru`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2092378457657483772.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092378457657483772.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Промпт для генерации видео с двойником Долли Партон, исполняющим трибьют в стиле драг-шоу.
+
+#### Prompt
+
+```text
+Dolly Parton look a like singing we miss you dolly and thank you for loving us make it a drag show
+```
+
 <a id="category-2"></a>
 
-### Cinematic Lighting & Color (3)
+### Cinematic Lighting & Color (5)
 
 ### No. 1: Desperate Hospital Chase In Cold Green Tint
 
@@ -363,9 +382,49 @@ The clip shows a man's face evenly lit with soft, natural light, eliminating har
 Edit the video. For Video 1, brighten the overall lighting, adopt the soft three-point lighting characteristic of American TV dramas, eliminate the hard shadow on the right side of the man's face, ensure the facial features are evenly illuminated, and make the skin tone appear natural and translucent. Synchronously enhance the light perception of the white tiled wall and window in the background, maintaining a unified overall tonal range of the image, while keeping the man's actions and the video content unchanged.
 ```
 
+### No. 4: Сад переходит в дождь на окне автомобиля
+
+- **Category:** `Cinematic Lighting & Color`
+- **Source:** `x`
+- **Author:** Atlas Cloud
+- **Language:** `ru`
+- **Video:** [View](https://video.twimg.com/amplify_video/2087852973053632512/vid/avc1/1080x1920/x8BxF-Bjoj9cLjg8.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2087852973053632512/vid/avc1/1080x1920/x8BxF-Bjoj9cLjg8.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+30-секундный видеоклип с текстурой 35-мм пленки, плавно переходящий от солнечного сада к каплям дождя на автомобильном стекле.
+
+#### Prompt
+
+```text
+35mm film texture, one 30-second clip that turns over both time and mood: a sunlit garden becoming rain on a car window.
+```
+
+### No. 5: 30-секундный современный городской чёрный комедийный короткометражный фильм
+
+- **Category:** `Cinematic Lighting & Color`
+- **Source:** `x`
+- **Author:** The Anxious Mind
+- **Language:** `ru`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2089899857733616124.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2089899857733616124.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Запрос на создание 30-секундного короткометражного фильма в соотношении сторон 9:16, выполненного в кинематографическом стиле современной городской чёрной комедии с профессиональным киноосвещением.
+
+#### Prompt
+
+```text
+30秒短劇，9:16，電影感，現代都市黑色喜劇風格，電影級光影。
+```
+
 <a id="category-3"></a>
 
-### Camera Movement & One-Take (5)
+### Camera Movement & One-Take (6)
 
 ### No. 1: One-Take Actor's Emotional Rollercoaster In A Studio
 
@@ -498,9 +557,29 @@ She walks barefoot slowly on the lake surface, each step causing a circle of gol
 She stops walking, glances back towards the camera, the camera slowly pushes in to a medium close-up: morning light falls on her face, the lake water ribbons gently flutter beside her, a few glowing water droplets fall from her hair, turning into fine light points in the air. The voiceover connects with the second half of the line: "Dan zhuang nong mo, zong xiang yi." She smiles faintly, behind her are Leifeng Pagoda in the morning light and the hazy Three Pools Mirroring the Moon. In the final second, the frame completely freezes on her glance-back close-up, freezing into a perfect movie poster composition.
 ```
 
+### No. 6: Mystical Abyssal Meadow Single Take
+
+- **Category:** `Camera Movement & One-Take`
+- **Source:** `x`
+- **Author:** mini singh
+- **Language:** `ru`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2092777113149747205.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092777113149747205.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+A prompt for a continuous 30-second video of a photorealistic, biologically impossible deep-sea meadow.
+
+#### Prompt
+
+```text
+A single unbroken 30-second take, 16:9, mystical abyssal meadow, photoreal textures mixed with impossible biology, ultra-detailed, no cuts. Global look: a silent basin of black volcanic sand and still, clear water. No sunlight from the surface. No ordinary fish, no sharks, no
+```
+
 <a id="category-4"></a>
 
-### Stylized & Non-Real (10)
+### Stylized & Non-Real (13)
 
 ### No. 1: Biomechanical Soldier In Post-Apocalyptic Battle
 
@@ -890,6 +969,66 @@ Text (optional): Ink-wash style text appears below the scene: "The Jianghu, mere
 Style Note: The entire process maintains the high-contrast black-and-white, ink-wash painting style of `image_0.png`. The movements must have a brushstroke feel, the speed must be fast, and the details must be sufficient (ink drops, sparks, ink trace cracks).
 ```
 
+### No. 11: Аниме: Прыжок с утеса над облачным морем
+
+- **Category:** `Stylized & Non-Real`
+- **Source:** `x`
+- **Author:** Atlas Cloud
+- **Language:** `ru`
+- **Video:** [View](https://video.twimg.com/amplify_video/2088103165594128385/vid/avc1/1080x1920/XrJPeARLeUpm-Sb7.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2088103165594128385/vid/avc1/1080x1920/XrJPeARLeUpm-Sb7.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Промпт для создания 30-секундного 2D аниме-видео с градиентным небом, подсвеченным облачным морем и прыжком с утеса в глубокой перспективе.
+
+#### Prompt
+
+```text
+A full 30 seconds of 2D anime: gradient sky, backlit cloud sea, a cliff jump in deep perspective.
+```
+
+### No. 12: Зелёный луч поднимает корову, мальчик смотрит из окна
+
+- **Category:** `Stylized & Non-Real`
+- **Source:** `x`
+- **Author:** AI Video Lab｜AI Filmmaking
+- **Language:** `ru`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2088167737289998786.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2088167737289998786.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Промпт для 30-секундного видео в стиле ручной масляной живописи, изображающий, как зелёный луч поднимает корову, а мальчик наблюдает за этим из окна наверху.
+
+#### Prompt
+
+```text
+a green beam lifts a cow while a boy watches from an upstairs window
+```
+
+### No. 13: Glass Heels on Black Water with Flowers
+
+- **Category:** `Stylized & Non-Real`
+- **Source:** `x`
+- **Author:** Talinka
+- **Language:** `ru`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2092658854282596609.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092658854282596609.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+A video prompt describing a person walking on water with glass heels, leaving a trail of flowers.
+
+#### Prompt
+
+```text
+Walking on the impossible. Glass heels, black water, and flowers born from every step.
+```
+
 <a id="category-5"></a>
 
 ### Multi-Shot Storytelling (11)
@@ -1223,7 +1362,7 @@ Extreme close-up on the face, the woman slowly closes her eyes by the car window
 
 <a id="category-6"></a>
 
-### Reference-Driven Generation (10)
+### Reference-Driven Generation (13)
 
 ### No. 1: Static Frame Chinese Hair Ornament Showcase
 
@@ -1447,6 +1586,60 @@ A man and a woman in a video have their hats and the man's shirt digitally repla
 
 ```text
 Edit the video. The woman in Video 1 wears the hat from Image 1, naturally fitting the head shape. The man in Video 1 wears the hat from Image 2, naturally fitting the head shape. The man's reddish-brown shirt is replaced with the blue washed loose denim shirt from Image 3, with the collar open and sleeves rolled up to the forearms. The actions, clothing, and the rest of the picture of the two remain unchanged.
+```
+
+### No. 11: 3D мир с редактируемыми ассетами и картами
+
+- **Category:** `Reference-Driven Generation`
+- **Source:** `x`
+- **Author:** Daniel Zambrini
+- **Language:** `ru`
+
+#### Description
+
+Промпт для генерации 3D мира, в котором объекты являются отдельными редактируемыми ассетами с картами глубины и нормалей.
+
+#### Prompt
+
+```text
+Prompt a 3D world and every tree, house, cart, and lamp post comes out as its own editable asset, plus a depth map, a normal map, and an instance
+```
+
+### No. 12: Создание трех редактируемых кадров по референсу
+
+- **Category:** `Reference-Driven Generation`
+- **Source:** `x`
+- **Author:** AI Video Lab｜AI Filmmaking
+- **Language:** `ru`
+
+#### Description
+
+Запрос на преобразование одного референсного изображения в три различных кадра (общий, средний, крупный план) для кинематографического повествования.
+
+#### Prompt
+
+```text
+Take one reference image and turn it into three editable shots: Wide → establish the world, Medium → drive the action, Close-up → sell the emotion.
+```
+
+### No. 13: Cinematic Medium Shot of Averted Gaze
+
+- **Category:** `Reference-Driven Generation`
+- **Source:** `x`
+- **Author:** 𝐙𝐞𝐧𝐠 💜
+- **Language:** `ru`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2092765776394518556.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092765776394518556.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+A prompt for a cinematic video shot of a woman with averted gaze, wearing a flowing silk gown.
+
+#### Prompt
+
+```text
+A cinematic medium shot continuing from the reference frame, featuring the woman maintaining her gaze completely averted downward and away from the lens throughout the shot. The soft silk gown gently ripples and flows with natural physics as she breathes subtly
 ```
 
 <a id="category-7"></a>
@@ -1723,7 +1916,7 @@ Edit the video. In Video 1, swap the positions of the man in the suit and the os
 
 <a id="category-9"></a>
 
-### Commercial & Product (6)
+### Commercial & Product (7)
 
 ### No. 1: Material Design Product Launch With Paper Craft
 
@@ -1865,6 +2058,28 @@ H1-2026 Cross-border E-commerce Monthly GMV.xlsx
 Shot 1: Wide shot, centered composition, pure white background, soft light, minimalist business style, visual reference @Image1's clean white background + soft color blocks. Pure white screen expands from the center, countless golden light particles converge from the edges of the screen towards the center, particles collide and sparkle then condense into the title text 'H1 2026 · Wan', the text surface has flowing data light effects, edges have faint light particles continuously floating and dispersing, overall cool and premium. After a brief pause, the title dissolves into particles and disappears, simultaneously two sets of large dark gray numbers slide in below—left is the value from cell B7 row 7 $1,580 (January GMV), right is the value from cell G7 row 7 $3,460 (June GMV), connected by a light gray arrow in the middle, below the arrow floats light gray small text 'Monthly GMV Growth'. A coral-colored rounded tag pops up at the bottom, showing the value from cell H8 row 8 +45.7% (H1 overall growth rate), accompanied by a crisp 'ding' sound when popping up. The voiceover says brightly and confidently: 'In the first half of 2026, monthly GMV grew from 15.8 to 34.6 million dollars.' BGM is clearly audible from the first second of the shot, light rhythm runs through, color blocks sliding in have a slight 'whoosh' sound. At the end of the shot, the color blocks slide smoothly to both sides, revealing the next scene.
 ```
 
+### No. 7: Стиль продуктового ролика Apple Keynote
+
+- **Category:** `Commercial & Product`
+- **Source:** `x`
+- **Author:** 岚叔
+- **Language:** `ru`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2092390606157058552.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092390606157058552.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Промпт для создания фотореалистичного видео, сочетающего CGI и натурные съёмки, в стиле продуктового фильма с презентации Apple Keynote.
+
+#### Prompt
+
+```text
+一、STYLE LOCK
+[STYLE LOCK]
+Style: Apple keynote-grade product film, photoreal CGI blended with live-action
+```
+
 <a id="category-10"></a>
 
 ### Creative Fun (1)
@@ -1942,226 +2157,6 @@ Narrator: "He used words to paint pictures in people's minds. That's what makes 
 
 Shot 5 [120s-150s]: Animated scene. The friendly narrator waves goodbye. Icons representing poetry, painting, and music float around Wang Wei's cartoon figure. @Image5: The narrator and Wang Wei figure on screen with icons.
 Narrator: "So, Wang Wei was a talented artist who showed us the beauty of nature through his poems and paintings. Goodbye!"
-```
-
-<a id="category-12"></a>
-
-### Twitter Community (11)
-
-### No. 1: Аниме: Прыжок с утеса над облачным морем
-
-- **Category:** `Twitter Community`
-- **Source:** `x`
-- **Author:** Atlas Cloud
-- **Language:** `ru`
-- **Video:** [View](https://video.twimg.com/amplify_video/2088103165594128385/vid/avc1/1080x1920/XrJPeARLeUpm-Sb7.mp4)
-
-<video src="https://video.twimg.com/amplify_video/2088103165594128385/vid/avc1/1080x1920/XrJPeARLeUpm-Sb7.mp4" controls muted playsinline width="720"></video>
-
-#### Description
-
-Промпт для создания 30-секундного 2D аниме-видео с градиентным небом, подсвеченным облачным морем и прыжком с утеса в глубокой перспективе.
-
-#### Prompt
-
-```text
-A full 30 seconds of 2D anime: gradient sky, backlit cloud sea, a cliff jump in deep perspective.
-```
-
-### No. 2: Сад переходит в дождь на окне автомобиля
-
-- **Category:** `Twitter Community`
-- **Source:** `x`
-- **Author:** Atlas Cloud
-- **Language:** `ru`
-- **Video:** [View](https://video.twimg.com/amplify_video/2087852973053632512/vid/avc1/1080x1920/x8BxF-Bjoj9cLjg8.mp4)
-
-<video src="https://video.twimg.com/amplify_video/2087852973053632512/vid/avc1/1080x1920/x8BxF-Bjoj9cLjg8.mp4" controls muted playsinline width="720"></video>
-
-#### Description
-
-30-секундный видеоклип с текстурой 35-мм пленки, плавно переходящий от солнечного сада к каплям дождя на автомобильном стекле.
-
-#### Prompt
-
-```text
-35mm film texture, one 30-second clip that turns over both time and mood: a sunlit garden becoming rain on a car window.
-```
-
-### No. 3: 3D мир с редактируемыми ассетами и картами
-
-- **Category:** `Twitter Community`
-- **Source:** `x`
-- **Author:** Daniel Zambrini
-- **Language:** `ru`
-
-#### Description
-
-Промпт для генерации 3D мира, в котором объекты являются отдельными редактируемыми ассетами с картами глубины и нормалей.
-
-#### Prompt
-
-```text
-Prompt a 3D world and every tree, house, cart, and lamp post comes out as its own editable asset, plus a depth map, a normal map, and an instance
-```
-
-### No. 4: Зелёный луч поднимает корову, мальчик смотрит из окна
-
-- **Category:** `Twitter Community`
-- **Source:** `x`
-- **Author:** AI Video Lab｜AI Filmmaking
-- **Language:** `ru`
-- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2088167737289998786.mp4)
-
-<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2088167737289998786.mp4" controls muted playsinline width="720"></video>
-
-#### Description
-
-Промпт для 30-секундного видео в стиле ручной масляной живописи, изображающий, как зелёный луч поднимает корову, а мальчик наблюдает за этим из окна наверху.
-
-#### Prompt
-
-```text
-a green beam lifts a cow while a boy watches from an upstairs window
-```
-
-### No. 5: Создание трех редактируемых кадров по референсу
-
-- **Category:** `Twitter Community`
-- **Source:** `x`
-- **Author:** AI Video Lab｜AI Filmmaking
-- **Language:** `ru`
-
-#### Description
-
-Запрос на преобразование одного референсного изображения в три различных кадра (общий, средний, крупный план) для кинематографического повествования.
-
-#### Prompt
-
-```text
-Take one reference image and turn it into three editable shots: Wide → establish the world, Medium → drive the action, Close-up → sell the emotion.
-```
-
-### No. 6: 30-секундный современный городской чёрный комедийный короткометражный фильм
-
-- **Category:** `Twitter Community`
-- **Source:** `x`
-- **Author:** The Anxious Mind
-- **Language:** `ru`
-- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2089899857733616124.mp4)
-
-<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2089899857733616124.mp4" controls muted playsinline width="720"></video>
-
-#### Description
-
-Запрос на создание 30-секундного короткометражного фильма в соотношении сторон 9:16, выполненного в кинематографическом стиле современной городской чёрной комедии с профессиональным киноосвещением.
-
-#### Prompt
-
-```text
-30秒短劇，9:16，電影感，現代都市黑色喜劇風格，電影級光影。
-```
-
-### No. 7: Стиль продуктового ролика Apple Keynote
-
-- **Category:** `Twitter Community`
-- **Source:** `x`
-- **Author:** 岚叔
-- **Language:** `ru`
-- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2092390606157058552.mp4)
-
-<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092390606157058552.mp4" controls muted playsinline width="720"></video>
-
-#### Description
-
-Промпт для создания фотореалистичного видео, сочетающего CGI и натурные съёмки, в стиле продуктового фильма с презентации Apple Keynote.
-
-#### Prompt
-
-```text
-一、STYLE LOCK
-[STYLE LOCK]
-Style: Apple keynote-grade product film, photoreal CGI blended with live-action
-```
-
-### No. 8: Трибьют-шоу в стиле Долли Партон
-
-- **Category:** `Twitter Community`
-- **Source:** `x`
-- **Author:** 💙Sheri Dee💙
-- **Language:** `ru`
-- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2092378457657483772.mp4)
-
-<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092378457657483772.mp4" controls muted playsinline width="720"></video>
-
-#### Description
-
-Промпт для генерации видео с двойником Долли Партон, исполняющим трибьют в стиле драг-шоу.
-
-#### Prompt
-
-```text
-Dolly Parton look a like singing we miss you dolly and thank you for loving us make it a drag show
-```
-
-### No. 9: Mystical Abyssal Meadow Single Take
-
-- **Category:** `Twitter Community`
-- **Source:** `x`
-- **Author:** mini singh
-- **Language:** `ru`
-- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2092777113149747205.mp4)
-
-<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092777113149747205.mp4" controls muted playsinline width="720"></video>
-
-#### Description
-
-A prompt for a continuous 30-second video of a photorealistic, biologically impossible deep-sea meadow.
-
-#### Prompt
-
-```text
-A single unbroken 30-second take, 16:9, mystical abyssal meadow, photoreal textures mixed with impossible biology, ultra-detailed, no cuts. Global look: a silent basin of black volcanic sand and still, clear water. No sunlight from the surface. No ordinary fish, no sharks, no
-```
-
-### No. 10: Cinematic Medium Shot of Averted Gaze
-
-- **Category:** `Twitter Community`
-- **Source:** `x`
-- **Author:** 𝐙𝐞𝐧𝐠 💜
-- **Language:** `ru`
-- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2092765776394518556.mp4)
-
-<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092765776394518556.mp4" controls muted playsinline width="720"></video>
-
-#### Description
-
-A prompt for a cinematic video shot of a woman with averted gaze, wearing a flowing silk gown.
-
-#### Prompt
-
-```text
-A cinematic medium shot continuing from the reference frame, featuring the woman maintaining her gaze completely averted downward and away from the lens throughout the shot. The soft silk gown gently ripples and flows with natural physics as she breathes subtly
-```
-
-### No. 11: Glass Heels on Black Water with Flowers
-
-- **Category:** `Twitter Community`
-- **Source:** `x`
-- **Author:** Talinka
-- **Language:** `ru`
-- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2092658854282596609.mp4)
-
-<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092658854282596609.mp4" controls muted playsinline width="720"></video>
-
-#### Description
-
-A video prompt describing a person walking on water with glass heels, leaving a trail of flowers.
-
-#### Prompt
-
-```text
-Walking on the impossible. Glass heels, black water, and flowers born from every step.
 ```
 
 <a id="featured-prompts"></a>
@@ -2500,4 +2495,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-09-08.
+> This README is auto-generated. 2026-09-09.

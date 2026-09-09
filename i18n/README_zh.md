@@ -103,27 +103,26 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 | 指标 | 数量 |
 |--------|-------|
 | 提示词总数 | **75** |
-| 分类数 | **12** |
+| 分类数 | **11** |
 | 预览视频数 | **73** |
-| 最后更新 | **2026-09-08** |
+| 最后更新 | **2026-09-09** |
 
 <a id="browse-by-category"></a>
 
 ## 🏷️ 按分类浏览
 
 
-- [`角色表演`](#category-1): **6**
-- [`光影与色彩`](#category-2): **3**
-- [`运镜与一镜到底`](#category-3): **5**
-- [`风格化与非真实`](#category-4): **10**
+- [`角色表演`](#category-1): **7**
+- [`光影与色彩`](#category-2): **5**
+- [`运镜与一镜到底`](#category-3): **6**
+- [`风格化与非真实`](#category-4): **13**
 - [`多镜头叙事`](#category-5): **11**
-- [`参考素材驱动`](#category-6): **10**
+- [`参考素材驱动`](#category-6): **13**
 - [`音画同生与台词`](#category-7): **3**
 - [`特效与转场`](#category-8): **8**
-- [`商业与产品`](#category-9): **6**
+- [`商业与产品`](#category-9): **7**
 - [`创意脑洞`](#category-10): **1**
 - [`中式古典与文学意境`](#category-11): **1**
-- [`Twitter Community`](#category-12): **11**
 
 <a id="all-prompts"></a>
 
@@ -132,7 +131,7 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 
 <a id="category-1"></a>
 
-### 角色表演 (6)
+### 角色表演 (7)
 
 ### No. 1: 毕业女孩的忧虑独白
 
@@ -271,9 +270,29 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 重塑@Video1 的剧情，让男人直接拿起吉他开始演奏一段音乐
 ```
 
+### No. 7: 多莉·帕顿变装秀致敬表演
+
+- **分类:** `角色表演`
+- **来源:** `x`
+- **作者:** 💙Sheri Dee💙
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2092378457657483772.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092378457657483772.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个用于生成酷似多莉·帕顿的表演者进行变装秀致敬表演的视频提示。
+
+#### 提示词
+
+```text
+Dolly Parton look a like singing we miss you dolly and thank you for loving us make it a drag show
+```
+
 <a id="category-2"></a>
 
-### 光影与色彩 (3)
+### 光影与色彩 (5)
 
 ### No. 1: 女子医院走廊绝望求助
 
@@ -350,9 +369,49 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 编辑视频，视频1整体提亮光线，采用美剧质感的柔和三点布光，消除男人面部右侧的硬阴影，让五官轮廓均匀受光，肤色自然通透。背景白色瓷砖墙和窗户的光感同步提升，保持画面整体影调统一，男人的动作和画面内容不变。
 ```
 
+### No. 4: 花园转雨滴车窗
+
+- **分类:** `光影与色彩`
+- **来源:** `x`
+- **作者:** Atlas Cloud
+- **语言:** `zh`
+- **视频:** [查看](https://video.twimg.com/amplify_video/2087852973053632512/vid/avc1/1080x1920/x8BxF-Bjoj9cLjg8.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2087852973053632512/vid/avc1/1080x1920/x8BxF-Bjoj9cLjg8.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一段30秒的视频片段，带有35毫米胶片质感，从阳光明媚的花园过渡到雨滴落在车窗上的场景。
+
+#### 提示词
+
+```text
+35mm film texture, one 30-second clip that turns over both time and mood: a sunlit garden becoming rain on a car window.
+```
+
+### No. 5: 30秒现代都市黑色喜剧短片
+
+- **分类:** `光影与色彩`
+- **来源:** `x`
+- **作者:** The Anxious Mind
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2089899857733616124.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2089899857733616124.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个用于创作30秒短片的提示，采用9:16画幅比例，具有电影级灯光效果，风格为现代都市黑色喜剧。
+
+#### 提示词
+
+```text
+30秒短劇，9:16，電影感，現代都市黑色喜劇風格，電影級光影。
+```
+
 <a id="category-3"></a>
 
-### 运镜与一镜到底 (5)
+### 运镜与一镜到底 (6)
 
 ### No. 1: 片场导演与小鲜肉的极限表情挑战
 
@@ -484,9 +543,29 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 她停下脚步，回眸看向镜头，镜头缓缓推近至半身特写：晨光洒在她的脸上，湖水披帛在身侧轻轻飘动，几滴发光的水珠从发梢滴落，在空中化作细碎光点。旁白接下半句："淡妆浓抹，总相宜。"她浅浅微笑，身后是晨光中的雷峰塔与朦胧的三潭印月。最后一秒画面完全定格在她的回眸特写，定格为完美的电影海报构图。
 ```
 
+### No. 6: Mystical Abyssal Meadow Single Take
+
+- **分类:** `运镜与一镜到底`
+- **来源:** `x`
+- **作者:** mini singh
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2092777113149747205.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092777113149747205.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+A prompt for a continuous 30-second video of a photorealistic, biologically impossible deep-sea meadow.
+
+#### 提示词
+
+```text
+A single unbroken 30-second take, 16:9, mystical abyssal meadow, photoreal textures mixed with impossible biology, ultra-detailed, no cuts. Global look: a silent basin of black volcanic sand and still, clear water. No sunlight from the surface. No ordinary fish, no sharks, no
+```
+
 <a id="category-4"></a>
 
-### 风格化与非真实 (10)
+### 风格化与非真实 (13)
 
 ### No. 1: 遗骸士兵的终末战场
 
@@ -883,6 +962,66 @@ POV镜头与真实手持抖动
 **风格说明：** 整个过程保持 `image_0.png` 的高度黑白、水墨画风格，动作必须有毛笔触感，速度要快，细节要足（墨滴、火花、墨痕裂口）。
 ```
 
+### No. 11: 动漫悬崖飞跃云海
+
+- **分类:** `风格化与非真实`
+- **来源:** `x`
+- **作者:** Atlas Cloud
+- **语言:** `zh`
+- **视频:** [查看](https://video.twimg.com/amplify_video/2088103165594128385/vid/avc1/1080x1920/XrJPeARLeUpm-Sb7.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2088103165594128385/vid/avc1/1080x1920/XrJPeARLeUpm-Sb7.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个用于生成30秒2D动漫视频的提示，描绘了渐变天空、逆光云海以及深度透视下的悬崖飞跃场景。
+
+#### 提示词
+
+```text
+A full 30 seconds of 2D anime: gradient sky, backlit cloud sea, a cliff jump in deep perspective.
+```
+
+### No. 12: 绿光抬起牛，男孩窗边观看
+
+- **分类:** `风格化与非真实`
+- **来源:** `x`
+- **作者:** AI Video Lab｜AI Filmmaking
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2088167737289998786.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2088167737289998786.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个30秒视频提示，采用手绘油画风格，描绘一道绿光抬起一头牛，一个男孩从楼上窗户观看的场景。
+
+#### 提示词
+
+```text
+a green beam lifts a cow while a boy watches from an upstairs window
+```
+
+### No. 13: Glass Heels on Black Water with Flowers
+
+- **分类:** `风格化与非真实`
+- **来源:** `x`
+- **作者:** Talinka
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2092658854282596609.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092658854282596609.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+A video prompt describing a person walking on water with glass heels, leaving a trail of flowers.
+
+#### 提示词
+
+```text
+Walking on the impossible. Glass heels, black water, and flowers born from every step.
+```
+
 <a id="category-5"></a>
 
 ### 多镜头叙事 (11)
@@ -1189,7 +1328,7 @@ MV概念风的五人韩国女团硬核大片舞段，纯黑与纯白无缝影棚
 
 <a id="category-6"></a>
 
-### 参考素材驱动 (10)
+### 参考素材驱动 (13)
 
 ### No. 1: 国风头饰展示短片
 
@@ -1415,6 +1554,60 @@ MV概念风的五人韩国女团硬核大片舞段，纯黑与纯白无缝影棚
 
 ```text
 编辑视频，视频1中的女人戴上 图片1 中的帽子，自然贴合头型。 视频1 中的男人戴上中 图片2 的帽子，自然贴合头型，男人的赭棕色衬衫换成 图片3 中的蓝色水洗宽松牛仔衬衫，翻领敞开、袖子卷至前臂。两人的动作、服装和画面其余部分保持不变。
+```
+
+### No. 11: 可编辑资产与贴图的3D世界
+
+- **分类:** `参考素材驱动`
+- **来源:** `x`
+- **作者:** Daniel Zambrini
+- **语言:** `zh`
+
+#### 描述
+
+一个用于生成3D世界的提示，其中的物体是独立的可编辑资产，并带有深度贴图和法线贴图。
+
+#### 提示词
+
+```text
+Prompt a 3D world and every tree, house, cart, and lamp post comes out as its own editable asset, plus a depth map, a normal map, and an instance
+```
+
+### No. 12: 从参考图创建三个可编辑镜头
+
+- **分类:** `参考素材驱动`
+- **来源:** `x`
+- **作者:** AI Video Lab｜AI Filmmaking
+- **语言:** `zh`
+
+#### 描述
+
+一个提示，用于将单张参考图像转化为三个不同的镜头（广角、中景、特写），以实现电影叙事。
+
+#### 提示词
+
+```text
+Take one reference image and turn it into three editable shots: Wide → establish the world, Medium → drive the action, Close-up → sell the emotion.
+```
+
+### No. 13: Cinematic Medium Shot of Averted Gaze
+
+- **分类:** `参考素材驱动`
+- **来源:** `x`
+- **作者:** 𝐙𝐞𝐧𝐠 💜
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2092765776394518556.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092765776394518556.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+A prompt for a cinematic video shot of a woman with averted gaze, wearing a flowing silk gown.
+
+#### 提示词
+
+```text
+A cinematic medium shot continuing from the reference frame, featuring the woman maintaining her gaze completely averted downward and away from the lens throughout the shot. The soft silk gown gently ripples and flows with natural physics as she breathes subtly
 ```
 
 <a id="category-7"></a>
@@ -1691,7 +1884,7 @@ MV概念风的五人韩国女团硬核大片舞段，纯黑与纯白无缝影棚
 
 <a id="category-9"></a>
 
-### 商业与产品 (6)
+### 商业与产品 (7)
 
 ### No. 1: 产品发布动态视频
 
@@ -1826,6 +2019,28 @@ H1-2026跨境电商月度GMV.xlsx
 片段1：全景，中心构图，纯白底，柔光，极简商务风格，视觉参考参考图1的干净白底+柔和色块。纯白画面从中央展开，无数金色光粒子从画面四周向中心汇聚聚拢，粒子碰撞闪烁后凝结成标题文字'H1 2026 · Wan'，文字表面泛着流动的数据流光效，边缘有微光粒子持续环绕飘散，整体炫酷而高级。停留片刻后标题化作粒子流散消失，下方同时滑入两组大号深灰数字——左侧是第7行B7单元格的值$1,580（1月GMV）、右侧是G7单元格的值$3,460（6月GMV），中间一个浅灰色箭头连接，箭头下方浮出浅灰小字'Monthly GMV Growth'。底部弹出一枚珊瑚色圆角标签，显示第8行H8单元格的值+45.7%（H1整体增幅），弹出时伴随清脆的'叮'一声。旁白明快自信地说道：'In the first half of 2026, monthly GMV grew from 15.8 to 34.6 million dollars.' BGM从画面第一秒起就清晰响起，轻快节奏贯穿，色块滑入时带轻微的'嗖'whoosh声。片段末尾色块向两侧平滑滑开，露出下一段画面。
 ```
 
+### No. 7: 苹果发布会产品影片风格
+
+- **分类:** `商业与产品`
+- **来源:** `x`
+- **作者:** 岚叔
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2092390606157058552.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092390606157058552.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个用于生成具有苹果发布会产品影片风格、融合了照片级真实感CGI与实拍内容的视频提示。
+
+#### 提示词
+
+```text
+一、STYLE LOCK
+[STYLE LOCK]
+Style: Apple keynote-grade product film, photoreal CGI blended with live-action
+```
+
 <a id="category-10"></a>
 
 ### 创意脑洞 (1)
@@ -1876,226 +2091,6 @@ H1-2026跨境电商月度GMV.xlsx
 
 ```text
 根据该王维的百科介绍，我要给一年级的孩子们做一个“谁是王维”的动画视频
-```
-
-<a id="category-12"></a>
-
-### Twitter Community (11)
-
-### No. 1: 动漫悬崖飞跃云海
-
-- **分类:** `Twitter Community`
-- **来源:** `x`
-- **作者:** Atlas Cloud
-- **语言:** `zh`
-- **视频:** [查看](https://video.twimg.com/amplify_video/2088103165594128385/vid/avc1/1080x1920/XrJPeARLeUpm-Sb7.mp4)
-
-<video src="https://video.twimg.com/amplify_video/2088103165594128385/vid/avc1/1080x1920/XrJPeARLeUpm-Sb7.mp4" controls muted playsinline width="720"></video>
-
-#### 描述
-
-一个用于生成30秒2D动漫视频的提示，描绘了渐变天空、逆光云海以及深度透视下的悬崖飞跃场景。
-
-#### 提示词
-
-```text
-A full 30 seconds of 2D anime: gradient sky, backlit cloud sea, a cliff jump in deep perspective.
-```
-
-### No. 2: 花园转雨滴车窗
-
-- **分类:** `Twitter Community`
-- **来源:** `x`
-- **作者:** Atlas Cloud
-- **语言:** `zh`
-- **视频:** [查看](https://video.twimg.com/amplify_video/2087852973053632512/vid/avc1/1080x1920/x8BxF-Bjoj9cLjg8.mp4)
-
-<video src="https://video.twimg.com/amplify_video/2087852973053632512/vid/avc1/1080x1920/x8BxF-Bjoj9cLjg8.mp4" controls muted playsinline width="720"></video>
-
-#### 描述
-
-一段30秒的视频片段，带有35毫米胶片质感，从阳光明媚的花园过渡到雨滴落在车窗上的场景。
-
-#### 提示词
-
-```text
-35mm film texture, one 30-second clip that turns over both time and mood: a sunlit garden becoming rain on a car window.
-```
-
-### No. 3: 可编辑资产与贴图的3D世界
-
-- **分类:** `Twitter Community`
-- **来源:** `x`
-- **作者:** Daniel Zambrini
-- **语言:** `zh`
-
-#### 描述
-
-一个用于生成3D世界的提示，其中的物体是独立的可编辑资产，并带有深度贴图和法线贴图。
-
-#### 提示词
-
-```text
-Prompt a 3D world and every tree, house, cart, and lamp post comes out as its own editable asset, plus a depth map, a normal map, and an instance
-```
-
-### No. 4: 绿光抬起牛，男孩窗边观看
-
-- **分类:** `Twitter Community`
-- **来源:** `x`
-- **作者:** AI Video Lab｜AI Filmmaking
-- **语言:** `zh`
-- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2088167737289998786.mp4)
-
-<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2088167737289998786.mp4" controls muted playsinline width="720"></video>
-
-#### 描述
-
-一个30秒视频提示，采用手绘油画风格，描绘一道绿光抬起一头牛，一个男孩从楼上窗户观看的场景。
-
-#### 提示词
-
-```text
-a green beam lifts a cow while a boy watches from an upstairs window
-```
-
-### No. 5: 从参考图创建三个可编辑镜头
-
-- **分类:** `Twitter Community`
-- **来源:** `x`
-- **作者:** AI Video Lab｜AI Filmmaking
-- **语言:** `zh`
-
-#### 描述
-
-一个提示，用于将单张参考图像转化为三个不同的镜头（广角、中景、特写），以实现电影叙事。
-
-#### 提示词
-
-```text
-Take one reference image and turn it into three editable shots: Wide → establish the world, Medium → drive the action, Close-up → sell the emotion.
-```
-
-### No. 6: 30秒现代都市黑色喜剧短片
-
-- **分类:** `Twitter Community`
-- **来源:** `x`
-- **作者:** The Anxious Mind
-- **语言:** `zh`
-- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2089899857733616124.mp4)
-
-<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2089899857733616124.mp4" controls muted playsinline width="720"></video>
-
-#### 描述
-
-一个用于创作30秒短片的提示，采用9:16画幅比例，具有电影级灯光效果，风格为现代都市黑色喜剧。
-
-#### 提示词
-
-```text
-30秒短劇，9:16，電影感，現代都市黑色喜劇風格，電影級光影。
-```
-
-### No. 7: 苹果发布会产品影片风格
-
-- **分类:** `Twitter Community`
-- **来源:** `x`
-- **作者:** 岚叔
-- **语言:** `zh`
-- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2092390606157058552.mp4)
-
-<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092390606157058552.mp4" controls muted playsinline width="720"></video>
-
-#### 描述
-
-一个用于生成具有苹果发布会产品影片风格、融合了照片级真实感CGI与实拍内容的视频提示。
-
-#### 提示词
-
-```text
-一、STYLE LOCK
-[STYLE LOCK]
-Style: Apple keynote-grade product film, photoreal CGI blended with live-action
-```
-
-### No. 8: 多莉·帕顿变装秀致敬表演
-
-- **分类:** `Twitter Community`
-- **来源:** `x`
-- **作者:** 💙Sheri Dee💙
-- **语言:** `zh`
-- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2092378457657483772.mp4)
-
-<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092378457657483772.mp4" controls muted playsinline width="720"></video>
-
-#### 描述
-
-一个用于生成酷似多莉·帕顿的表演者进行变装秀致敬表演的视频提示。
-
-#### 提示词
-
-```text
-Dolly Parton look a like singing we miss you dolly and thank you for loving us make it a drag show
-```
-
-### No. 9: Mystical Abyssal Meadow Single Take
-
-- **分类:** `Twitter Community`
-- **来源:** `x`
-- **作者:** mini singh
-- **语言:** `zh`
-- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2092777113149747205.mp4)
-
-<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092777113149747205.mp4" controls muted playsinline width="720"></video>
-
-#### 描述
-
-A prompt for a continuous 30-second video of a photorealistic, biologically impossible deep-sea meadow.
-
-#### 提示词
-
-```text
-A single unbroken 30-second take, 16:9, mystical abyssal meadow, photoreal textures mixed with impossible biology, ultra-detailed, no cuts. Global look: a silent basin of black volcanic sand and still, clear water. No sunlight from the surface. No ordinary fish, no sharks, no
-```
-
-### No. 10: Cinematic Medium Shot of Averted Gaze
-
-- **分类:** `Twitter Community`
-- **来源:** `x`
-- **作者:** 𝐙𝐞𝐧𝐠 💜
-- **语言:** `zh`
-- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2092765776394518556.mp4)
-
-<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092765776394518556.mp4" controls muted playsinline width="720"></video>
-
-#### 描述
-
-A prompt for a cinematic video shot of a woman with averted gaze, wearing a flowing silk gown.
-
-#### 提示词
-
-```text
-A cinematic medium shot continuing from the reference frame, featuring the woman maintaining her gaze completely averted downward and away from the lens throughout the shot. The soft silk gown gently ripples and flows with natural physics as she breathes subtly
-```
-
-### No. 11: Glass Heels on Black Water with Flowers
-
-- **分类:** `Twitter Community`
-- **来源:** `x`
-- **作者:** Talinka
-- **语言:** `zh`
-- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2092658854282596609.mp4)
-
-<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2092658854282596609.mp4" controls muted playsinline width="720"></video>
-
-#### 描述
-
-A video prompt describing a person walking on water with glass heels, leaving a trail of flowers.
-
-#### 提示词
-
-```text
-Walking on the impossible. Glass heels, black water, and flowers born from every step.
 ```
 
 <a id="featured-prompts"></a>
@@ -2421,4 +2416,4 @@ npx tsc --noEmit
 
 > 所有提示词仅用于学习、整理和检索。如有内容需要移除，请提交 issue。
 
-> 此 README 为自动生成。 2026-09-08.
+> 此 README 为自动生成。 2026-09-09.

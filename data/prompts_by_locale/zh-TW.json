@@ -1073,7 +1073,7 @@
     "title": "動漫懸崖跳躍雲海之上",
     "description": "一個用於生成30秒2D動畫影片的提示，內容包含漸變天空、逆光雲海以及深遠視角下的懸崖跳躍場景。",
     "prompt": "A full 30 seconds of 2D anime: gradient sky, backlit cloud sea, a cliff jump in deep perspective.",
-    "category": "Twitter Community",
+    "category": "風格化與非真實",
     "video_url": "https://video.twimg.com/amplify_video/2088103165594128385/vid/avc1/1080x1920/XrJPeARLeUpm-Sb7.mp4",
     "author_name": "Atlas Cloud",
     "source_platform": "x",
@@ -1089,7 +1089,10 @@
     "local_media": {
       "images": [],
       "video": "media/wan-3.0/x_2088104360802975858.mp4"
-    }
+    },
+    "prompt_categories": [
+      "風格化與非真實"
+    ]
   },
   {
     "id": "x_2087855611505717477",
@@ -1097,7 +1100,7 @@
     "title": "花園轉雨滴車窗",
     "description": "一段30秒的影片片段，帶有35毫米膠片質感，從陽光普照的花園過渡到雨滴落在車窗上的場景。",
     "prompt": "35mm film texture, one 30-second clip that turns over both time and mood: a sunlit garden becoming rain on a car window.",
-    "category": "Twitter Community",
+    "category": "光影與色彩",
     "video_url": "https://video.twimg.com/amplify_video/2087852973053632512/vid/avc1/1080x1920/x8BxF-Bjoj9cLjg8.mp4",
     "author_name": "Atlas Cloud",
     "source_platform": "x",
@@ -1113,7 +1116,10 @@
     "local_media": {
       "images": [],
       "video": "media/wan-3.0/x_2087855611505717477.mp4"
-    }
+    },
+    "prompt_categories": [
+      "光影與色彩"
+    ]
   },
   {
     "id": "x_2088448924210098446",
@@ -1121,7 +1127,7 @@
     "title": "可編輯資產與地圖的3D世界",
     "description": "一個用於生成3D世界的提示，其中物件為獨立可編輯的資產，並附有深度圖與法線貼圖。",
     "prompt": "Prompt a 3D world and every tree, house, cart, and lamp post comes out as its own editable asset, plus a depth map, a normal map, and an instance",
-    "category": "Twitter Community",
+    "category": "參考素材驅動",
     "video_url": "",
     "author_name": "Daniel Zambrini",
     "source_platform": "x",
@@ -1133,7 +1139,10 @@
       "x_author_handle": "DanielZambrini",
       "confidence": "low",
       "needs_preview": true
-    }
+    },
+    "prompt_categories": [
+      "參考素材驅動"
+    ]
   },
   {
     "id": "x_2088167737289998786",
@@ -1141,7 +1150,7 @@
     "title": "綠光光束抬起牛 男孩從窗戶觀看",
     "description": "一個手繪油畫風格的30秒影片提示，描繪一道綠光光束抬起一頭牛，同時一個男孩從樓上的窗戶觀看。",
     "prompt": "a green beam lifts a cow while a boy watches from an upstairs window",
-    "category": "Twitter Community",
+    "category": "風格化與非真實",
     "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2088167737289998786.mp4",
     "author_name": "AI Video Lab｜AI Filmmaking",
     "source_platform": "x",
@@ -1157,7 +1166,10 @@
     "local_media": {
       "images": [],
       "video": "media/wan-3.0/x_2088167737289998786.mp4"
-    }
+    },
+    "prompt_categories": [
+      "風格化與非真實"
+    ]
   },
   {
     "id": "x_2088538261518193148",
@@ -1165,7 +1177,7 @@
     "title": "從參考圖像創建三個可編輯鏡頭",
     "description": "一個提示，用於將單一參考圖像轉換為三個不同的鏡頭（廣角、中景、特寫），以用於電影敘事。",
     "prompt": "Take one reference image and turn it into three editable shots: Wide → establish the world, Medium → drive the action, Close-up → sell the emotion.",
-    "category": "Twitter Community",
+    "category": "參考素材驅動",
     "video_url": "",
     "author_name": "AI Video Lab｜AI Filmmaking",
     "source_platform": "x",
@@ -1177,7 +1189,10 @@
       "x_author_handle": "AI_VideoLab",
       "confidence": "low",
       "needs_preview": true
-    }
+    },
+    "prompt_categories": [
+      "參考素材驅動"
+    ]
   },
   {
     "id": "x_2089899857733616124",
@@ -1185,7 +1200,7 @@
     "title": "30秒現代都市黑色幽默短片",
     "description": "一個30秒短片的提示，採用9:16畫幅比例，具有電影感、現代都市黑色幽默風格及電影級燈光效果。",
     "prompt": "30秒短劇，9:16，電影感，現代都市黑色喜劇風格，電影級光影。",
-    "category": "Twitter Community",
+    "category": "光影與色彩",
     "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2089899857733616124.mp4",
     "author_name": "The Anxious Mind",
     "source_platform": "x",
@@ -1201,7 +1216,10 @@
     "local_media": {
       "images": [],
       "video": "media/wan-3.0/x_2089899857733616124.mp4"
-    }
+    },
+    "prompt_categories": [
+      "光影與色彩"
+    ]
   },
   {
     "id": "x_2092390606157058552",
@@ -1209,7 +1227,7 @@
     "title": "Apple 產品發表會風格影片",
     "description": "一個用於生成以 Apple 產品發表會影片風格為藍本的寫實 CGI 與實拍融合影片的提示。",
     "prompt": "一、STYLE LOCK\n[STYLE LOCK]\nStyle: Apple keynote-grade product film, photoreal CGI blended with live-action",
-    "category": "Twitter Community",
+    "category": "商業與產品",
     "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2092390606157058552.mp4",
     "author_name": "岚叔",
     "source_platform": "x",
@@ -1225,7 +1243,10 @@
     "local_media": {
       "images": [],
       "video": "media/wan-3.0/x_2092390606157058552.mp4"
-    }
+    },
+    "prompt_categories": [
+      "商業與產品"
+    ]
   },
   {
     "id": "x_2092378457657483772",
@@ -1233,7 +1254,7 @@
     "title": "桃莉·巴頓變裝秀致敬表演",
     "description": "一個用於生成模仿桃莉·巴頓的表演者進行變裝秀致敬表演影片的提示。",
     "prompt": "Dolly Parton look a like singing we miss you dolly and thank you for loving us make it a drag show",
-    "category": "Twitter Community",
+    "category": "角色表演",
     "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2092378457657483772.mp4",
     "author_name": "💙Sheri Dee💙",
     "source_platform": "x",
@@ -1249,7 +1270,10 @@
     "local_media": {
       "images": [],
       "video": "media/wan-3.0/x_2092378457657483772.mp4"
-    }
+    },
+    "prompt_categories": [
+      "角色表演"
+    ]
   },
   {
     "id": "x_2092777113149747205",
@@ -1257,7 +1281,7 @@
     "title": "Mystical Abyssal Meadow Single Take",
     "description": "A prompt for a continuous 30-second video of a photorealistic, biologically impossible deep-sea meadow.",
     "prompt": "A single unbroken 30-second take, 16:9, mystical abyssal meadow, photoreal textures mixed with impossible biology, ultra-detailed, no cuts. Global look: a silent basin of black volcanic sand and still, clear water. No sunlight from the surface. No ordinary fish, no sharks, no",
-    "category": "Twitter Community",
+    "category": "運鏡與一鏡到底",
     "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2092777113149747205.mp4",
     "author_name": "mini singh",
     "source_platform": "x",
@@ -1273,7 +1297,10 @@
     "local_media": {
       "images": [],
       "video": "media/wan-3.0/x_2092777113149747205.mp4"
-    }
+    },
+    "prompt_categories": [
+      "運鏡與一鏡到底"
+    ]
   },
   {
     "id": "x_2092765776394518556",
@@ -1281,7 +1308,7 @@
     "title": "Cinematic Medium Shot of Averted Gaze",
     "description": "A prompt for a cinematic video shot of a woman with averted gaze, wearing a flowing silk gown.",
     "prompt": "A cinematic medium shot continuing from the reference frame, featuring the woman maintaining her gaze completely averted downward and away from the lens throughout the shot. The soft silk gown gently ripples and flows with natural physics as she breathes subtly",
-    "category": "Twitter Community",
+    "category": "參考素材驅動",
     "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2092765776394518556.mp4",
     "author_name": "𝐙𝐞𝐧𝐠 💜",
     "source_platform": "x",
@@ -1297,7 +1324,10 @@
     "local_media": {
       "images": [],
       "video": "media/wan-3.0/x_2092765776394518556.mp4"
-    }
+    },
+    "prompt_categories": [
+      "參考素材驅動"
+    ]
   },
   {
     "id": "x_2092658854282596609",
@@ -1305,7 +1335,7 @@
     "title": "Glass Heels on Black Water with Flowers",
     "description": "A video prompt describing a person walking on water with glass heels, leaving a trail of flowers.",
     "prompt": "Walking on the impossible. Glass heels, black water, and flowers born from every step.",
-    "category": "Twitter Community",
+    "category": "風格化與非真實",
     "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2092658854282596609.mp4",
     "author_name": "Talinka",
     "source_platform": "x",
@@ -1321,6 +1351,9 @@
     "local_media": {
       "images": [],
       "video": "media/wan-3.0/x_2092658854282596609.mp4"
-    }
+    },
+    "prompt_categories": [
+      "風格化與非真實"
+    ]
   }
 ]

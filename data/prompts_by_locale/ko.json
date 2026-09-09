@@ -1073,7 +1073,7 @@
     "title": "Anime Cliff Jump Over Cloud Sea",
     "description": "A prompt for generating a 30-second 2D anime video featuring a gradient sky, backlit cloud sea, and a cliff jump in deep perspective.",
     "prompt": "A full 30 seconds of 2D anime: gradient sky, backlit cloud sea, a cliff jump in deep perspective.",
-    "category": "Twitter Community",
+    "category": "Stylized & Non-Real",
     "video_url": "https://video.twimg.com/amplify_video/2088103165594128385/vid/avc1/1080x1920/XrJPeARLeUpm-Sb7.mp4",
     "author_name": "Atlas Cloud",
     "source_platform": "x",
@@ -1089,7 +1089,10 @@
     "local_media": {
       "images": [],
       "video": "media/wan-3.0/x_2088104360802975858.mp4"
-    }
+    },
+    "prompt_categories": [
+      "Stylized & Non-Real"
+    ]
   },
   {
     "id": "x_2087855611505717477",
@@ -1097,7 +1100,7 @@
     "title": "Garden To Rain On Car Window",
     "description": "A 30-second video clip with 35mm film texture transitioning from a sunlit garden to rain on a car window.",
     "prompt": "35mm film texture, one 30-second clip that turns over both time and mood: a sunlit garden becoming rain on a car window.",
-    "category": "Twitter Community",
+    "category": "Cinematic Lighting & Color",
     "video_url": "https://video.twimg.com/amplify_video/2087852973053632512/vid/avc1/1080x1920/x8BxF-Bjoj9cLjg8.mp4",
     "author_name": "Atlas Cloud",
     "source_platform": "x",
@@ -1113,7 +1116,10 @@
     "local_media": {
       "images": [],
       "video": "media/wan-3.0/x_2087855611505717477.mp4"
-    }
+    },
+    "prompt_categories": [
+      "Cinematic Lighting & Color"
+    ]
   },
   {
     "id": "x_2088448924210098446",
@@ -1121,7 +1127,7 @@
     "title": "편집 가능한 에셋과 맵이 포함된 3D 월드",
     "description": "객체들이 깊이 맵과 노멀 맵을 갖춘 별도의 편집 가능한 에셋으로 구성된 3D 월드를 생성하는 프롬프트입니다.",
     "prompt": "Prompt a 3D world and every tree, house, cart, and lamp post comes out as its own editable asset, plus a depth map, a normal map, and an instance",
-    "category": "Twitter Community",
+    "category": "Reference-Driven Generation",
     "video_url": "",
     "author_name": "Daniel Zambrini",
     "source_platform": "x",
@@ -1133,7 +1139,10 @@
       "x_author_handle": "DanielZambrini",
       "confidence": "low",
       "needs_preview": true
-    }
+    },
+    "prompt_categories": [
+      "Reference-Driven Generation"
+    ]
   },
   {
     "id": "x_2088167737289998786",
@@ -1141,7 +1150,7 @@
     "title": "초록색 빔이 소를 들어 올리는 동안 소년이 창문을 바라봄",
     "description": "손으로 그린 유화 스타일의 30초 영상 프롬프트로, 초록색 빔이 소를 들어 올리는 동안 소년이 위층 창문에서 지켜보는 장면을 담고 있습니다.",
     "prompt": "a green beam lifts a cow while a boy watches from an upstairs window",
-    "category": "Twitter Community",
+    "category": "Stylized & Non-Real",
     "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2088167737289998786.mp4",
     "author_name": "AI Video Lab｜AI Filmmaking",
     "source_platform": "x",
@@ -1157,7 +1166,10 @@
     "local_media": {
       "images": [],
       "video": "media/wan-3.0/x_2088167737289998786.mp4"
-    }
+    },
+    "prompt_categories": [
+      "Stylized & Non-Real"
+    ]
   },
   {
     "id": "x_2088538261518193148",
@@ -1165,7 +1177,7 @@
     "title": "참조 이미지로부터 세 개의 편집 가능한 샷 만들기",
     "description": "하나의 참조 이미지를 시네마틱 스토리텔링을 위한 세 가지 샷(와이드, 미디엄, 클로즈업)으로 변환하는 프롬프트입니다.",
     "prompt": "Take one reference image and turn it into three editable shots: Wide → establish the world, Medium → drive the action, Close-up → sell the emotion.",
-    "category": "Twitter Community",
+    "category": "Reference-Driven Generation",
     "video_url": "",
     "author_name": "AI Video Lab｜AI Filmmaking",
     "source_platform": "x",
@@ -1177,7 +1189,10 @@
       "x_author_handle": "AI_VideoLab",
       "confidence": "low",
       "needs_preview": true
-    }
+    },
+    "prompt_categories": [
+      "Reference-Driven Generation"
+    ]
   },
   {
     "id": "x_2089899857733616124",
@@ -1185,7 +1200,7 @@
     "title": "30초 모던 도시 블랙 코미디 단편 영화",
     "description": "시네마틱하고 모던한 도시 블랙 코미디 스타일과 영화급 조명을 갖춘, 9:16 화면비의 30초 단편 영화를 위한 프롬프트입니다.",
     "prompt": "30秒短劇，9:16，電影感，現代都市黑色喜劇風格，電影級光影。",
-    "category": "Twitter Community",
+    "category": "Cinematic Lighting & Color",
     "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2089899857733616124.mp4",
     "author_name": "The Anxious Mind",
     "source_platform": "x",
@@ -1201,7 +1216,10 @@
     "local_media": {
       "images": [],
       "video": "media/wan-3.0/x_2089899857733616124.mp4"
-    }
+    },
+    "prompt_categories": [
+      "Cinematic Lighting & Color"
+    ]
   },
   {
     "id": "x_2092390606157058552",
@@ -1209,7 +1227,7 @@
     "title": "애플 키노트 제품 영화 스타일",
     "description": "애플 키노트 제품 영화 스타일의 사실적인 CGI와 실사가 혼합된 영상을 생성하기 위한 프롬프트입니다.",
     "prompt": "一、STYLE LOCK\n[STYLE LOCK]\nStyle: Apple keynote-grade product film, photoreal CGI blended with live-action",
-    "category": "Twitter Community",
+    "category": "Commercial & Product",
     "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2092390606157058552.mp4",
     "author_name": "岚叔",
     "source_platform": "x",
@@ -1225,7 +1243,10 @@
     "local_media": {
       "images": [],
       "video": "media/wan-3.0/x_2092390606157058552.mp4"
-    }
+    },
+    "prompt_categories": [
+      "Commercial & Product"
+    ]
   },
   {
     "id": "x_2092378457657483772",
@@ -1233,7 +1254,7 @@
     "title": "돌리 파튼 드래그 쇼 트리뷰트",
     "description": "돌리 파튼을 닮은 사람이 드래그 쇼 트리뷰트를 공연하는 영상을 생성하기 위한 프롬프트입니다.",
     "prompt": "Dolly Parton look a like singing we miss you dolly and thank you for loving us make it a drag show",
-    "category": "Twitter Community",
+    "category": "Character Performance",
     "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2092378457657483772.mp4",
     "author_name": "💙Sheri Dee💙",
     "source_platform": "x",
@@ -1249,7 +1270,10 @@
     "local_media": {
       "images": [],
       "video": "media/wan-3.0/x_2092378457657483772.mp4"
-    }
+    },
+    "prompt_categories": [
+      "Character Performance"
+    ]
   },
   {
     "id": "x_2092777113149747205",
@@ -1257,7 +1281,7 @@
     "title": "Mystical Abyssal Meadow Single Take",
     "description": "A prompt for a continuous 30-second video of a photorealistic, biologically impossible deep-sea meadow.",
     "prompt": "A single unbroken 30-second take, 16:9, mystical abyssal meadow, photoreal textures mixed with impossible biology, ultra-detailed, no cuts. Global look: a silent basin of black volcanic sand and still, clear water. No sunlight from the surface. No ordinary fish, no sharks, no",
-    "category": "Twitter Community",
+    "category": "Camera Movement & One-Take",
     "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2092777113149747205.mp4",
     "author_name": "mini singh",
     "source_platform": "x",
@@ -1273,7 +1297,10 @@
     "local_media": {
       "images": [],
       "video": "media/wan-3.0/x_2092777113149747205.mp4"
-    }
+    },
+    "prompt_categories": [
+      "Camera Movement & One-Take"
+    ]
   },
   {
     "id": "x_2092765776394518556",
@@ -1281,7 +1308,7 @@
     "title": "Cinematic Medium Shot of Averted Gaze",
     "description": "A prompt for a cinematic video shot of a woman with averted gaze, wearing a flowing silk gown.",
     "prompt": "A cinematic medium shot continuing from the reference frame, featuring the woman maintaining her gaze completely averted downward and away from the lens throughout the shot. The soft silk gown gently ripples and flows with natural physics as she breathes subtly",
-    "category": "Twitter Community",
+    "category": "Reference-Driven Generation",
     "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2092765776394518556.mp4",
     "author_name": "𝐙𝐞𝐧𝐠 💜",
     "source_platform": "x",
@@ -1297,7 +1324,10 @@
     "local_media": {
       "images": [],
       "video": "media/wan-3.0/x_2092765776394518556.mp4"
-    }
+    },
+    "prompt_categories": [
+      "Reference-Driven Generation"
+    ]
   },
   {
     "id": "x_2092658854282596609",
@@ -1305,7 +1335,7 @@
     "title": "Glass Heels on Black Water with Flowers",
     "description": "A video prompt describing a person walking on water with glass heels, leaving a trail of flowers.",
     "prompt": "Walking on the impossible. Glass heels, black water, and flowers born from every step.",
-    "category": "Twitter Community",
+    "category": "Stylized & Non-Real",
     "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2092658854282596609.mp4",
     "author_name": "Talinka",
     "source_platform": "x",
@@ -1321,6 +1351,9 @@
     "local_media": {
       "images": [],
       "video": "media/wan-3.0/x_2092658854282596609.mp4"
-    }
+    },
+    "prompt_categories": [
+      "Stylized & Non-Real"
+    ]
   }
 ]
