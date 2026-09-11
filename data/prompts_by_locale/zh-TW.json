@@ -1355,5 +1355,194 @@
     "prompt_categories": [
       "風格化與非真實"
     ]
+  },
+  {
+    "id": "x_2097746865659805817",
+    "sort_order": 91,
+    "title": "植物學家置身於教堂般宏偉的玻璃穹頂下",
+    "description": "一位植物學家穿過藤蔓走廊，進入一個教堂般大小的空間，內有玻璃穹頂、繩橋和發光的莢果。",
+    "prompt": "A botanist walks down a corridor of vines and the space opens into something the size of a cathedral. Glass vaulting, rope bridges, glowing pods hanging at four different depths — ten seconds, one continuous walk",
+    "category": "運鏡與一鏡到底",
+    "video_url": "https://video.twimg.com/amplify_video/2097737136749629441/vid/avc1/720x1280/BM6zyc78ok-ZvlXo.mp4",
+    "author_name": "Maya Lin",
+    "source_platform": "x",
+    "source_link": "https://x.com/mayalinscenes/status/2097746865659805817",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097746865659805817",
+      "x_author_handle": "mayalinscenes",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "運鏡與一鏡到底"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097746865659805817.mp4"
+    }
+  },
+  {
+    "id": "x_2097730925731750160",
+    "sort_order": 92,
+    "title": "畫家立於梯上，學徒在旁觀看",
+    "description": "一段描述影片場景的提示，內容包括一位畫家站在梯子上、地面顏料、光線中的塵埃，以及攝影機的移動。",
+    "prompt": "A painter up a ladder, working on a canvas the size of the wall. Ground pigment in glass jars, dust in the shutter light, an apprentice watching from below - and the camera travels from the brushes on the table up to",
+    "category": "運鏡與一鏡到底",
+    "video_url": "https://video.twimg.com/amplify_video/2097730537628569600/vid/avc1/720x1280/oFLKvCaidKzjdb-v.mp4",
+    "author_name": "Maya Lin",
+    "source_platform": "x",
+    "source_link": "https://x.com/mayalinscenes/status/2097730925731750160",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097730925731750160",
+      "x_author_handle": "mayalinscenes",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "運鏡與一鏡到底"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097730925731750160.mp4"
+    }
+  },
+  {
+    "id": "x_2097712976123838818",
+    "sort_order": 93,
+    "title": "圖書館員打開一本散發魔法光芒的古書",
+    "description": "一段描述影片場景的提示：圖書館員打開一本古書，光芒從中湧現，場景設在有樹根和燈籠光線的房間裡。",
+    "prompt": "A librarian opens an old book and the light comes out of the page. Tree roots, lantern light, dust in the air - and the set holds steady for ten seconds while the camera pushes from the far wall down to her hands.",
+    "category": "運鏡與一鏡到底",
+    "video_url": "https://video.twimg.com/amplify_video/2097712945090396161/vid/avc1/1280x720/UQPzcBiIO6LWjPUJ.mp4",
+    "author_name": "Misa Rae",
+    "source_platform": "x",
+    "source_link": "https://x.com/misaraeai/status/2097712976123838818",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097712976123838818",
+      "x_author_handle": "misaraeai",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "運鏡與一鏡到底"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097712976123838818.mp4"
+    }
+  },
+  {
+    "id": "x_2097368347310714903",
+    "sort_order": 97,
+    "title": "在農場中以蜂巢取代蘋果",
+    "description": "一個提示：將蘋果替換為蜂巢塊，並將場景設定在一個蜂蜜農場中。",
+    "prompt": "replace the apples with honeycomb blocks and change the background to be a honey farm.",
+    "category": "參考素材驅動",
+    "video_url": "https://video.twimg.com/amplify_video/2097368151818448896/vid/avc1/1280x720/6xkjziqR2iowWzLV.mp4",
+    "author_name": "Omneky",
+    "source_platform": "x",
+    "source_link": "https://x.com/omneky/status/2097368347310714903",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097368347310714903",
+      "x_author_handle": "omneky",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "參考素材驅動"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097368347310714903.mp4"
+    }
+  },
+  {
+    "id": "x_2098153036682047774",
+    "sort_order": 90,
+    "title": "火星殖民車逃離穹頂崩塌",
+    "description": "一段影片提示，描繪火星上一個巨大的居住穹頂災難性崩塌時，一場戲劇性的追逐場面。",
+    "prompt": "A colony vehicle races across the surface of Mars toward the last human settlement. The camera follows from above. Behind it, a gigantic atmospheric breach spreads across a transparent habitat dome hundreds of kilometers wide. The entire dome begins collapsing. Dust",
+    "category": "光影與色彩",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2098153036682047774.mp4",
+    "author_name": "Alexandra Aisling",
+    "source_platform": "x",
+    "source_link": "https://x.com/AllaAisling/status/2098153036682047774",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2098153036682047774",
+      "x_author_handle": "AllaAisling",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "光影與色彩"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2098153036682047774.mp4"
+    }
+  },
+  {
+    "id": "x_2098057807979270428",
+    "sort_order": 92,
+    "title": "陰陽與生命之樹融合",
+    "description": "一個用於生成陰陽符號與生命之樹融合的電影級圖像提示。",
+    "prompt": "A single breathtaking cinematic keyframe of a Yin-Yang symbol seamlessly merging with the Tree of Life.",
+    "category": "風格化與非真實",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2098057807979270428.mp4",
+    "author_name": "Viki",
+    "source_platform": "x",
+    "source_link": "https://x.com/churvikv/status/2098057807979270428",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2098057807979270428",
+      "x_author_handle": "churvikv",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "風格化與非真實"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2098057807979270428.mp4"
+    }
+  },
+  {
+    "id": "x_2097975099684999277",
+    "sort_order": 93,
+    "title": "旅者躍入雲層下的未知",
+    "description": "一個用於生成旅者發現雲層下隱藏事物的影片提示。",
+    "prompt": "A traveler takes a leap into the unknown — and finds something waiting beneath the clouds.",
+    "category": "光影與色彩",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2097975099684999277.mp4",
+    "author_name": "Veo Studio 🎥",
+    "source_platform": "x",
+    "source_link": "https://x.com/VeoStudioEg/status/2097975099684999277",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097975099684999277",
+      "x_author_handle": "VeoStudioEg",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "光影與色彩"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097975099684999277.mp4"
+    }
   }
 ]

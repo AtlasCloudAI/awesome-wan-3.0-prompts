@@ -1355,5 +1355,194 @@
     "prompt_categories": [
       "Stylized & Non-Real"
     ]
+  },
+  {
+    "id": "x_2097746865659805817",
+    "sort_order": 91,
+    "title": "大聖堂サイズのガラスヴォールトの中の植物学者",
+    "description": "植物学者がツタの回廊を歩き、ガラスのヴォールト天井、ロープ橋、光るポッドがある大聖堂のような広大な空間へと入っていく。",
+    "prompt": "A botanist walks down a corridor of vines and the space opens into something the size of a cathedral. Glass vaulting, rope bridges, glowing pods hanging at four different depths — ten seconds, one continuous walk",
+    "category": "Camera Movement & One-Take",
+    "video_url": "https://video.twimg.com/amplify_video/2097737136749629441/vid/avc1/720x1280/BM6zyc78ok-ZvlXo.mp4",
+    "author_name": "Maya Lin",
+    "source_platform": "x",
+    "source_link": "https://x.com/mayalinscenes/status/2097746865659805817",
+    "language": "ja",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097746865659805817",
+      "x_author_handle": "mayalinscenes",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Camera Movement & One-Take"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097746865659805817.mp4"
+    }
+  },
+  {
+    "id": "x_2097730925731750160",
+    "sort_order": 92,
+    "title": "はしごの上の画家と見守る弟子",
+    "description": "はしごに乗った画家、顔料の粉、光の中の塵、そしてカメラの動きを特徴とするビデオシーンのための詳細なプロンプト。",
+    "prompt": "A painter up a ladder, working on a canvas the size of the wall. Ground pigment in glass jars, dust in the shutter light, an apprentice watching from below - and the camera travels from the brushes on the table up to",
+    "category": "Camera Movement & One-Take",
+    "video_url": "https://video.twimg.com/amplify_video/2097730537628569600/vid/avc1/720x1280/oFLKvCaidKzjdb-v.mp4",
+    "author_name": "Maya Lin",
+    "source_platform": "x",
+    "source_link": "https://x.com/mayalinscenes/status/2097730925731750160",
+    "language": "ja",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097730925731750160",
+      "x_author_handle": "mayalinscenes",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Camera Movement & One-Take"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097730925731750160.mp4"
+    }
+  },
+  {
+    "id": "x_2097712976123838818",
+    "sort_order": 93,
+    "title": "司書が魔法の光を放つ古書を開く",
+    "description": "古書を開くと光が現れる司書を描いたビデオプロンプト。木の根と提灯の灯りに囲まれた部屋が舞台。",
+    "prompt": "A librarian opens an old book and the light comes out of the page. Tree roots, lantern light, dust in the air - and the set holds steady for ten seconds while the camera pushes from the far wall down to her hands.",
+    "category": "Camera Movement & One-Take",
+    "video_url": "https://video.twimg.com/amplify_video/2097712945090396161/vid/avc1/1280x720/UQPzcBiIO6LWjPUJ.mp4",
+    "author_name": "Misa Rae",
+    "source_platform": "x",
+    "source_link": "https://x.com/misaraeai/status/2097712976123838818",
+    "language": "ja",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097712976123838818",
+      "x_author_handle": "misaraeai",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Camera Movement & One-Take"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097712976123838818.mp4"
+    }
+  },
+  {
+    "id": "x_2097368347310714903",
+    "sort_order": 97,
+    "title": "農園のリンゴをハニカムに置き換える",
+    "description": "リンゴをハニカムブロックに置き換え、養蜂場を舞台としたシーンを設定するプロンプト。",
+    "prompt": "replace the apples with honeycomb blocks and change the background to be a honey farm.",
+    "category": "Reference-Driven Generation",
+    "video_url": "https://video.twimg.com/amplify_video/2097368151818448896/vid/avc1/1280x720/6xkjziqR2iowWzLV.mp4",
+    "author_name": "Omneky",
+    "source_platform": "x",
+    "source_link": "https://x.com/omneky/status/2097368347310714903",
+    "language": "ja",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097368347310714903",
+      "x_author_handle": "omneky",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Reference-Driven Generation"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097368347310714903.mp4"
+    }
+  },
+  {
+    "id": "x_2098153036682047774",
+    "sort_order": 90,
+    "title": "火星コロニーの車両、ドーム崩壊から脱出",
+    "description": "火星で大規模な居住ドームが壊滅的に崩壊する中、劇的な追跡シーンを描いた動画プロンプトです。",
+    "prompt": "A colony vehicle races across the surface of Mars toward the last human settlement. The camera follows from above. Behind it, a gigantic atmospheric breach spreads across a transparent habitat dome hundreds of kilometers wide. The entire dome begins collapsing. Dust",
+    "category": "Cinematic Lighting & Color",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2098153036682047774.mp4",
+    "author_name": "Alexandra Aisling",
+    "source_platform": "x",
+    "source_link": "https://x.com/AllaAisling/status/2098153036682047774",
+    "language": "ja",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2098153036682047774",
+      "x_author_handle": "AllaAisling",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Cinematic Lighting & Color"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2098153036682047774.mp4"
+    }
+  },
+  {
+    "id": "x_2098057807979270428",
+    "sort_order": 92,
+    "title": "陰陽と生命の樹の融合",
+    "description": "陰陽のシンボルが生命の樹と融合する、映画的なイメージのプロンプトです。",
+    "prompt": "A single breathtaking cinematic keyframe of a Yin-Yang symbol seamlessly merging with the Tree of Life.",
+    "category": "Stylized & Non-Real",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2098057807979270428.mp4",
+    "author_name": "Viki",
+    "source_platform": "x",
+    "source_link": "https://x.com/churvikv/status/2098057807979270428",
+    "language": "ja",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2098057807979270428",
+      "x_author_handle": "churvikv",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Stylized & Non-Real"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2098057807979270428.mp4"
+    }
+  },
+  {
+    "id": "x_2097975099684999277",
+    "sort_order": 93,
+    "title": "旅人が雲の下の未知へ飛び込む",
+    "description": "旅人が雲の下に隠された何かを発見する瞬間を描いた動画生成用プロンプトです。",
+    "prompt": "A traveler takes a leap into the unknown — and finds something waiting beneath the clouds.",
+    "category": "Cinematic Lighting & Color",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2097975099684999277.mp4",
+    "author_name": "Veo Studio 🎥",
+    "source_platform": "x",
+    "source_link": "https://x.com/VeoStudioEg/status/2097975099684999277",
+    "language": "ja",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097975099684999277",
+      "x_author_handle": "VeoStudioEg",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Cinematic Lighting & Color"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097975099684999277.mp4"
+    }
   }
 ]

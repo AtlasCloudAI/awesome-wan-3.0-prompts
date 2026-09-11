@@ -1355,5 +1355,194 @@
     "prompt_categories": [
       "Stylized & Non-Real"
     ]
+  },
+  {
+    "id": "x_2097746865659805817",
+    "sort_order": 91,
+    "title": "Ahli Botani di Kubah Kaca Seukuran Katedral",
+    "description": "Seorang ahli botani berjalan melalui koridor tanaman merambat menuju ruang seukuran katedral dengan kubah kaca, jembatan tali, dan kapsul bercahaya.",
+    "prompt": "A botanist walks down a corridor of vines and the space opens into something the size of a cathedral. Glass vaulting, rope bridges, glowing pods hanging at four different depths — ten seconds, one continuous walk",
+    "category": "Camera Movement & One-Take",
+    "video_url": "https://video.twimg.com/amplify_video/2097737136749629441/vid/avc1/720x1280/BM6zyc78ok-ZvlXo.mp4",
+    "author_name": "Maya Lin",
+    "source_platform": "x",
+    "source_link": "https://x.com/mayalinscenes/status/2097746865659805817",
+    "language": "id",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097746865659805817",
+      "x_author_handle": "mayalinscenes",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Camera Movement & One-Take"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097746865659805817.mp4"
+    }
+  },
+  {
+    "id": "x_2097730925731750160",
+    "sort_order": 92,
+    "title": "Pelukis di Tangga dengan Murid yang Menyaksikan",
+    "description": "Sebuah deskripsi adegan video yang menampilkan pelukis di atas tangga, pigmen tanah, debu dalam cahaya, dan gerakan kamera.",
+    "prompt": "A painter up a ladder, working on a canvas the size of the wall. Ground pigment in glass jars, dust in the shutter light, an apprentice watching from below - and the camera travels from the brushes on the table up to",
+    "category": "Camera Movement & One-Take",
+    "video_url": "https://video.twimg.com/amplify_video/2097730537628569600/vid/avc1/720x1280/oFLKvCaidKzjdb-v.mp4",
+    "author_name": "Maya Lin",
+    "source_platform": "x",
+    "source_link": "https://x.com/mayalinscenes/status/2097730925731750160",
+    "language": "id",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097730925731750160",
+      "x_author_handle": "mayalinscenes",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Camera Movement & One-Take"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097730925731750160.mp4"
+    }
+  },
+  {
+    "id": "x_2097712976123838818",
+    "sort_order": 93,
+    "title": "Pustakawan Membuka Buku dengan Cahaya Ajaib",
+    "description": "Deskripsi video tentang seorang pustakawan membuka buku tua, dengan cahaya yang muncul, berlatar ruangan dengan akar pohon dan cahaya lentera.",
+    "prompt": "A librarian opens an old book and the light comes out of the page. Tree roots, lantern light, dust in the air - and the set holds steady for ten seconds while the camera pushes from the far wall down to her hands.",
+    "category": "Camera Movement & One-Take",
+    "video_url": "https://video.twimg.com/amplify_video/2097712945090396161/vid/avc1/1280x720/UQPzcBiIO6LWjPUJ.mp4",
+    "author_name": "Misa Rae",
+    "source_platform": "x",
+    "source_link": "https://x.com/misaraeai/status/2097712976123838818",
+    "language": "id",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097712976123838818",
+      "x_author_handle": "misaraeai",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Camera Movement & One-Take"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097712976123838818.mp4"
+    }
+  },
+  {
+    "id": "x_2097368347310714903",
+    "sort_order": 97,
+    "title": "Ganti Apel dengan Sarang Lebah di Ladang",
+    "description": "Sebuah deskripsi untuk mengganti apel dengan balok sarang lebah dan mengatur adegan di peternakan madu.",
+    "prompt": "replace the apples with honeycomb blocks and change the background to be a honey farm.",
+    "category": "Reference-Driven Generation",
+    "video_url": "https://video.twimg.com/amplify_video/2097368151818448896/vid/avc1/1280x720/6xkjziqR2iowWzLV.mp4",
+    "author_name": "Omneky",
+    "source_platform": "x",
+    "source_link": "https://x.com/omneky/status/2097368347310714903",
+    "language": "id",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097368347310714903",
+      "x_author_handle": "omneky",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Reference-Driven Generation"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097368347310714903.mp4"
+    }
+  },
+  {
+    "id": "x_2098153036682047774",
+    "sort_order": 90,
+    "title": "Kendaraan Koloni Mars Kabur dari Runtuhnya Kubah",
+    "description": "Sebuah prompt video yang menggambarkan pengejaran dramatis di Mars saat sebuah kubah habitat raksasa mengalami kegagalan katastrofik.",
+    "prompt": "A colony vehicle races across the surface of Mars toward the last human settlement. The camera follows from above. Behind it, a gigantic atmospheric breach spreads across a transparent habitat dome hundreds of kilometers wide. The entire dome begins collapsing. Dust",
+    "category": "Cinematic Lighting & Color",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2098153036682047774.mp4",
+    "author_name": "Alexandra Aisling",
+    "source_platform": "x",
+    "source_link": "https://x.com/AllaAisling/status/2098153036682047774",
+    "language": "id",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2098153036682047774",
+      "x_author_handle": "AllaAisling",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Cinematic Lighting & Color"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2098153036682047774.mp4"
+    }
+  },
+  {
+    "id": "x_2098057807979270428",
+    "sort_order": 92,
+    "title": "Yin-Yang Menyatu dengan Pohon Kehidupan",
+    "description": "Sebuah prompt untuk gambar sinematik simbol Yin-Yang yang menyatu dengan Pohon Kehidupan.",
+    "prompt": "A single breathtaking cinematic keyframe of a Yin-Yang symbol seamlessly merging with the Tree of Life.",
+    "category": "Stylized & Non-Real",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2098057807979270428.mp4",
+    "author_name": "Viki",
+    "source_platform": "x",
+    "source_link": "https://x.com/churvikv/status/2098057807979270428",
+    "language": "id",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2098057807979270428",
+      "x_author_handle": "churvikv",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Stylized & Non-Real"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2098057807979270428.mp4"
+    }
+  },
+  {
+    "id": "x_2097975099684999277",
+    "sort_order": 93,
+    "title": "Petualang Melompat ke Keberadaan Tak Dikenal di Bawah Awan",
+    "description": "Sebuah prompt untuk menghasilkan video seorang petualang yang menemukan sesuatu yang tersembunyi di bawah awan.",
+    "prompt": "A traveler takes a leap into the unknown — and finds something waiting beneath the clouds.",
+    "category": "Cinematic Lighting & Color",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2097975099684999277.mp4",
+    "author_name": "Veo Studio 🎥",
+    "source_platform": "x",
+    "source_link": "https://x.com/VeoStudioEg/status/2097975099684999277",
+    "language": "id",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097975099684999277",
+      "x_author_handle": "VeoStudioEg",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Cinematic Lighting & Color"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097975099684999277.mp4"
+    }
   }
 ]

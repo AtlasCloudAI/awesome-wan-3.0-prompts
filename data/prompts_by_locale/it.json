@@ -1355,5 +1355,194 @@
     "prompt_categories": [
       "Stylized & Non-Real"
     ]
+  },
+  {
+    "id": "x_2097746865659805817",
+    "sort_order": 91,
+    "title": "Botanico In Una Volta Di Vetro Delle Dimensioni Di Una Cattedrale",
+    "description": "Un botanico cammina attraverso un corridoio di rampicanti verso uno spazio delle dimensioni di una cattedrale con volte in vetro, ponti di corda e capsule luminose.",
+    "prompt": "A botanist walks down a corridor of vines and the space opens into something the size of a cathedral. Glass vaulting, rope bridges, glowing pods hanging at four different depths — ten seconds, one continuous walk",
+    "category": "Camera Movement & One-Take",
+    "video_url": "https://video.twimg.com/amplify_video/2097737136749629441/vid/avc1/720x1280/BM6zyc78ok-ZvlXo.mp4",
+    "author_name": "Maya Lin",
+    "source_platform": "x",
+    "source_link": "https://x.com/mayalinscenes/status/2097746865659805817",
+    "language": "it",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097746865659805817",
+      "x_author_handle": "mayalinscenes",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Camera Movement & One-Take"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097746865659805817.mp4"
+    }
+  },
+  {
+    "id": "x_2097730925731750160",
+    "sort_order": 92,
+    "title": "Pittore Su Una Scala Con L'Apprendista Che Osserva",
+    "description": "Una descrizione per una scena video che mostra un pittore su una scala, pigmenti in polvere, polvere nella luce e un movimento della telecamera.",
+    "prompt": "A painter up a ladder, working on a canvas the size of the wall. Ground pigment in glass jars, dust in the shutter light, an apprentice watching from below - and the camera travels from the brushes on the table up to",
+    "category": "Camera Movement & One-Take",
+    "video_url": "https://video.twimg.com/amplify_video/2097730537628569600/vid/avc1/720x1280/oFLKvCaidKzjdb-v.mp4",
+    "author_name": "Maya Lin",
+    "source_platform": "x",
+    "source_link": "https://x.com/mayalinscenes/status/2097730925731750160",
+    "language": "it",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097730925731750160",
+      "x_author_handle": "mayalinscenes",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Camera Movement & One-Take"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097730925731750160.mp4"
+    }
+  },
+  {
+    "id": "x_2097712976123838818",
+    "sort_order": 93,
+    "title": "Bibliotecario Apre Un Libro Con Luce Magica",
+    "description": "Una descrizione per un video in cui un bibliotecario apre un vecchio libro, da cui emerge luce, ambientato in una stanza con radici d'albero e luce di lanterne.",
+    "prompt": "A librarian opens an old book and the light comes out of the page. Tree roots, lantern light, dust in the air - and the set holds steady for ten seconds while the camera pushes from the far wall down to her hands.",
+    "category": "Camera Movement & One-Take",
+    "video_url": "https://video.twimg.com/amplify_video/2097712945090396161/vid/avc1/1280x720/UQPzcBiIO6LWjPUJ.mp4",
+    "author_name": "Misa Rae",
+    "source_platform": "x",
+    "source_link": "https://x.com/misaraeai/status/2097712976123838818",
+    "language": "it",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097712976123838818",
+      "x_author_handle": "misaraeai",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Camera Movement & One-Take"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097712976123838818.mp4"
+    }
+  },
+  {
+    "id": "x_2097368347310714903",
+    "sort_order": 97,
+    "title": "Sostituire Le Mele Con Favo Di Miele In Fattoria",
+    "description": "Una richiesta per sostituire le mele con blocchi di favo di miele e ambientare la scena in un apiario.",
+    "prompt": "replace the apples with honeycomb blocks and change the background to be a honey farm.",
+    "category": "Reference-Driven Generation",
+    "video_url": "https://video.twimg.com/amplify_video/2097368151818448896/vid/avc1/1280x720/6xkjziqR2iowWzLV.mp4",
+    "author_name": "Omneky",
+    "source_platform": "x",
+    "source_link": "https://x.com/omneky/status/2097368347310714903",
+    "language": "it",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097368347310714903",
+      "x_author_handle": "omneky",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Reference-Driven Generation"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097368347310714903.mp4"
+    }
+  },
+  {
+    "id": "x_2098153036682047774",
+    "sort_order": 90,
+    "title": "Veicolo della Colonia Marziana Fugge dal Crollo della Cupola",
+    "description": "Un prompt video che raffigura un inseguimento drammatico su Marte mentre un'enorme cupola abitativa crolla catastroficamente.",
+    "prompt": "A colony vehicle races across the surface of Mars toward the last human settlement. The camera follows from above. Behind it, a gigantic atmospheric breach spreads across a transparent habitat dome hundreds of kilometers wide. The entire dome begins collapsing. Dust",
+    "category": "Cinematic Lighting & Color",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2098153036682047774.mp4",
+    "author_name": "Alexandra Aisling",
+    "source_platform": "x",
+    "source_link": "https://x.com/AllaAisling/status/2098153036682047774",
+    "language": "it",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2098153036682047774",
+      "x_author_handle": "AllaAisling",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Cinematic Lighting & Color"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2098153036682047774.mp4"
+    }
+  },
+  {
+    "id": "x_2098057807979270428",
+    "sort_order": 92,
+    "title": "Yin-Yang si Fonde con l'Albero della Vita",
+    "description": "Un prompt per un'immagine cinematografica di un simbolo Yin-Yang che si fonde con l'Albero della Vita.",
+    "prompt": "A single breathtaking cinematic keyframe of a Yin-Yang symbol seamlessly merging with the Tree of Life.",
+    "category": "Stylized & Non-Real",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2098057807979270428.mp4",
+    "author_name": "Viki",
+    "source_platform": "x",
+    "source_link": "https://x.com/churvikv/status/2098057807979270428",
+    "language": "it",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2098057807979270428",
+      "x_author_handle": "churvikv",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Stylized & Non-Real"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2098057807979270428.mp4"
+    }
+  },
+  {
+    "id": "x_2097975099684999277",
+    "sort_order": 93,
+    "title": "Viaggiatore Salta nell'Ignoto Sotto le Nuvole",
+    "description": "Un prompt per generare un video di un viaggiatore che scopre qualcosa di nascosto sotto le nuvole.",
+    "prompt": "A traveler takes a leap into the unknown — and finds something waiting beneath the clouds.",
+    "category": "Cinematic Lighting & Color",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2097975099684999277.mp4",
+    "author_name": "Veo Studio 🎥",
+    "source_platform": "x",
+    "source_link": "https://x.com/VeoStudioEg/status/2097975099684999277",
+    "language": "it",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097975099684999277",
+      "x_author_handle": "VeoStudioEg",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Cinematic Lighting & Color"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097975099684999277.mp4"
+    }
   }
 ]

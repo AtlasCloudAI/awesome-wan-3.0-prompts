@@ -1355,5 +1355,194 @@
     "prompt_categories": [
       "Stylized & Non-Real"
     ]
+  },
+  {
+    "id": "x_2097746865659805817",
+    "sort_order": 91,
+    "title": "Botanicus In Kathedraal-Grote Glazen Gewelf",
+    "description": "Een botanicus loopt door een gang van wijnranken een kathedraal-grote ruimte binnen met glazen gewelven, touwbruggen en gloeiende peulen.",
+    "prompt": "A botanist walks down a corridor of vines and the space opens into something the size of a cathedral. Glass vaulting, rope bridges, glowing pods hanging at four different depths — ten seconds, one continuous walk",
+    "category": "Camera Movement & One-Take",
+    "video_url": "https://video.twimg.com/amplify_video/2097737136749629441/vid/avc1/720x1280/BM6zyc78ok-ZvlXo.mp4",
+    "author_name": "Maya Lin",
+    "source_platform": "x",
+    "source_link": "https://x.com/mayalinscenes/status/2097746865659805817",
+    "language": "nl",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097746865659805817",
+      "x_author_handle": "mayalinscenes",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Camera Movement & One-Take"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097746865659805817.mp4"
+    }
+  },
+  {
+    "id": "x_2097730925731750160",
+    "sort_order": 92,
+    "title": "Schilder Op Ladder Met Toekijkende Leerling",
+    "description": "Een beschrijvende prompt voor een videoscène met een schilder op een ladder, pigmenten op de grond, stof in het licht en een camerabeweging.",
+    "prompt": "A painter up a ladder, working on a canvas the size of the wall. Ground pigment in glass jars, dust in the shutter light, an apprentice watching from below - and the camera travels from the brushes on the table up to",
+    "category": "Camera Movement & One-Take",
+    "video_url": "https://video.twimg.com/amplify_video/2097730537628569600/vid/avc1/720x1280/oFLKvCaidKzjdb-v.mp4",
+    "author_name": "Maya Lin",
+    "source_platform": "x",
+    "source_link": "https://x.com/mayalinscenes/status/2097730925731750160",
+    "language": "nl",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097730925731750160",
+      "x_author_handle": "mayalinscenes",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Camera Movement & One-Take"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097730925731750160.mp4"
+    }
+  },
+  {
+    "id": "x_2097712976123838818",
+    "sort_order": 93,
+    "title": "Bibliothecaris Opent Boek Met Magisch Licht",
+    "description": "Een videoprompt die een bibliothecaris beschrijft die een oud boek opent, waaruit licht komt, in een kamer met boomwortels en lantaarnlicht.",
+    "prompt": "A librarian opens an old book and the light comes out of the page. Tree roots, lantern light, dust in the air - and the set holds steady for ten seconds while the camera pushes from the far wall down to her hands.",
+    "category": "Camera Movement & One-Take",
+    "video_url": "https://video.twimg.com/amplify_video/2097712945090396161/vid/avc1/1280x720/UQPzcBiIO6LWjPUJ.mp4",
+    "author_name": "Misa Rae",
+    "source_platform": "x",
+    "source_link": "https://x.com/misaraeai/status/2097712976123838818",
+    "language": "nl",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097712976123838818",
+      "x_author_handle": "misaraeai",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Camera Movement & One-Take"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097712976123838818.mp4"
+    }
+  },
+  {
+    "id": "x_2097368347310714903",
+    "sort_order": 97,
+    "title": "Vervang Appels Door Honingraat Op De Boerderij",
+    "description": "Een prompt om appels te vervangen door honingraatblokken en de scène te plaatsen op een honingboerderij.",
+    "prompt": "replace the apples with honeycomb blocks and change the background to be a honey farm.",
+    "category": "Reference-Driven Generation",
+    "video_url": "https://video.twimg.com/amplify_video/2097368151818448896/vid/avc1/1280x720/6xkjziqR2iowWzLV.mp4",
+    "author_name": "Omneky",
+    "source_platform": "x",
+    "source_link": "https://x.com/omneky/status/2097368347310714903",
+    "language": "nl",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097368347310714903",
+      "x_author_handle": "omneky",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Reference-Driven Generation"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097368347310714903.mp4"
+    }
+  },
+  {
+    "id": "x_2098153036682047774",
+    "sort_order": 90,
+    "title": "Marskolonie-voertuig ontvlucht instortende koepel",
+    "description": "Een videoprompt die een dramatische achtervolging op Mars toont terwijl een enorme habitatkoepel catastrofaal bezwijkt.",
+    "prompt": "A colony vehicle races across the surface of Mars toward the last human settlement. The camera follows from above. Behind it, a gigantic atmospheric breach spreads across a transparent habitat dome hundreds of kilometers wide. The entire dome begins collapsing. Dust",
+    "category": "Cinematic Lighting & Color",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2098153036682047774.mp4",
+    "author_name": "Alexandra Aisling",
+    "source_platform": "x",
+    "source_link": "https://x.com/AllaAisling/status/2098153036682047774",
+    "language": "nl",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2098153036682047774",
+      "x_author_handle": "AllaAisling",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Cinematic Lighting & Color"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2098153036682047774.mp4"
+    }
+  },
+  {
+    "id": "x_2098057807979270428",
+    "sort_order": 92,
+    "title": "Yin-Yang versmelt met de Boom des Levens",
+    "description": "Een prompt voor een cinematografische afbeelding van een Yin-Yang-symbool dat versmelt met de Boom des Levens.",
+    "prompt": "A single breathtaking cinematic keyframe of a Yin-Yang symbol seamlessly merging with the Tree of Life.",
+    "category": "Stylized & Non-Real",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2098057807979270428.mp4",
+    "author_name": "Viki",
+    "source_platform": "x",
+    "source_link": "https://x.com/churvikv/status/2098057807979270428",
+    "language": "nl",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2098057807979270428",
+      "x_author_handle": "churvikv",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Stylized & Non-Real"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2098057807979270428.mp4"
+    }
+  },
+  {
+    "id": "x_2097975099684999277",
+    "sort_order": 93,
+    "title": "Reiziger springt in het onbekende onder de wolken",
+    "description": "Een prompt voor het genereren van een video van een reiziger die iets verborgen onder de wolken ontdekt.",
+    "prompt": "A traveler takes a leap into the unknown — and finds something waiting beneath the clouds.",
+    "category": "Cinematic Lighting & Color",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2097975099684999277.mp4",
+    "author_name": "Veo Studio 🎥",
+    "source_platform": "x",
+    "source_link": "https://x.com/VeoStudioEg/status/2097975099684999277",
+    "language": "nl",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2097975099684999277",
+      "x_author_handle": "VeoStudioEg",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Cinematic Lighting & Color"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2097975099684999277.mp4"
+    }
   }
 ]

@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-75%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-82%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [瀏覽提示詞](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_zh-TW.md#all-prompts) | [提交提示詞](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [取得 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Wan 3.0 是阿里通義萬相影片模型的最新一代。官方創作者手冊
 
 | 指標 | 數量 |
 |--------|-------|
-| 提示詞總數 | **75** |
+| 提示詞總數 | **82** |
 | 分類數 | **11** |
-| 預覽影片數 | **73** |
-| 最後更新 | **2026-09-09** |
+| 預覽影片數 | **80** |
+| 最後更新 | **2026-09-11** |
 
 <a id="browse-by-category"></a>
 
@@ -113,11 +113,11 @@ Wan 3.0 是阿里通義萬相影片模型的最新一代。官方創作者手冊
 
 
 - [`角色表演`](#category-1): **7**
-- [`光影與色彩`](#category-2): **5**
-- [`運鏡與一鏡到底`](#category-3): **6**
-- [`風格化與非真實`](#category-4): **13**
+- [`光影與色彩`](#category-2): **7**
+- [`運鏡與一鏡到底`](#category-3): **9**
+- [`風格化與非真實`](#category-4): **14**
 - [`多鏡頭敘事`](#category-5): **11**
-- [`參考素材驅動`](#category-6): **13**
+- [`參考素材驅動`](#category-6): **14**
 - [`音畫同生與台詞`](#category-7): **3**
 - [`特效與轉場`](#category-8): **8**
 - [`商業與產品`](#category-9): **7**
@@ -292,7 +292,7 @@ Dolly Parton look a like singing we miss you dolly and thank you for loving us m
 
 <a id="category-2"></a>
 
-### 光影與色彩 (5)
+### 光影與色彩 (7)
 
 ### No. 1: 女子醫院走廊絕望求助
 
@@ -409,9 +409,49 @@ Dolly Parton look a like singing we miss you dolly and thank you for loving us m
 30秒短劇，9:16，電影感，現代都市黑色喜劇風格，電影級光影。
 ```
 
+### No. 6: 火星殖民車逃離穹頂崩塌
+
+- **分類:** `光影與色彩`
+- **來源:** `x`
+- **作者:** Alexandra Aisling
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2098153036682047774.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2098153036682047774.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一段影片提示，描繪火星上一個巨大的居住穹頂災難性崩塌時，一場戲劇性的追逐場面。
+
+#### 提示詞
+
+```text
+A colony vehicle races across the surface of Mars toward the last human settlement. The camera follows from above. Behind it, a gigantic atmospheric breach spreads across a transparent habitat dome hundreds of kilometers wide. The entire dome begins collapsing. Dust
+```
+
+### No. 7: 旅者躍入雲層下的未知
+
+- **分類:** `光影與色彩`
+- **來源:** `x`
+- **作者:** Veo Studio 🎥
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2097975099684999277.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2097975099684999277.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於生成旅者發現雲層下隱藏事物的影片提示。
+
+#### 提示詞
+
+```text
+A traveler takes a leap into the unknown — and finds something waiting beneath the clouds.
+```
+
 <a id="category-3"></a>
 
-### 運鏡與一鏡到底 (6)
+### 運鏡與一鏡到底 (9)
 
 ### No. 1: 片場導演與小鮮肉的極限表情挑戰
 
@@ -563,9 +603,69 @@ A prompt for a continuous 30-second video of a photorealistic, biologically impo
 A single unbroken 30-second take, 16:9, mystical abyssal meadow, photoreal textures mixed with impossible biology, ultra-detailed, no cuts. Global look: a silent basin of black volcanic sand and still, clear water. No sunlight from the surface. No ordinary fish, no sharks, no
 ```
 
+### No. 7: 植物學家置身於教堂般宏偉的玻璃穹頂下
+
+- **分類:** `運鏡與一鏡到底`
+- **來源:** `x`
+- **作者:** Maya Lin
+- **語言:** `zh-TW`
+- **影片:** [查看](https://video.twimg.com/amplify_video/2097737136749629441/vid/avc1/720x1280/BM6zyc78ok-ZvlXo.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2097737136749629441/vid/avc1/720x1280/BM6zyc78ok-ZvlXo.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一位植物學家穿過藤蔓走廊，進入一個教堂般大小的空間，內有玻璃穹頂、繩橋和發光的莢果。
+
+#### 提示詞
+
+```text
+A botanist walks down a corridor of vines and the space opens into something the size of a cathedral. Glass vaulting, rope bridges, glowing pods hanging at four different depths — ten seconds, one continuous walk
+```
+
+### No. 8: 畫家立於梯上，學徒在旁觀看
+
+- **分類:** `運鏡與一鏡到底`
+- **來源:** `x`
+- **作者:** Maya Lin
+- **語言:** `zh-TW`
+- **影片:** [查看](https://video.twimg.com/amplify_video/2097730537628569600/vid/avc1/720x1280/oFLKvCaidKzjdb-v.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2097730537628569600/vid/avc1/720x1280/oFLKvCaidKzjdb-v.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一段描述影片場景的提示，內容包括一位畫家站在梯子上、地面顏料、光線中的塵埃，以及攝影機的移動。
+
+#### 提示詞
+
+```text
+A painter up a ladder, working on a canvas the size of the wall. Ground pigment in glass jars, dust in the shutter light, an apprentice watching from below - and the camera travels from the brushes on the table up to
+```
+
+### No. 9: 圖書館員打開一本散發魔法光芒的古書
+
+- **分類:** `運鏡與一鏡到底`
+- **來源:** `x`
+- **作者:** Misa Rae
+- **語言:** `zh-TW`
+- **影片:** [查看](https://video.twimg.com/amplify_video/2097712945090396161/vid/avc1/1280x720/UQPzcBiIO6LWjPUJ.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2097712945090396161/vid/avc1/1280x720/UQPzcBiIO6LWjPUJ.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一段描述影片場景的提示：圖書館員打開一本古書，光芒從中湧現，場景設在有樹根和燈籠光線的房間裡。
+
+#### 提示詞
+
+```text
+A librarian opens an old book and the light comes out of the page. Tree roots, lantern light, dust in the air - and the set holds steady for ten seconds while the camera pushes from the far wall down to her hands.
+```
+
 <a id="category-4"></a>
 
-### 風格化與非真實 (13)
+### 風格化與非真實 (14)
 
 ### No. 1: 遺骸士兵的終末戰場
 
@@ -1022,6 +1122,26 @@ A video prompt describing a person walking on water with glass heels, leaving a 
 Walking on the impossible. Glass heels, black water, and flowers born from every step.
 ```
 
+### No. 14: 陰陽與生命之樹融合
+
+- **分類:** `風格化與非真實`
+- **來源:** `x`
+- **作者:** Viki
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2098057807979270428.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2098057807979270428.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於生成陰陽符號與生命之樹融合的電影級圖像提示。
+
+#### 提示詞
+
+```text
+A single breathtaking cinematic keyframe of a Yin-Yang symbol seamlessly merging with the Tree of Life.
+```
+
 <a id="category-5"></a>
 
 ### 多鏡頭敘事 (11)
@@ -1328,7 +1448,7 @@ MV概念风的五人韩国女团硬核大片舞段，纯黑与纯白无缝影棚
 
 <a id="category-6"></a>
 
-### 參考素材驅動 (13)
+### 參考素材驅動 (14)
 
 ### No. 1: 國風頭飾展示短片
 
@@ -1608,6 +1728,26 @@ A prompt for a cinematic video shot of a woman with averted gaze, wearing a flow
 
 ```text
 A cinematic medium shot continuing from the reference frame, featuring the woman maintaining her gaze completely averted downward and away from the lens throughout the shot. The soft silk gown gently ripples and flows with natural physics as she breathes subtly
+```
+
+### No. 14: 在農場中以蜂巢取代蘋果
+
+- **分類:** `參考素材驅動`
+- **來源:** `x`
+- **作者:** Omneky
+- **語言:** `zh-TW`
+- **影片:** [查看](https://video.twimg.com/amplify_video/2097368151818448896/vid/avc1/1280x720/6xkjziqR2iowWzLV.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2097368151818448896/vid/avc1/1280x720/6xkjziqR2iowWzLV.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個提示：將蘋果替換為蜂巢塊，並將場景設定在一個蜂蜜農場中。
+
+#### 提示詞
+
+```text
+replace the apples with honeycomb blocks and change the background to be a honey farm.
 ```
 
 <a id="category-7"></a>
@@ -2416,4 +2556,4 @@ npx tsc --noEmit
 
 > 所有提示詞僅用於學習、整理與檢索。如有內容需要移除，請提交 issue。
 
-> 此 README 為自動生成。 2026-09-09.
+> 此 README 為自動生成。 2026-09-11.

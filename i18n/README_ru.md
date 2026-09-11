@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-75%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-82%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [Browse prompts](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_ru.md#all-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **75** |
+| Total Prompts | **82** |
 | Categories | **11** |
-| Preview Videos | **73** |
-| Last Updated | **2026-09-09** |
+| Preview Videos | **80** |
+| Last Updated | **2026-09-11** |
 
 <a id="browse-by-category"></a>
 
@@ -113,11 +113,11 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 
 - [`Character Performance`](#category-1): **7**
-- [`Cinematic Lighting & Color`](#category-2): **5**
-- [`Camera Movement & One-Take`](#category-3): **6**
-- [`Stylized & Non-Real`](#category-4): **13**
+- [`Cinematic Lighting & Color`](#category-2): **7**
+- [`Camera Movement & One-Take`](#category-3): **9**
+- [`Stylized & Non-Real`](#category-4): **14**
 - [`Multi-Shot Storytelling`](#category-5): **11**
-- [`Reference-Driven Generation`](#category-6): **13**
+- [`Reference-Driven Generation`](#category-6): **14**
 - [`Audio-Synced Dialogue`](#category-7): **3**
 - [`VFX & Transitions`](#category-8): **8**
 - [`Commercial & Product`](#category-9): **7**
@@ -294,7 +294,7 @@ Dolly Parton look a like singing we miss you dolly and thank you for loving us m
 
 <a id="category-2"></a>
 
-### Cinematic Lighting & Color (5)
+### Cinematic Lighting & Color (7)
 
 ### No. 1: Desperate Hospital Chase In Cold Green Tint
 
@@ -422,9 +422,49 @@ Edit the video. For Video 1, brighten the overall lighting, adopt the soft three
 30秒短劇，9:16，電影感，現代都市黑色喜劇風格，電影級光影。
 ```
 
+### No. 6: Колониальный транспорт спасается от обрушения купола на Марсе
+
+- **Category:** `Cinematic Lighting & Color`
+- **Source:** `x`
+- **Author:** Alexandra Aisling
+- **Language:** `ru`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2098153036682047774.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2098153036682047774.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Видеопромпт, изображающий драматическую погоню на Марсе, когда массивный жилой купол катастрофически разрушается.
+
+#### Prompt
+
+```text
+A colony vehicle races across the surface of Mars toward the last human settlement. The camera follows from above. Behind it, a gigantic atmospheric breach spreads across a transparent habitat dome hundreds of kilometers wide. The entire dome begins collapsing. Dust
+```
+
+### No. 7: Путешественник прыгает в неизвестность под облаками
+
+- **Category:** `Cinematic Lighting & Color`
+- **Source:** `x`
+- **Author:** Veo Studio 🎥
+- **Language:** `ru`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2097975099684999277.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2097975099684999277.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Промпт для генерации видео о путешественнике, обнаруживающем нечто скрытое под облаками.
+
+#### Prompt
+
+```text
+A traveler takes a leap into the unknown — and finds something waiting beneath the clouds.
+```
+
 <a id="category-3"></a>
 
-### Camera Movement & One-Take (6)
+### Camera Movement & One-Take (9)
 
 ### No. 1: One-Take Actor's Emotional Rollercoaster In A Studio
 
@@ -577,9 +617,69 @@ A prompt for a continuous 30-second video of a photorealistic, biologically impo
 A single unbroken 30-second take, 16:9, mystical abyssal meadow, photoreal textures mixed with impossible biology, ultra-detailed, no cuts. Global look: a silent basin of black volcanic sand and still, clear water. No sunlight from the surface. No ordinary fish, no sharks, no
 ```
 
+### No. 7: Ботаник в соборе со стеклянными сводами
+
+- **Category:** `Camera Movement & One-Take`
+- **Source:** `x`
+- **Author:** Maya Lin
+- **Language:** `ru`
+- **Video:** [View](https://video.twimg.com/amplify_video/2097737136749629441/vid/avc1/720x1280/BM6zyc78ok-ZvlXo.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2097737136749629441/vid/avc1/720x1280/BM6zyc78ok-ZvlXo.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Ботаник проходит по коридору из виноградных лоз в пространство размером с собор со стеклянными сводами, веревочными мостами и светящимися капсулами.
+
+#### Prompt
+
+```text
+A botanist walks down a corridor of vines and the space opens into something the size of a cathedral. Glass vaulting, rope bridges, glowing pods hanging at four different depths — ten seconds, one continuous walk
+```
+
+### No. 8: Художник на лестнице с наблюдающим учеником
+
+- **Category:** `Camera Movement & One-Take`
+- **Source:** `x`
+- **Author:** Maya Lin
+- **Language:** `ru`
+- **Video:** [View](https://video.twimg.com/amplify_video/2097730537628569600/vid/avc1/720x1280/oFLKvCaidKzjdb-v.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2097730537628569600/vid/avc1/720x1280/oFLKvCaidKzjdb-v.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Описательный промпт для видео сцены, изображающей художника на лестнице, пигменты на земле, пыль в свете и движение камеры.
+
+#### Prompt
+
+```text
+A painter up a ladder, working on a canvas the size of the wall. Ground pigment in glass jars, dust in the shutter light, an apprentice watching from below - and the camera travels from the brushes on the table up to
+```
+
+### No. 9: Библиотекарь открывает книгу с магическим светом
+
+- **Category:** `Camera Movement & One-Take`
+- **Source:** `x`
+- **Author:** Misa Rae
+- **Language:** `ru`
+- **Video:** [View](https://video.twimg.com/amplify_video/2097712945090396161/vid/avc1/1280x720/UQPzcBiIO6LWjPUJ.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2097712945090396161/vid/avc1/1280x720/UQPzcBiIO6LWjPUJ.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Видео промпт, описывающий библиотекаря, открывающего старую книгу, из которой исходит свет, в комнате с корнями деревьев и светом фонарей.
+
+#### Prompt
+
+```text
+A librarian opens an old book and the light comes out of the page. Tree roots, lantern light, dust in the air - and the set holds steady for ten seconds while the camera pushes from the far wall down to her hands.
+```
+
 <a id="category-4"></a>
 
-### Stylized & Non-Real (13)
+### Stylized & Non-Real (14)
 
 ### No. 1: Biomechanical Soldier In Post-Apocalyptic Battle
 
@@ -1029,6 +1129,26 @@ A video prompt describing a person walking on water with glass heels, leaving a 
 Walking on the impossible. Glass heels, black water, and flowers born from every step.
 ```
 
+### No. 14: Слияние Инь-Ян с Древом Жизни
+
+- **Category:** `Stylized & Non-Real`
+- **Source:** `x`
+- **Author:** Viki
+- **Language:** `ru`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2098057807979270428.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2098057807979270428.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Промпт для создания кинематографичного изображения символа Инь-Ян, сливающегося с Древом Жизни.
+
+#### Prompt
+
+```text
+A single breathtaking cinematic keyframe of a Yin-Yang symbol seamlessly merging with the Tree of Life.
+```
+
 <a id="category-5"></a>
 
 ### Multi-Shot Storytelling (11)
@@ -1362,7 +1482,7 @@ Extreme close-up on the face, the woman slowly closes her eyes by the car window
 
 <a id="category-6"></a>
 
-### Reference-Driven Generation (13)
+### Reference-Driven Generation (14)
 
 ### No. 1: Static Frame Chinese Hair Ornament Showcase
 
@@ -1640,6 +1760,26 @@ A prompt for a cinematic video shot of a woman with averted gaze, wearing a flow
 
 ```text
 A cinematic medium shot continuing from the reference frame, featuring the woman maintaining her gaze completely averted downward and away from the lens throughout the shot. The soft silk gown gently ripples and flows with natural physics as she breathes subtly
+```
+
+### No. 14: Заменить яблоки на соты на ферме
+
+- **Category:** `Reference-Driven Generation`
+- **Source:** `x`
+- **Author:** Omneky
+- **Language:** `ru`
+- **Video:** [View](https://video.twimg.com/amplify_video/2097368151818448896/vid/avc1/1280x720/6xkjziqR2iowWzLV.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2097368151818448896/vid/avc1/1280x720/6xkjziqR2iowWzLV.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Промпт для замены яблок на блоки сотового меда и создания сцены на медовой ферме.
+
+#### Prompt
+
+```text
+replace the apples with honeycomb blocks and change the background to be a honey farm.
 ```
 
 <a id="category-7"></a>
@@ -2495,4 +2635,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-09-09.
+> This README is auto-generated. 2026-09-11.
