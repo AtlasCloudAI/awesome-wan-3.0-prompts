@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-82%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-93%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [Browse prompts](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_ko.md#all-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,9 +102,9 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **82** |
+| Total Prompts | **93** |
 | Categories | **11** |
-| Preview Videos | **80** |
+| Preview Videos | **91** |
 | Last Updated | **2026-12-09** |
 
 <a id="browse-by-category"></a>
@@ -112,11 +112,11 @@ Every prompt record keeps its category, source platform, author, source link, in
 ## 🏷️ Browse by Category
 
 
-- [`Character Performance`](#category-1): **7**
-- [`Cinematic Lighting & Color`](#category-2): **7**
+- [`Character Performance`](#category-1): **10**
+- [`Cinematic Lighting & Color`](#category-2): **9**
 - [`Camera Movement & One-Take`](#category-3): **9**
-- [`Stylized & Non-Real`](#category-4): **14**
-- [`Multi-Shot Storytelling`](#category-5): **11**
+- [`Stylized & Non-Real`](#category-4): **16**
+- [`Multi-Shot Storytelling`](#category-5): **15**
 - [`Reference-Driven Generation`](#category-6): **14**
 - [`Audio-Synced Dialogue`](#category-7): **3**
 - [`VFX & Transitions`](#category-8): **8**
@@ -131,7 +131,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 <a id="category-1"></a>
 
-### Character Performance (7)
+### Character Performance (10)
 
 ### No. 1: Graduation Day Worry
 
@@ -292,9 +292,69 @@ Reshape the plot of @Video1 so that the man directly picks up the guitar and sta
 Dolly Parton look a like singing we miss you dolly and thank you for loving us make it a drag show
 ```
 
+### No. 8: 아늑한 거실에서 카메라에 이야기하는 여성
+
+- **Category:** `Character Performance`
+- **Source:** `x`
+- **Author:** Endrew Cruz
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2130376872844571045.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130376872844571045.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+아늑한 가디건을 입은 금발 여성이 해질녘에 안락의자에 앉아 이야기를 나누는 모습.
+
+#### Prompt
+
+```text
+A medium shot of an attractive young blonde woman with a ponytail, wearing wired earphones and a beige cardigan, sitting cozily in a cream-colored armchair in a warmly lit, rustic living room. She speaks directly to the camera with expressive gestures, leaning forward slightly as twilight falls outside the window in the background.
+```
+
+### No. 9: 소총을 든 근육질 남성의 체육관 운동
+
+- **Category:** `Character Performance`
+- **Source:** `x`
+- **Author:** 𝗛𝗮𝗺𝗶𝗱
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2130355727961411885.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130355727961411885.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+전술 장비와 미국 국기 모자를 쓴 근육질 남성이 체육관에서 이두근 컬 운동을 하는 모습.
+
+#### Prompt
+
+```text
+A muscular man with a beard, wearing sunglasses, an American flag baseball cap, and a rifle slung on his back, is working out in a gym. He is wearing a grey athletic long-sleeve shirt and is performing dumbbell bicep curls. The camera is positioned at a medium close-up, panning slightly to follow his movement as he lifts the heavy dumbbells. The gym has industrial lighting, metal walls, and other gym equipment in the background.
+```
+
+### No. 10: 남성이 저승사자를 만나는 동안 우는 여성
+
+- **Category:** `Character Performance`
+- **Source:** `x`
+- **Author:** Zack
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2130226073388605667.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130226073388605667.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+슬픈 젊은 여성이 저승사자와 함께 떠나는 할아버지에게 작별 인사를 하는 장면.
+
+#### Prompt
+
+```text
+A cinematic shot of a young woman crying at a doorway as an older man says goodbye to the Grim Reaper.
+```
+
 <a id="category-2"></a>
 
-### Cinematic Lighting & Color (7)
+### Cinematic Lighting & Color (9)
 
 ### No. 1: Desperate Hospital Chase In Cold Green Tint
 
@@ -460,6 +520,46 @@ A colony vehicle races across the surface of Mars toward the last human settleme
 
 ```text
 A traveler takes a leap into the unknown — and finds something waiting beneath the clouds.
+```
+
+### No. 8: 석양에 고가교를 달리는 빨간 증기 기관차
+
+- **Category:** `Cinematic Lighting & Color`
+- **Source:** `x`
+- **Author:** 陆见山 · Lu Jianshan
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2130495396531327243.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130495396531327243.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+안개 낀 소나무 숲 속 석양의 돌 고가교를 가로지르는 빨간 증기 기관차를 드론 촬영한 영상.
+
+#### Prompt
+
+```text
+A cinematic drone shot of a classic red steam train traveling across a grand stone viaduct, surrounded by a lush pine forest in a mountainous valley during golden hour sunrise, warm sun rays filtering through the mist, smooth forward tracking camera movement.
+```
+
+### No. 9: 침실에서 선글라스를 고치는 패셔너블한 여성
+
+- **Category:** `Cinematic Lighting & Color`
+- **Source:** `x`
+- **Author:** FloyoAI
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2130339122921472048.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130339122921472048.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+밝고 햇살 가득한 침실 내부에서 캐주얼한 여름 복장을 한 스타일리시한 금발 여성이 포즈를 취하며 선글라스를 고치는 장면.
+
+#### Prompt
+
+```text
+A cinematic shot of a fashionable blonde woman wearing sunglasses, a white tank top, denim shorts, and a scarf around her neck, standing in a bright cozy bedroom and adjusting her sunglasses while smiling at the camera, smooth camera pan, warm natural lighting
 ```
 
 <a id="category-3"></a>
@@ -679,7 +779,7 @@ A librarian opens an old book and the light comes out of the page. Tree roots, l
 
 <a id="category-4"></a>
 
-### Stylized & Non-Real (14)
+### Stylized & Non-Real (16)
 
 ### No. 1: Biomechanical Soldier In Post-Apocalyptic Battle
 
@@ -1149,9 +1249,49 @@ Walking on the impossible. Glass heels, black water, and flowers born from every
 A single breathtaking cinematic keyframe of a Yin-Yang symbol seamlessly merging with the Tree of Life.
 ```
 
+### No. 15: 혼란스러운 소방대원들의 흑백 슬랩스틱 코미디
+
+- **Category:** `Stylized & Non-Real`
+- **Source:** `x`
+- **Author:** 1974titsucker
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2130371367539179667.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130371367539179667.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+어설픈 남성들이 이루는 소화전 체인으로 물난리를 일으키는 혼란스러운 상황.
+
+#### Prompt
+
+```text
+A cinematic, vintage black-and-white comedy clip depicting a chaotic urban street scene where a group of clumsy firefighters in suits and helmets form a bucket brigade to put out a distant fire, but accidentally drench each other and a passing elegant woman in fur; shot with a static wide-angle lens capturing physical slapstick comedy, exaggerated facial expressions, and splashing water.
+```
+
+### No. 16: 커피 광고 제작을 위한 애니메이션 튜토리얼
+
+- **Category:** `Stylized & Non-Real`
+- **Source:** `x`
+- **Author:** 剑的 AI 实验室
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2130300342801670651.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130300342801670651.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+AI 생성 커피 광고를 만들기 위한 5단계 방법을 상세히 설명하는 교육용 애니메이션 영상.
+
+#### Prompt
+
+```text
+An animated video explaining a 5-step tutorial on making a 15-second coffee advertisement using AI, featuring simple line drawings and vector graphics on a clean white background, with dynamic camera cuts and text overlays.
+```
+
 <a id="category-5"></a>
 
-### Multi-Shot Storytelling (11)
+### Multi-Shot Storytelling (15)
 
 ### No. 1: Night Lake Encounter With Giant Transparent Plant
 
@@ -1478,6 +1618,86 @@ Rear-seat perspective inside a moving car, the same woman in profile, her hand r
 
 Shot 4 [23s-30s]
 Extreme close-up on the face, the woman slowly closes her eyes by the car window, revealing a serene and resolved expression. Raindrops slowly slide down the window glass, the focus gradually shifts to the raindrops on the glass, the background figure blurs, the image gradually fades to black, Wong Kar-wai style cinematic feel, deep and fluid.
+```
+
+### No. 12: 고딕 도시에서 마법의 변신을 일으키는 여전사
+
+- **Category:** `Multi-Shot Storytelling`
+- **Source:** `x`
+- **Author:** Marco Di Giacomo
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2130385209417732260.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130385209417732260.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+은발의 여전사가 마법 수정을 사용하여 유령을 물리치고 공중에 떠 있는 판타지 도시에서 동료를 되살리는 장면.
+
+#### Prompt
+
+```text
+A cinematic, dark fantasy video of a silver-haired warrior woman walking through a gothic floating city above clouds, holding a magical staff and a glowing green crystal. She encounters a ghostly apparition, battles it, and later uses the crystal to revive her fallen companion, transforming the gloomy world into a vibrant kingdom.
+```
+
+### No. 13: 캐릭터 이름이 등장하는 도주형 강도 계획
+
+- **Category:** `Multi-Shot Storytelling`
+- **Source:** `x`
+- **Author:** Pavel Vershinin
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2130301382137667626.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130301382137667626.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+세 남성이 강도 계획을 세우지만 거대한 경비견에게 쫓기며 계획이 틀어지는 상황.
+
+#### Prompt
+
+```text
+A cinematic sequence of three men planning a heist, switching between close-ups of each character with their names appearing on screen, Riza the mastermind stirring tea, Toothpick chewing on a toothpick, and Cemil looking regretful, followed by action scenes of them running away from a massive Kangal guard dog in a cobblestone alley at night, captured in a dramatic movie trailer style with quick cuts and suspenseful lighting
+```
+
+### No. 14: 산업용 부두에서 괴물로부터 도망치는 여성
+
+- **Category:** `Multi-Shot Storytelling`
+- **Source:** `x`
+- **Author:** Aleena Amir
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2130300535802830935.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130300535802830935.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+빨간 머리 여성이 안개 낀 부두에서 무시무시한 생명체로부터 필사적으로 도망쳐 바다로 뛰어드는 장면.
+
+#### Prompt
+
+```text
+A cinematic shot of a young woman with vibrant red hair, wearing a black mesh top, frantically running across a wet, misty, industrial metal pier. Behind her, a pale, emaciated, monstrous creature with elongated limbs relentlessly pursues her. The camera tracks closely in front of her as she runs, then cuts to dynamic angles as she leaps off the pier into the dark ocean below. Underwater shots show her swimming swiftly as the creature dives in pursuit. The mood is tense and terrifying, with cool, desaturated color tones and dramatic action camerawork.
+```
+
+### No. 15: 바다에서 괴물을 피해 도망치는 동아시아 여성
+
+- **Category:** `Multi-Shot Storytelling`
+- **Source:** `x`
+- **Author:** Aria Westcott
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2130228886482964842.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130228886482964842.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+빨간 머리 여성이 안개 낀 부두에서 무서운 생명체로부터 도망쳐 탈출하기 위해 바다로 뛰어드는 장면.
+
+#### Prompt
+
+```text
+Cinematic shot of a young East Asian woman with bright red hair and freckles, wearing a black mesh top and black pants, running in panic along a desolate, foggy, rusted metal pier over a dark ocean. She is being chased by a terrifying, pale, emaciated humanoid creature with elongated limbs. She reaches the edge and dives off the pier into the freezing water. Underwater shots show her swimming swiftly while the creature pursues her from beneath. She surfaces, gasping for air, and continues swimming desperately as the creature stalks her from above and below. The mood is tense, dark, and thrilling, with cool, desaturated tones and atmospheric fog.
 ```
 
 <a id="category-6"></a>

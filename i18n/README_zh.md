@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-82%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-93%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [浏览提示词](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_zh.md#all-prompts) | [提交提示词](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [获取 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,9 +102,9 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 
 | 指标 | 数量 |
 |--------|-------|
-| 提示词总数 | **82** |
+| 提示词总数 | **93** |
 | 分类数 | **11** |
-| 预览视频数 | **80** |
+| 预览视频数 | **91** |
 | 最后更新 | **2026-12-09** |
 
 <a id="browse-by-category"></a>
@@ -112,11 +112,11 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 ## 🏷️ 按分类浏览
 
 
-- [`角色表演`](#category-1): **7**
-- [`光影与色彩`](#category-2): **7**
+- [`角色表演`](#category-1): **10**
+- [`光影与色彩`](#category-2): **9**
 - [`运镜与一镜到底`](#category-3): **9**
-- [`风格化与非真实`](#category-4): **14**
-- [`多镜头叙事`](#category-5): **11**
+- [`风格化与非真实`](#category-4): **16**
+- [`多镜头叙事`](#category-5): **15**
 - [`参考素材驱动`](#category-6): **14**
 - [`音画同生与台词`](#category-7): **3**
 - [`特效与转场`](#category-8): **8**
@@ -131,7 +131,7 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 
 <a id="category-1"></a>
 
-### 角色表演 (7)
+### 角色表演 (10)
 
 ### No. 1: 毕业女孩的忧虑独白
 
@@ -290,9 +290,69 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 Dolly Parton look a like singing we miss you dolly and thank you for loving us make it a drag show
 ```
 
+### No. 8: 舒适客厅中面对镜头讲述的女子
+
+- **分类:** `角色表演`
+- **来源:** `x`
+- **作者:** Endrew Cruz
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2130376872844571045.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130376872844571045.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一位金发女子穿着舒适的毛衣，在暮色中坐在扶手椅上分享故事。
+
+#### 提示词
+
+```text
+A medium shot of an attractive young blonde woman with a ponytail, wearing wired earphones and a beige cardigan, sitting cozily in a cream-colored armchair in a warmly lit, rustic living room. She speaks directly to the camera with expressive gestures, leaning forward slightly as twilight falls outside the window in the background.
+```
+
+### No. 9: 健身房中持步枪锻炼的肌肉男
+
+- **分类:** `角色表演`
+- **来源:** `x`
+- **作者:** 𝗛𝗮𝗺𝗶𝗱
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2130355727961411885.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130355727961411885.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一位身穿战术装备、头戴美国国旗帽的肌肉男在健身房中进行二头弯举训练。
+
+#### 提示词
+
+```text
+A muscular man with a beard, wearing sunglasses, an American flag baseball cap, and a rifle slung on his back, is working out in a gym. He is wearing a grey athletic long-sleeve shirt and is performing dumbbell bicep curls. The camera is positioned at a medium close-up, panning slightly to follow his movement as he lifts the heavy dumbbells. The gym has industrial lighting, metal walls, and other gym equipment in the background.
+```
+
+### No. 10: 女子哭泣中男子遇见死神
+
+- **分类:** `角色表演`
+- **来源:** `x`
+- **作者:** Zack
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2130226073388605667.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130226073388605667.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一位悲伤的年轻女子与即将随死神离去的祖父道别。
+
+#### 提示词
+
+```text
+A cinematic shot of a young woman crying at a doorway as an older man says goodbye to the Grim Reaper.
+```
+
 <a id="category-2"></a>
 
-### 光影与色彩 (7)
+### 光影与色彩 (9)
 
 ### No. 1: 女子医院走廊绝望求助
 
@@ -447,6 +507,46 @@ A colony vehicle races across the surface of Mars toward the last human settleme
 
 ```text
 A traveler takes a leap into the unknown — and finds something waiting beneath the clouds.
+```
+
+### No. 8: 日出时高架桥上的红色蒸汽火车
+
+- **分类:** `光影与色彩`
+- **来源:** `x`
+- **作者:** 陆见山 · Lu Jianshan
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2130495396531327243.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130495396531327243.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+无人机镜头捕捉到一列红色蒸汽火车在日出时分穿过雾气缭绕的松林中的石砌高架桥。
+
+#### 提示词
+
+```text
+A cinematic drone shot of a classic red steam train traveling across a grand stone viaduct, surrounded by a lush pine forest in a mountainous valley during golden hour sunrise, warm sun rays filtering through the mist, smooth forward tracking camera movement.
+```
+
+### No. 9: 卧室内调整太阳镜的时尚女子
+
+- **分类:** `光影与色彩`
+- **来源:** `x`
+- **作者:** FloyoAI
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2130339122921472048.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130339122921472048.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一位穿着休闲夏装、风格时尚的金发女子在明亮阳光照射的卧室内摆姿势并调整太阳镜。
+
+#### 提示词
+
+```text
+A cinematic shot of a fashionable blonde woman wearing sunglasses, a white tank top, denim shorts, and a scarf around her neck, standing in a bright cozy bedroom and adjusting her sunglasses while smiling at the camera, smooth camera pan, warm natural lighting
 ```
 
 <a id="category-3"></a>
@@ -665,7 +765,7 @@ A librarian opens an old book and the light comes out of the page. Tree roots, l
 
 <a id="category-4"></a>
 
-### 风格化与非真实 (14)
+### 风格化与非真实 (16)
 
 ### No. 1: 遗骸士兵的终末战场
 
@@ -1142,9 +1242,49 @@ Walking on the impossible. Glass heels, black water, and flowers born from every
 A single breathtaking cinematic keyframe of a Yin-Yang symbol seamlessly merging with the Tree of Life.
 ```
 
+### No. 15: 黑白闹剧：混乱的消防员滑稽戏
+
+- **分类:** `风格化与非真实`
+- **来源:** `x`
+- **作者:** 1974titsucker
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2130371367539179667.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130371367539179667.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一群笨手笨脚的男人组成水桶传递队，制造了一场水花四溅的混乱场面。
+
+#### 提示词
+
+```text
+A cinematic, vintage black-and-white comedy clip depicting a chaotic urban street scene where a group of clumsy firefighters in suits and helmets form a bucket brigade to put out a distant fire, but accidentally drench each other and a passing elegant woman in fur; shot with a static wide-angle lens capturing physical slapstick comedy, exaggerated facial expressions, and splashing water.
+```
+
+### No. 16: 咖啡广告创作的动画教程
+
+- **分类:** `风格化与非真实`
+- **来源:** `x`
+- **作者:** 剑的 AI 实验室
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2130300342801670651.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130300342801670651.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一部教学动画视频，详细介绍了创建AI生成咖啡广告的五步方法。
+
+#### 提示词
+
+```text
+An animated video explaining a 5-step tutorial on making a 15-second coffee advertisement using AI, featuring simple line drawings and vector graphics on a clean white background, with dynamic camera cuts and text overlays.
+```
+
 <a id="category-5"></a>
 
-### 多镜头叙事 (11)
+### 多镜头叙事 (15)
 
 ### No. 1: 少年夜探发光巨植
 
@@ -1444,6 +1584,86 @@ MV概念风的五人韩国女团硬核大片舞段，纯黑与纯白无缝影棚
 
 镜头 4：最后的凝望（00:23 - 00:30）
 极近面部特写，女子在车窗旁缓缓闭上双眼，流露出沉静而释怀的表情。雨滴在车窗玻璃上缓缓滑落，焦距逐渐转移到玻璃雨滴上，背景人物虚化，画面逐渐淡出黑屏，王家卫风格电影感，深情且流畅。
+```
+
+### No. 12: 哥特城市中女战士的魔法蜕变
+
+- **分类:** `多镜头叙事`
+- **来源:** `x`
+- **作者:** Marco Di Giacomo
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2130385209417732260.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130385209417732260.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一位银发女战士在漂浮的奇幻城市中使用魔法水晶击败幽灵，并恢复了同伴的生命。
+
+#### 提示词
+
+```text
+A cinematic, dark fantasy video of a silver-haired warrior woman walking through a gothic floating city above clouds, holding a magical staff and a glowing green crystal. She encounters a ghostly apparition, battles it, and later uses the crystal to revive her fallen companion, transforming the gloomy world into a vibrant kingdom.
+```
+
+### No. 13: 角色名标注的抢劫计划追逐战
+
+- **分类:** `多镜头叙事`
+- **来源:** `x`
+- **作者:** Pavel Vershinin
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2130301382137667626.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130301382137667626.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+三名男子策划了一起抢劫案，却在被一只巨大的护卫犬追赶时出了岔子。
+
+#### 提示词
+
+```text
+A cinematic sequence of three men planning a heist, switching between close-ups of each character with their names appearing on screen, Riza the mastermind stirring tea, Toothpick chewing on a toothpick, and Cemil looking regretful, followed by action scenes of them running away from a massive Kangal guard dog in a cobblestone alley at night, captured in a dramatic movie trailer style with quick cuts and suspenseful lighting
+```
+
+### No. 14: 工业码头女子逃离怪物
+
+- **分类:** `多镜头叙事`
+- **来源:** `x`
+- **作者:** Aleena Amir
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2130300535802830935.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130300535802830935.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一位红发女子在雾气弥漫的码头上拼命逃离一只可怕的生物，并跳入海中。
+
+#### 提示词
+
+```text
+A cinematic shot of a young woman with vibrant red hair, wearing a black mesh top, frantically running across a wet, misty, industrial metal pier. Behind her, a pale, emaciated, monstrous creature with elongated limbs relentlessly pursues her. The camera tracks closely in front of her as she runs, then cuts to dynamic angles as she leaps off the pier into the dark ocean below. Underwater shots show her swimming swiftly as the creature dives in pursuit. The mood is tense and terrifying, with cool, desaturated color tones and dramatic action camerawork.
+```
+
+### No. 15: 东亚女子海中逃离生物
+
+- **分类:** `多镜头叙事`
+- **来源:** `x`
+- **作者:** Aria Westcott
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2130228886482964842.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130228886482964842.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一位红发女子在雾蒙蒙的码头上逃离可怕的生物，随后跳入海中以求脱身。
+
+#### 提示词
+
+```text
+Cinematic shot of a young East Asian woman with bright red hair and freckles, wearing a black mesh top and black pants, running in panic along a desolate, foggy, rusted metal pier over a dark ocean. She is being chased by a terrifying, pale, emaciated humanoid creature with elongated limbs. She reaches the edge and dives off the pier into the freezing water. Underwater shots show her swimming swiftly while the creature pursues her from beneath. She surfaces, gasping for air, and continues swimming desperately as the creature stalks her from above and below. The mood is tense, dark, and thrilling, with cool, desaturated tones and atmospheric fog.
 ```
 
 <a id="category-6"></a>
