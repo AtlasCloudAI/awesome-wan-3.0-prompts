@@ -1852,5 +1852,145 @@
       "images": [],
       "video": "media/wan-3.0/x_2130226073388605667.mp4"
     }
+  },
+  {
+    "id": "x_2130736489680060465",
+    "sort_order": 109,
+    "title": "Anziana Donna Alla Fermata dell'Autobus Innevata",
+    "description": "Un'anziana donna si gode un piccolo cioccolatino mentre aspetta da sola alla fermata dell'autobus innevata in una fredda notte invernale.",
+    "prompt": "A cinematic shot of an elderly woman sitting alone at a snowy bus stop on a cold winter night, gently unwrapping a small foil-wrapped chocolate Santa Claus and smiling, with snow falling around her and city lights blurring in the background.",
+    "category": "Cinematic Lighting & Color",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2130736489680060465.mp4",
+    "author_name": "StoryDirector",
+    "source_platform": "x",
+    "source_link": "https://x.com/StoryDirectorHQ/status/2130736489680060465",
+    "language": "it",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2130736489680060465",
+      "x_author_handle": "StoryDirectorHQ",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Cinematic Lighting & Color"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2130736489680060465.mp4"
+    }
+  },
+  {
+    "id": "x_2130686744534327682",
+    "sort_order": 112,
+    "title": "Robot Con Trofeo In Ambientazione Sci-Fi",
+    "description": "Grok Imagine prende il comando su Vercel per i numeri e le richieste di generazione video, superando i concorrenti.",
+    "prompt": "A futuristic humanoid robot holds a gold trophy in one hand and a high-tech camera in the other, standing against a dark blue sci-fi background with glowing data graphs and neon lines. Cinematic lighting, photorealistic style, sharp focus on the robot, subtle camera zoom, and ambient particle effects.",
+    "category": "Camera Movement & One-Take",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2130686744534327682.mp4",
+    "author_name": "X Love you|JumpStyle|爱你|प्यार|Te amo|Je t'aime|Yêu",
+    "source_platform": "x",
+    "source_link": "https://x.com/tqqq80/status/2130686744534327682",
+    "language": "it",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2130686744534327682",
+      "x_author_handle": "tqqq80",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Camera Movement & One-Take"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2130686744534327682.mp4"
+    }
+  },
+  {
+    "id": "x_2130633582922051784",
+    "sort_order": 114,
+    "title": "Schermo di Tipografia Verticale Con Aggiornamenti AI",
+    "description": "Questo video verticale mette in evidenza il modello AI HappyWan di Alibaba per la creazione di video continui di 45 secondi.",
+    "prompt": "A modern vertical screen showing bold sans-serif text in white, cyan, and yellow against a dark navy blue background, highlighting AI tool updates and statistics with clean typography and minimalist layout, minimalist motion graphics style.",
+    "category": "Commercial & Product",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2130633582922051784.mp4",
+    "author_name": "AI Tools Daily",
+    "source_platform": "x",
+    "source_link": "https://x.com/jundao222/status/2130633582922051784",
+    "language": "it",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2130633582922051784",
+      "x_author_handle": "jundao222",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Commercial & Product"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2130633582922051784.mp4"
+    }
+  },
+  {
+    "id": "x_2130617383203340796",
+    "sort_order": 115,
+    "title": "Donna Che Piange In Auto Al Tramonto",
+    "description": "Un primo piano di una giovane donna che piange e sorride attraverso il finestrino di un'auto mentre dice addio.",
+    "prompt": "Close-up cinematic shot of a young woman crying softly inside a car, looking through the window at someone outside. She bites her lower lip, tears welling up in her eyes, then manages a bittersweet, emotional smile while whispering goodbye. Natural soft sunset lighting, realistic skin texture and emotions, shallow depth of field, steady handheld camera movement.",
+    "category": "Character Performance",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2130617383203340796.mp4",
+    "author_name": "Ezekiel Woods",
+    "source_platform": "x",
+    "source_link": "https://x.com/ezekielw637/status/2130617383203340796",
+    "language": "it",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2130617383203340796",
+      "x_author_handle": "ezekielw637",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Character Performance"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2130617383203340796.mp4"
+    }
+  },
+  {
+    "id": "x_2130612482972778598",
+    "sort_order": 116,
+    "title": "Balzo dell'Assassino Dalla Cattedrale Al Tramonto",
+    "description": "Un assassino compie un drammatico salto della fede dalla torre di una cattedrale in un carro di fieno al tramonto.",
+    "prompt": "A cinematic, wide-angle tracking shot of an assassin in a white hood and robes performing a dramatic leap of faith from a high Italian renaissance cathedral tower down into a cart full of hay in a cobblestone town square at sunset, cinematic lighting, dramatic camera tracking and quick cuts, high-octane action sequence style.",
+    "category": "Multi-Shot Storytelling",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2130612482972778598.mp4",
+    "author_name": "FlowWallAI",
+    "source_platform": "x",
+    "source_link": "https://x.com/flowwallai/status/2130612482972778598",
+    "language": "it",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2130612482972778598",
+      "x_author_handle": "flowwallai",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Multi-Shot Storytelling"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2130612482972778598.mp4"
+    }
   }
 ]

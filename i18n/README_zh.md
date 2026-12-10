@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-93%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-98%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [浏览提示词](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_zh.md#all-prompts) | [提交提示词](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [获取 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,25 +102,25 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 
 | 指标 | 数量 |
 |--------|-------|
-| 提示词总数 | **93** |
+| 提示词总数 | **98** |
 | 分类数 | **11** |
-| 预览视频数 | **91** |
-| 最后更新 | **2026-12-09** |
+| 预览视频数 | **96** |
+| 最后更新 | **2026-12-10** |
 
 <a id="browse-by-category"></a>
 
 ## 🏷️ 按分类浏览
 
 
-- [`角色表演`](#category-1): **10**
-- [`光影与色彩`](#category-2): **9**
-- [`运镜与一镜到底`](#category-3): **9**
+- [`角色表演`](#category-1): **11**
+- [`光影与色彩`](#category-2): **10**
+- [`运镜与一镜到底`](#category-3): **10**
 - [`风格化与非真实`](#category-4): **16**
-- [`多镜头叙事`](#category-5): **15**
+- [`多镜头叙事`](#category-5): **16**
 - [`参考素材驱动`](#category-6): **14**
 - [`音画同生与台词`](#category-7): **3**
 - [`特效与转场`](#category-8): **8**
-- [`商业与产品`](#category-9): **7**
+- [`商业与产品`](#category-9): **8**
 - [`创意脑洞`](#category-10): **1**
 - [`中式古典与文学意境`](#category-11): **1**
 
@@ -131,7 +131,7 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 
 <a id="category-1"></a>
 
-### 角色表演 (10)
+### 角色表演 (11)
 
 ### No. 1: 毕业女孩的忧虑独白
 
@@ -350,9 +350,29 @@ A muscular man with a beard, wearing sunglasses, an American flag baseball cap, 
 A cinematic shot of a young woman crying at a doorway as an older man says goodbye to the Grim Reaper.
 ```
 
+### No. 11: 日落时分车内哭泣的女子
+
+- **分类:** `角色表演`
+- **来源:** `x`
+- **作者:** Ezekiel Woods
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2130617383203340796.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130617383203340796.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+特写镜头：一位年轻女子在告别时，透过车窗又哭又笑。
+
+#### 提示词
+
+```text
+Close-up cinematic shot of a young woman crying softly inside a car, looking through the window at someone outside. She bites her lower lip, tears welling up in her eyes, then manages a bittersweet, emotional smile while whispering goodbye. Natural soft sunset lighting, realistic skin texture and emotions, shallow depth of field, steady handheld camera movement.
+```
+
 <a id="category-2"></a>
 
-### 光影与色彩 (9)
+### 光影与色彩 (10)
 
 ### No. 1: 女子医院走廊绝望求助
 
@@ -549,9 +569,29 @@ A cinematic drone shot of a classic red steam train traveling across a grand sto
 A cinematic shot of a fashionable blonde woman wearing sunglasses, a white tank top, denim shorts, and a scarf around her neck, standing in a bright cozy bedroom and adjusting her sunglasses while smiling at the camera, smooth camera pan, warm natural lighting
 ```
 
+### No. 10: 雪夜公交站的老妇人
+
+- **分类:** `光影与色彩`
+- **来源:** `x`
+- **作者:** StoryDirector
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2130736489680060465.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130736489680060465.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+在寒冷的冬夜，一位老妇人独自在雪天的公交站等待，正享受着一小块巧克力。
+
+#### 提示词
+
+```text
+A cinematic shot of an elderly woman sitting alone at a snowy bus stop on a cold winter night, gently unwrapping a small foil-wrapped chocolate Santa Claus and smiling, with snow falling around her and city lights blurring in the background.
+```
+
 <a id="category-3"></a>
 
-### 运镜与一镜到底 (9)
+### 运镜与一镜到底 (10)
 
 ### No. 1: 片场导演与小鲜肉的极限表情挑战
 
@@ -761,6 +801,26 @@ A painter up a ladder, working on a canvas the size of the wall. Ground pigment 
 
 ```text
 A librarian opens an old book and the light comes out of the page. Tree roots, lantern light, dust in the air - and the set holds steady for ten seconds while the camera pushes from the far wall down to her hands.
+```
+
+### No. 10: 科幻场景中手持奖杯的机器人
+
+- **分类:** `运镜与一镜到底`
+- **来源:** `x`
+- **作者:** X Love you|JumpStyle|爱你|प्यार|Te amo|Je t'aime|Yêu
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2130686744534327682.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130686744534327682.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+Grok Imagine 在 Vercel 上的视频生成数量和请求量领先，超过了竞争对手。
+
+#### 提示词
+
+```text
+A futuristic humanoid robot holds a gold trophy in one hand and a high-tech camera in the other, standing against a dark blue sci-fi background with glowing data graphs and neon lines. Cinematic lighting, photorealistic style, sharp focus on the robot, subtle camera zoom, and ambient particle effects.
 ```
 
 <a id="category-4"></a>
@@ -1284,7 +1344,7 @@ An animated video explaining a 5-step tutorial on making a 15-second coffee adve
 
 <a id="category-5"></a>
 
-### 多镜头叙事 (15)
+### 多镜头叙事 (16)
 
 ### No. 1: 少年夜探发光巨植
 
@@ -1664,6 +1724,26 @@ A cinematic shot of a young woman with vibrant red hair, wearing a black mesh to
 
 ```text
 Cinematic shot of a young East Asian woman with bright red hair and freckles, wearing a black mesh top and black pants, running in panic along a desolate, foggy, rusted metal pier over a dark ocean. She is being chased by a terrifying, pale, emaciated humanoid creature with elongated limbs. She reaches the edge and dives off the pier into the freezing water. Underwater shots show her swimming swiftly while the creature pursues her from beneath. She surfaces, gasping for air, and continues swimming desperately as the creature stalks her from above and below. The mood is tense, dark, and thrilling, with cool, desaturated tones and atmospheric fog.
+```
+
+### No. 16: 刺客日落时从大教堂跃下
+
+- **分类:** `多镜头叙事`
+- **来源:** `x`
+- **作者:** FlowWallAI
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2130612482972778598.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130612482972778598.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+刺客在日落时分从大教堂塔楼进行了一次戏剧性的信仰之跃，跳入干草车。
+
+#### 提示词
+
+```text
+A cinematic, wide-angle tracking shot of an assassin in a white hood and robes performing a dramatic leap of faith from a high Italian renaissance cathedral tower down into a cart full of hay in a cobblestone town square at sunset, cinematic lighting, dramatic camera tracking and quick cuts, high-octane action sequence style.
 ```
 
 <a id="category-6"></a>
@@ -2244,7 +2324,7 @@ replace the apples with honeycomb blocks and change the background to be a honey
 
 <a id="category-9"></a>
 
-### 商业与产品 (7)
+### 商业与产品 (8)
 
 ### No. 1: 产品发布动态视频
 
@@ -2399,6 +2479,26 @@ H1-2026跨境电商月度GMV.xlsx
 一、STYLE LOCK
 [STYLE LOCK]
 Style: Apple keynote-grade product film, photoreal CGI blended with live-action
+```
+
+### No. 8: 展示AI更新的垂直排版屏幕
+
+- **分类:** `商业与产品`
+- **来源:** `x`
+- **作者:** AI Tools Daily
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2130633582922051784.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130633582922051784.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+这段垂直视频突出了阿里巴巴的HappyWan AI模型，用于创建连续的45秒视频。
+
+#### 提示词
+
+```text
+A modern vertical screen showing bold sans-serif text in white, cyan, and yellow against a dark navy blue background, highlighting AI tool updates and statistics with clean typography and minimalist layout, minimalist motion graphics style.
 ```
 
 <a id="category-10"></a>
@@ -2776,4 +2876,4 @@ npx tsc --noEmit
 
 > 所有提示词仅用于学习、整理和检索。如有内容需要移除，请提交 issue。
 
-> 此 README 为自动生成。 2026-12-09.
+> 此 README 为自动生成。 2026-12-10.

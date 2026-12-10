@@ -1852,5 +1852,145 @@
       "images": [],
       "video": "media/wan-3.0/x_2130226073388605667.mp4"
     }
+  },
+  {
+    "id": "x_2130736489680060465",
+    "sort_order": 109,
+    "title": "雪中巴士站的年長婦女",
+    "description": "一位年長婦女在寒冷的冬夜裡，獨自在雪中巴士站等待時，享受著一小塊巧克力。",
+    "prompt": "A cinematic shot of an elderly woman sitting alone at a snowy bus stop on a cold winter night, gently unwrapping a small foil-wrapped chocolate Santa Claus and smiling, with snow falling around her and city lights blurring in the background.",
+    "category": "光影與色彩",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2130736489680060465.mp4",
+    "author_name": "StoryDirector",
+    "source_platform": "x",
+    "source_link": "https://x.com/StoryDirectorHQ/status/2130736489680060465",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2130736489680060465",
+      "x_author_handle": "StoryDirectorHQ",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "光影與色彩"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2130736489680060465.mp4"
+    }
+  },
+  {
+    "id": "x_2130686744534327682",
+    "sort_order": 112,
+    "title": "科幻場景中手持獎盃的機器人",
+    "description": "Grok Imagine 在 Vercel 平台上於視頻生成數量和請求方面領先，超越了競爭對手。",
+    "prompt": "A futuristic humanoid robot holds a gold trophy in one hand and a high-tech camera in the other, standing against a dark blue sci-fi background with glowing data graphs and neon lines. Cinematic lighting, photorealistic style, sharp focus on the robot, subtle camera zoom, and ambient particle effects.",
+    "category": "運鏡與一鏡到底",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2130686744534327682.mp4",
+    "author_name": "X Love you|JumpStyle|爱你|प्यार|Te amo|Je t'aime|Yêu",
+    "source_platform": "x",
+    "source_link": "https://x.com/tqqq80/status/2130686744534327682",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2130686744534327682",
+      "x_author_handle": "tqqq80",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "運鏡與一鏡到底"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2130686744534327682.mp4"
+    }
+  },
+  {
+    "id": "x_2130633582922051784",
+    "sort_order": 114,
+    "title": "帶有AI更新的垂直排版屏幕",
+    "description": "這部垂直視頻突出了阿里巴巴的 HappyWan AI 模型，用於創建連續45秒的視頻。",
+    "prompt": "A modern vertical screen showing bold sans-serif text in white, cyan, and yellow against a dark navy blue background, highlighting AI tool updates and statistics with clean typography and minimalist layout, minimalist motion graphics style.",
+    "category": "商業與產品",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2130633582922051784.mp4",
+    "author_name": "AI Tools Daily",
+    "source_platform": "x",
+    "source_link": "https://x.com/jundao222/status/2130633582922051784",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2130633582922051784",
+      "x_author_handle": "jundao222",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "商業與產品"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2130633582922051784.mp4"
+    }
+  },
+  {
+    "id": "x_2130617383203340796",
+    "sort_order": 115,
+    "title": "日落時在車中哭泣的女子",
+    "description": "一位年輕女子透過車窗哭泣和微笑告別的特寫鏡頭。",
+    "prompt": "Close-up cinematic shot of a young woman crying softly inside a car, looking through the window at someone outside. She bites her lower lip, tears welling up in her eyes, then manages a bittersweet, emotional smile while whispering goodbye. Natural soft sunset lighting, realistic skin texture and emotions, shallow depth of field, steady handheld camera movement.",
+    "category": "角色表演",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2130617383203340796.mp4",
+    "author_name": "Ezekiel Woods",
+    "source_platform": "x",
+    "source_link": "https://x.com/ezekielw637/status/2130617383203340796",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2130617383203340796",
+      "x_author_handle": "ezekielw637",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "角色表演"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2130617383203340796.mp4"
+    }
+  },
+  {
+    "id": "x_2130612482972778598",
+    "sort_order": 116,
+    "title": "刺客在日落時從大教堂躍下",
+    "description": "一名刺客在日落時從大教堂塔樓戲劇性地躍入乾草車中。",
+    "prompt": "A cinematic, wide-angle tracking shot of an assassin in a white hood and robes performing a dramatic leap of faith from a high Italian renaissance cathedral tower down into a cart full of hay in a cobblestone town square at sunset, cinematic lighting, dramatic camera tracking and quick cuts, high-octane action sequence style.",
+    "category": "多鏡頭敘事",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2130612482972778598.mp4",
+    "author_name": "FlowWallAI",
+    "source_platform": "x",
+    "source_link": "https://x.com/flowwallai/status/2130612482972778598",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2130612482972778598",
+      "x_author_handle": "flowwallai",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "多鏡頭敘事"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2130612482972778598.mp4"
+    }
   }
 ]

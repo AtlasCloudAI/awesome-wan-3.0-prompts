@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-93%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-98%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [Browse prompts](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_id.md#all-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,25 +102,25 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **93** |
+| Total Prompts | **98** |
 | Categories | **11** |
-| Preview Videos | **91** |
-| Last Updated | **2026-12-09** |
+| Preview Videos | **96** |
+| Last Updated | **2026-12-10** |
 
 <a id="browse-by-category"></a>
 
 ## 🏷️ Browse by Category
 
 
-- [`Character Performance`](#category-1): **10**
-- [`Cinematic Lighting & Color`](#category-2): **9**
-- [`Camera Movement & One-Take`](#category-3): **9**
+- [`Character Performance`](#category-1): **11**
+- [`Cinematic Lighting & Color`](#category-2): **10**
+- [`Camera Movement & One-Take`](#category-3): **10**
 - [`Stylized & Non-Real`](#category-4): **16**
-- [`Multi-Shot Storytelling`](#category-5): **15**
+- [`Multi-Shot Storytelling`](#category-5): **16**
 - [`Reference-Driven Generation`](#category-6): **14**
 - [`Audio-Synced Dialogue`](#category-7): **3**
 - [`VFX & Transitions`](#category-8): **8**
-- [`Commercial & Product`](#category-9): **7**
+- [`Commercial & Product`](#category-9): **8**
 - [`Creative Fun`](#category-10): **1**
 - [`Chinese Classical & Literary`](#category-11): **1**
 
@@ -131,7 +131,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 <a id="category-1"></a>
 
-### Character Performance (10)
+### Character Performance (11)
 
 ### No. 1: Graduation Day Worry
 
@@ -352,9 +352,29 @@ Seorang wanita muda yang sedih mengucapkan selamat tinggal pada kakeknya yang pe
 A cinematic shot of a young woman crying at a doorway as an older man says goodbye to the Grim Reaper.
 ```
 
+### No. 11: Wanita Menangis di Dalam Mobil saat Matahari Terbenam
+
+- **Category:** `Character Performance`
+- **Source:** `x`
+- **Author:** Ezekiel Woods
+- **Language:** `id`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2130617383203340796.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130617383203340796.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Close-up seorang wanita muda menangis dan tersenyum melalui jendela mobil sambil mengucapkan selamat tinggal.
+
+#### Prompt
+
+```text
+Close-up cinematic shot of a young woman crying softly inside a car, looking through the window at someone outside. She bites her lower lip, tears welling up in her eyes, then manages a bittersweet, emotional smile while whispering goodbye. Natural soft sunset lighting, realistic skin texture and emotions, shallow depth of field, steady handheld camera movement.
+```
+
 <a id="category-2"></a>
 
-### Cinematic Lighting & Color (9)
+### Cinematic Lighting & Color (10)
 
 ### No. 1: Desperate Hospital Chase In Cold Green Tint
 
@@ -562,9 +582,29 @@ Seorang wanita berambut pirang yang bergaya dengan pakaian musim panas kasual be
 A cinematic shot of a fashionable blonde woman wearing sunglasses, a white tank top, denim shorts, and a scarf around her neck, standing in a bright cozy bedroom and adjusting her sunglasses while smiling at the camera, smooth camera pan, warm natural lighting
 ```
 
+### No. 10: Wanita Lansia di Halte Bus Bersalju
+
+- **Category:** `Cinematic Lighting & Color`
+- **Source:** `x`
+- **Author:** StoryDirector
+- **Language:** `id`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2130736489680060465.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130736489680060465.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Seorang wanita lansia menikmati camilan cokelat kecil sambil menunggu sendirian di halte bus bersalju pada malam musim dingin yang dingin.
+
+#### Prompt
+
+```text
+A cinematic shot of an elderly woman sitting alone at a snowy bus stop on a cold winter night, gently unwrapping a small foil-wrapped chocolate Santa Claus and smiling, with snow falling around her and city lights blurring in the background.
+```
+
 <a id="category-3"></a>
 
-### Camera Movement & One-Take (9)
+### Camera Movement & One-Take (10)
 
 ### No. 1: One-Take Actor's Emotional Rollercoaster In A Studio
 
@@ -775,6 +815,26 @@ Deskripsi video tentang seorang pustakawan membuka buku tua, dengan cahaya yang 
 
 ```text
 A librarian opens an old book and the light comes out of the page. Tree roots, lantern light, dust in the air - and the set holds steady for ten seconds while the camera pushes from the far wall down to her hands.
+```
+
+### No. 10: Robot dengan Piala dalam Latar Fiksi Ilmiah
+
+- **Category:** `Camera Movement & One-Take`
+- **Source:** `x`
+- **Author:** X Love you|JumpStyle|爱你|प्यार|Te amo|Je t'aime|Yêu
+- **Language:** `id`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2130686744534327682.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130686744534327682.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Grok Imagine memimpin di Vercel untuk jumlah dan permintaan pembuatan video, melampaui para pesaing.
+
+#### Prompt
+
+```text
+A futuristic humanoid robot holds a gold trophy in one hand and a high-tech camera in the other, standing against a dark blue sci-fi background with glowing data graphs and neon lines. Cinematic lighting, photorealistic style, sharp focus on the robot, subtle camera zoom, and ambient particle effects.
 ```
 
 <a id="category-4"></a>
@@ -1291,7 +1351,7 @@ An animated video explaining a 5-step tutorial on making a 15-second coffee adve
 
 <a id="category-5"></a>
 
-### Multi-Shot Storytelling (15)
+### Multi-Shot Storytelling (16)
 
 ### No. 1: Night Lake Encounter With Giant Transparent Plant
 
@@ -1698,6 +1758,26 @@ Seorang wanita berambut merah berlari dari makhluk menakutkan di dermaga berkabu
 
 ```text
 Cinematic shot of a young East Asian woman with bright red hair and freckles, wearing a black mesh top and black pants, running in panic along a desolate, foggy, rusted metal pier over a dark ocean. She is being chased by a terrifying, pale, emaciated humanoid creature with elongated limbs. She reaches the edge and dives off the pier into the freezing water. Underwater shots show her swimming swiftly while the creature pursues her from beneath. She surfaces, gasping for air, and continues swimming desperately as the creature stalks her from above and below. The mood is tense, dark, and thrilling, with cool, desaturated tones and atmospheric fog.
+```
+
+### No. 16: Lompatan Sang Assassin dari Katedral saat Matahari Terbenam
+
+- **Category:** `Multi-Shot Storytelling`
+- **Source:** `x`
+- **Author:** FlowWallAI
+- **Language:** `id`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2130612482972778598.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130612482972778598.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Seorang assassin melakukan lompatan keyakinan yang dramatis dari menara katedral ke dalam gerobak jerami saat matahari terbenam.
+
+#### Prompt
+
+```text
+A cinematic, wide-angle tracking shot of an assassin in a white hood and robes performing a dramatic leap of faith from a high Italian renaissance cathedral tower down into a cart full of hay in a cobblestone town square at sunset, cinematic lighting, dramatic camera tracking and quick cuts, high-octane action sequence style.
 ```
 
 <a id="category-6"></a>
@@ -2276,7 +2356,7 @@ Edit the video. In Video 1, swap the positions of the man in the suit and the os
 
 <a id="category-9"></a>
 
-### Commercial & Product (7)
+### Commercial & Product (8)
 
 ### No. 1: Material Design Product Launch With Paper Craft
 
@@ -2438,6 +2518,26 @@ Sebuah prompt untuk menghasilkan video yang memadukan CGI fotorealistis dan live
 一、STYLE LOCK
 [STYLE LOCK]
 Style: Apple keynote-grade product film, photoreal CGI blended with live-action
+```
+
+### No. 8: Layar Tipografi Vertikal dengan Pembaruan AI
+
+- **Category:** `Commercial & Product`
+- **Source:** `x`
+- **Author:** AI Tools Daily
+- **Language:** `id`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2130633582922051784.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130633582922051784.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Video vertikal ini menyoroti model AI HappyWan milik Alibaba untuk membuat video berkelanjutan selama 45 detik.
+
+#### Prompt
+
+```text
+A modern vertical screen showing bold sans-serif text in white, cyan, and yellow against a dark navy blue background, highlighting AI tool updates and statistics with clean typography and minimalist layout, minimalist motion graphics style.
 ```
 
 <a id="category-10"></a>
@@ -2855,4 +2955,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-12-09.
+> This README is auto-generated. 2026-12-10.
