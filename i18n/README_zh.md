@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-98%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-104%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [浏览提示词](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_zh.md#all-prompts) | [提交提示词](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [获取 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,24 +102,24 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 
 | 指标 | 数量 |
 |--------|-------|
-| 提示词总数 | **98** |
+| 提示词总数 | **104** |
 | 分类数 | **11** |
-| 预览视频数 | **96** |
-| 最后更新 | **2026-12-10** |
+| 预览视频数 | **102** |
+| 最后更新 | **2026-12-11** |
 
 <a id="browse-by-category"></a>
 
 ## 🏷️ 按分类浏览
 
 
-- [`角色表演`](#category-1): **11**
+- [`角色表演`](#category-1): **14**
 - [`光影与色彩`](#category-2): **10**
 - [`运镜与一镜到底`](#category-3): **10**
-- [`风格化与非真实`](#category-4): **16**
-- [`多镜头叙事`](#category-5): **16**
+- [`风格化与非真实`](#category-4): **17**
+- [`多镜头叙事`](#category-5): **17**
 - [`参考素材驱动`](#category-6): **14**
 - [`音画同生与台词`](#category-7): **3**
-- [`特效与转场`](#category-8): **8**
+- [`特效与转场`](#category-8): **9**
 - [`商业与产品`](#category-9): **8**
 - [`创意脑洞`](#category-10): **1**
 - [`中式古典与文学意境`](#category-11): **1**
@@ -131,7 +131,7 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 
 <a id="category-1"></a>
 
-### 角色表演 (11)
+### 角色表演 (14)
 
 ### No. 1: 毕业女孩的忧虑独白
 
@@ -368,6 +368,66 @@ A cinematic shot of a young woman crying at a doorway as an older man says goodb
 
 ```text
 Close-up cinematic shot of a young woman crying softly inside a car, looking through the window at someone outside. She bites her lower lip, tears welling up in her eyes, then manages a bittersweet, emotional smile while whispering goodbye. Natural soft sunset lighting, realistic skin texture and emotions, shallow depth of field, steady handheld camera movement.
+```
+
+### No. 12: 年轻女子在体育场看台跳舞
+
+- **分类:** `角色表演`
+- **来源:** `x`
+- **作者:** vincent 🌊
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2131199792034332893.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131199792034332893.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一位身穿红黑运动服的年轻亚洲女子在户外表演充满活力的舞蹈。
+
+#### 提示词
+
+```text
+A young Asian woman wearing a red athletic sleeveless top and black pleated skirt performs a lively dance routine on an outdoor stadium terrace, captured in a medium shot with a static camera as she smiles and moves her arms gracefully.
+```
+
+### No. 13: 运动型女子在工业风健身房摆姿势
+
+- **分类:** `角色表演`
+- **来源:** `x`
+- **作者:** Simone Canc
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2131141524075282782.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131141524075282782.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一位健美的女子在工业风格的健身房环境中自信地摆姿势，展示她健美的身材。
+
+#### 提示词
+
+```text
+A confident athletic woman with long brown hair, wearing a black sports bra and matching athletic shorts, is posing and showing off her toned physique in an industrial-style gym with a gray brick wall background. The camera pans and tilts slightly to capture her various fitness poses from different angles as she smiles and interacts with the lens.
+```
+
+### No. 14: 男子在市政厅会议上激情演讲
+
+- **分类:** `角色表演`
+- **来源:** `x`
+- **作者:** Duck
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2130947654310101408.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130947654310101408.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一名男子在市政厅会议上向观众发表讲话，警告基础设施的失效。
+
+#### 提示词
+
+```text
+A middle-aged man with short grey hair and a blue button-down shirt stands behind a wooden podium in a town hall meeting room, speaking passionately while gesturing with his hands. The camera is positioned at a medium shot, looking past the blurred back of an audience member toward the speaker. The background shows wood-paneled walls and fluorescent lighting. The style is realistic and documentary-like with natural lighting and slight camera stabilization movement.
 ```
 
 <a id="category-2"></a>
@@ -825,7 +885,7 @@ A futuristic humanoid robot holds a gold trophy in one hand and a high-tech came
 
 <a id="category-4"></a>
 
-### 风格化与非真实 (16)
+### 风格化与非真实 (17)
 
 ### No. 1: 遗骸士兵的终末战场
 
@@ -1342,9 +1402,29 @@ A cinematic, vintage black-and-white comedy clip depicting a chaotic urban stree
 An animated video explaining a 5-step tutorial on making a 15-second coffee advertisement using AI, featuring simple line drawings and vector graphics on a clean white background, with dynamic camera cuts and text overlays.
 ```
 
+### No. 17: 古遗迹中的黑白时尚视频
+
+- **分类:** `风格化与非真实`
+- **来源:** `x`
+- **作者:** Marco
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2131153513233444962.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131153513233444962.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一部高对比度的黑白时尚视频，展示一位身着哥特服饰的模特在古遗迹中摆姿势，伴有动态的摄像机运动。
+
+#### 提示词
+
+```text
+Monochrome high-contrast fashion video, Ilford HP5 Plus 1600 look, young Asian female model with bleached dreadlocks and pigtails, wearing black patent leather outfit, chunky platform boots, gothic accessories. Setting is ancient crumbling stone ruins with classical columns and graffiti. Dynamic camera movements, alternating close-ups and wide shots, film strip transitions, cinematic film grain, moody dark fashion editorial style.
+```
+
 <a id="category-5"></a>
 
-### 多镜头叙事 (16)
+### 多镜头叙事 (17)
 
 ### No. 1: 少年夜探发光巨植
 
@@ -1746,6 +1826,26 @@ Cinematic shot of a young East Asian woman with bright red hair and freckles, we
 A cinematic, wide-angle tracking shot of an assassin in a white hood and robes performing a dramatic leap of faith from a high Italian renaissance cathedral tower down into a cart full of hay in a cobblestone town square at sunset, cinematic lighting, dramatic camera tracking and quick cuts, high-octane action sequence style.
 ```
 
+### No. 17: 幽默科幻企业混剪
+
+- **分类:** `多镜头叙事`
+- **来源:** `x`
+- **作者:** Eric Christopher
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2131221069528727780.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131221069528727780.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一名西装男子在现代办公室环境中，应对一群滑稽而压倒性的机器人劳动力。
+
+#### 提示词
+
+```text
+A humorous sci-fi montage in a modern corporate office, featuring a human businessman in a suit and advanced humanoid robots with glowing visor lights. The scene cuts between a tense meeting where a robot taps a document and causes coffee to splash, a massive auditorium filled with robots attending a presentation, and a chaotic corporate meeting where robots dramatically malfunction and flee. The style is cinematic, clean, and satirical, with dynamic camera pans and cuts matching the comedic timing.
+```
+
 <a id="category-6"></a>
 
 ### 参考素材驱动 (14)
@@ -2126,7 +2226,7 @@ replace the apples with honeycomb blocks and change the background to be a honey
 
 <a id="category-8"></a>
 
-### 特效与转场 (8)
+### 特效与转场 (9)
 
 ### No. 1: 蜻蜓精灵的极速追逃
 
@@ -2320,6 +2420,26 @@ replace the apples with honeycomb blocks and change the background to be a honey
 
 ```text
 编辑视频，视频1中西装男人和鸵鸟的位置互换，鸵鸟移到画面左侧靠前位置，男人移到右侧紧跟鸵鸟，二者的行走动作和步伐节奏保持一致，街道背景不变。
+```
+
+### No. 9: 分屏反应视频：震惊表情
+
+- **分类:** `特效与转场`
+- **来源:** `x`
+- **作者:** Endrew Cruz
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2131101652426051761.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131101652426051761.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+两个人在分屏格式中以夸张的震惊和难以置信的表情做出反应。
+
+#### 提示词
+
+```text
+A split-screen video showing two people with exaggerated shocked expressions, holding their hands to their faces in disbelief. On the left, a woman with wide eyes and open mouth looks directly at the camera. On the right, a man with glasses and dreadlocks mirrors the same shocked reaction. The lighting is bright and casual, typical of a social media reaction video, with a clean indoor background.
 ```
 
 <a id="category-9"></a>
@@ -2876,4 +2996,4 @@ npx tsc --noEmit
 
 > 所有提示词仅用于学习、整理和检索。如有内容需要移除，请提交 issue。
 
-> 此 README 为自动生成。 2026-12-10.
+> 此 README 为自动生成。 2026-12-11.

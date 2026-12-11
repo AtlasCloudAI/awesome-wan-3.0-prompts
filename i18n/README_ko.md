@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-98%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-104%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [Browse prompts](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_ko.md#all-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,24 +102,24 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **98** |
+| Total Prompts | **104** |
 | Categories | **11** |
-| Preview Videos | **96** |
-| Last Updated | **2026-12-10** |
+| Preview Videos | **102** |
+| Last Updated | **2026-12-11** |
 
 <a id="browse-by-category"></a>
 
 ## 🏷️ Browse by Category
 
 
-- [`Character Performance`](#category-1): **11**
+- [`Character Performance`](#category-1): **14**
 - [`Cinematic Lighting & Color`](#category-2): **10**
 - [`Camera Movement & One-Take`](#category-3): **10**
-- [`Stylized & Non-Real`](#category-4): **16**
-- [`Multi-Shot Storytelling`](#category-5): **16**
+- [`Stylized & Non-Real`](#category-4): **17**
+- [`Multi-Shot Storytelling`](#category-5): **17**
 - [`Reference-Driven Generation`](#category-6): **14**
 - [`Audio-Synced Dialogue`](#category-7): **3**
-- [`VFX & Transitions`](#category-8): **8**
+- [`VFX & Transitions`](#category-8): **9**
 - [`Commercial & Product`](#category-9): **8**
 - [`Creative Fun`](#category-10): **1**
 - [`Chinese Classical & Literary`](#category-11): **1**
@@ -131,7 +131,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 <a id="category-1"></a>
 
-### Character Performance (11)
+### Character Performance (14)
 
 ### No. 1: Graduation Day Worry
 
@@ -370,6 +370,66 @@ A cinematic shot of a young woman crying at a doorway as an older man says goodb
 
 ```text
 Close-up cinematic shot of a young woman crying softly inside a car, looking through the window at someone outside. She bites her lower lip, tears welling up in her eyes, then manages a bittersweet, emotional smile while whispering goodbye. Natural soft sunset lighting, realistic skin texture and emotions, shallow depth of field, steady handheld camera movement.
+```
+
+### No. 12: 경기장 테라스에서 춤추는 젊은 여성
+
+- **Category:** `Character Performance`
+- **Source:** `x`
+- **Author:** vincent 🌊
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2131199792034332893.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131199792034332893.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+빨간색과 검은색 운동복을 입은 젊은 아시아 여성이 야외에서 활기찬 댄스 루틴을 선보인다.
+
+#### Prompt
+
+```text
+A young Asian woman wearing a red athletic sleeveless top and black pleated skirt performs a lively dance routine on an outdoor stadium terrace, captured in a medium shot with a static camera as she smiles and moves her arms gracefully.
+```
+
+### No. 13: 산업용 체육관에서 포즈 취하는 운동적인 여성
+
+- **Category:** `Character Performance`
+- **Source:** `x`
+- **Author:** Simone Canc
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2131141524075282782.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131141524075282782.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+건강한 여성이 산업용 체육관 환경에서 자신감 있게 포즈를 취하며 탄탄한 체형을 과시한다.
+
+#### Prompt
+
+```text
+A confident athletic woman with long brown hair, wearing a black sports bra and matching athletic shorts, is posing and showing off her toned physique in an industrial-style gym with a gray brick wall background. The camera pans and tilts slightly to capture her various fitness poses from different angles as she smiles and interacts with the lens.
+```
+
+### No. 14: 타운 홀 회의에서 열정적으로 연설하는 남자
+
+- **Category:** `Character Performance`
+- **Source:** `x`
+- **Author:** Duck
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2130947654310101408.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2130947654310101408.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+한 남자가 타운 홀 회의에서 청중을 상대로 실패하는 인프라에 대해 경고한다.
+
+#### Prompt
+
+```text
+A middle-aged man with short grey hair and a blue button-down shirt stands behind a wooden podium in a town hall meeting room, speaking passionately while gesturing with his hands. The camera is positioned at a medium shot, looking past the blurred back of an audience member toward the speaker. The background shows wood-paneled walls and fluorescent lighting. The style is realistic and documentary-like with natural lighting and slight camera stabilization movement.
 ```
 
 <a id="category-2"></a>
@@ -839,7 +899,7 @@ A futuristic humanoid robot holds a gold trophy in one hand and a high-tech came
 
 <a id="category-4"></a>
 
-### Stylized & Non-Real (16)
+### Stylized & Non-Real (17)
 
 ### No. 1: Biomechanical Soldier In Post-Apocalyptic Battle
 
@@ -1349,9 +1409,29 @@ AI 생성 커피 광고를 만들기 위한 5단계 방법을 상세히 설명�
 An animated video explaining a 5-step tutorial on making a 15-second coffee advertisement using AI, featuring simple line drawings and vector graphics on a clean white background, with dynamic camera cuts and text overlays.
 ```
 
+### No. 17: 고대 유적지에서의 흑백 패션 비디오
+
+- **Category:** `Stylized & Non-Real`
+- **Source:** `x`
+- **Author:** Marco
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2131153513233444962.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131153513233444962.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+고대 유적지 사이에서 고딕 복장을 한 모델이 역동적인 카메라 움직임과 함께 포즈를 취하는 고대비 흑백 패션 비디오.
+
+#### Prompt
+
+```text
+Monochrome high-contrast fashion video, Ilford HP5 Plus 1600 look, young Asian female model with bleached dreadlocks and pigtails, wearing black patent leather outfit, chunky platform boots, gothic accessories. Setting is ancient crumbling stone ruins with classical columns and graffiti. Dynamic camera movements, alternating close-ups and wide shots, film strip transitions, cinematic film grain, moody dark fashion editorial style.
+```
+
 <a id="category-5"></a>
 
-### Multi-Shot Storytelling (16)
+### Multi-Shot Storytelling (17)
 
 ### No. 1: Night Lake Encounter With Giant Transparent Plant
 
@@ -1780,6 +1860,26 @@ Cinematic shot of a young East Asian woman with bright red hair and freckles, we
 A cinematic, wide-angle tracking shot of an assassin in a white hood and robes performing a dramatic leap of faith from a high Italian renaissance cathedral tower down into a cart full of hay in a cobblestone town square at sunset, cinematic lighting, dramatic camera tracking and quick cuts, high-octane action sequence style.
 ```
 
+### No. 17: 유머러스한 공상과학 기업 몽타주
+
+- **Category:** `Multi-Shot Storytelling`
+- **Source:** `x`
+- **Author:** Eric Christopher
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2131221069528727780.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131221069528727780.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+정장을 입은 남자가 현대적인 사무실 환경에서 우스꽝스럽게 압도적인 로봇 작업자들을 처리한다.
+
+#### Prompt
+
+```text
+A humorous sci-fi montage in a modern corporate office, featuring a human businessman in a suit and advanced humanoid robots with glowing visor lights. The scene cuts between a tense meeting where a robot taps a document and causes coffee to splash, a massive auditorium filled with robots attending a presentation, and a chaotic corporate meeting where robots dramatically malfunction and flee. The style is cinematic, clean, and satirical, with dynamic camera pans and cuts matching the comedic timing.
+```
+
 <a id="category-6"></a>
 
 ### Reference-Driven Generation (14)
@@ -2158,7 +2258,7 @@ Edit the video, changing the male character's line to: "The deal is done. Now...
 
 <a id="category-8"></a>
 
-### VFX & Transitions (8)
+### VFX & Transitions (9)
 
 ### No. 1: High-Speed Miniature Fairy Chase With Dragonfly Motion
 
@@ -2352,6 +2452,26 @@ A man in a suit and an ostrich exchange positions on the street while maintainin
 
 ```text
 Edit the video. In Video 1, swap the positions of the man in the suit and the ostrich. Move the ostrich to the front-left side of the frame, and move the man to the right side, closely following the ostrich. Ensure the walking actions and pace rhythm of both remain consistent, while keeping the street background unchanged.
+```
+
+### No. 9: 놀란 표정의 분할 화면 반응 비디오
+
+- **Category:** `VFX & Transitions`
+- **Source:** `x`
+- **Author:** Endrew Cruz
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2131101652426051761.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131101652426051761.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+두 사람이 분할 화면 형식으로 과장된 충격과 불신을 표현한다.
+
+#### Prompt
+
+```text
+A split-screen video showing two people with exaggerated shocked expressions, holding their hands to their faces in disbelief. On the left, a woman with wide eyes and open mouth looks directly at the camera. On the right, a man with glasses and dreadlocks mirrors the same shocked reaction. The lighting is bright and casual, typical of a social media reaction video, with a clean indoor background.
 ```
 
 <a id="category-9"></a>
@@ -2955,4 +3075,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-12-10.
+> This README is auto-generated. 2026-12-11.
