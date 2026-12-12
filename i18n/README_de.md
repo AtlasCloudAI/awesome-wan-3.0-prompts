@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-104%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-107%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [Browse prompts](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_de.md#all-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **104** |
+| Total Prompts | **107** |
 | Categories | **11** |
-| Preview Videos | **102** |
-| Last Updated | **2026-12-11** |
+| Preview Videos | **105** |
+| Last Updated | **2026-12-12** |
 
 <a id="browse-by-category"></a>
 
@@ -113,9 +113,9 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 
 - [`Character Performance`](#category-1): **14**
-- [`Cinematic Lighting & Color`](#category-2): **10**
-- [`Camera Movement & One-Take`](#category-3): **10**
-- [`Stylized & Non-Real`](#category-4): **17**
+- [`Cinematic Lighting & Color`](#category-2): **11**
+- [`Camera Movement & One-Take`](#category-3): **11**
+- [`Stylized & Non-Real`](#category-4): **18**
 - [`Multi-Shot Storytelling`](#category-5): **17**
 - [`Reference-Driven Generation`](#category-6): **14**
 - [`Audio-Synced Dialogue`](#category-7): **3**
@@ -434,7 +434,7 @@ A middle-aged man with short grey hair and a blue button-down shirt stands behin
 
 <a id="category-2"></a>
 
-### Cinematic Lighting & Color (10)
+### Cinematic Lighting & Color (11)
 
 ### No. 1: Desperate Hospital Chase In Cold Green Tint
 
@@ -662,9 +662,29 @@ Eine ältere Frau genießt ein kleines Schokoladenhäppchen, während sie allein
 A cinematic shot of an elderly woman sitting alone at a snowy bus stop on a cold winter night, gently unwrapping a small foil-wrapped chocolate Santa Claus and smiling, with snow falling around her and city lights blurring in the background.
 ```
 
+### No. 11: Avantgarde-Fotoshooting in industriellem Ambiente
+
+- **Category:** `Cinematic Lighting & Color`
+- **Source:** `x`
+- **Author:** Marco
+- **Language:** `de`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2131515906794914118.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131515906794914118.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Eine stylische Frau posiert in avantgardistischer schwarzer Kleidung bei einem schwarz-weißen Industrie-Modefotoshooting.
+
+#### Prompt
+
+```text
+A stylish, dark-haired woman in avant-garde black attire poses in an urban, weathered industrial space with stark lighting. The video is a black-and-white fashion shoot, captured with dynamic camera framing, split screens, and dramatic close-ups, emulating professional photography with high contrast and sharp focus.
+```
+
 <a id="category-3"></a>
 
-### Camera Movement & One-Take (10)
+### Camera Movement & One-Take (11)
 
 ### No. 1: One-Take Actor's Emotional Rollercoaster In A Studio
 
@@ -897,9 +917,29 @@ Grok Imagine übernimmt die Führung auf Vercel bei den Zahlen und Anfragen zur 
 A futuristic humanoid robot holds a gold trophy in one hand and a high-tech camera in the other, standing against a dark blue sci-fi background with glowing data graphs and neon lines. Cinematic lighting, photorealistic style, sharp focus on the robot, subtle camera zoom, and ambient particle effects.
 ```
 
+### No. 11: Detektive bei politischer Kundgebung – Verfolgungsaufnahme
+
+- **Category:** `Camera Movement & One-Take`
+- **Source:** `x`
+- **Author:** Alex Gant
+- **Language:** `de`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2131467212372455935.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131467212372455935.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Zwei Detektive laufen durch eine überfüllte politische Kundgebung im Freien, untersuchen die Szene, während ein Redner zu der Menge spricht.
+
+#### Prompt
+
+```text
+A cinematic tracking shot follows two detectives, a man and a woman in coats, walking through an outdoor public rally event in a park on a sunny day. The camera pans smoothly alongside them as they converse while observing a politician speaking on a stage in the background. The style is dramatic and realistic, emulating a TV crime drama scene.
+```
+
 <a id="category-4"></a>
 
-### Stylized & Non-Real (17)
+### Stylized & Non-Real (18)
 
 ### No. 1: Biomechanical Soldier In Post-Apocalyptic Battle
 
@@ -1427,6 +1467,26 @@ Ein kontrastreiches Schwarz-Weiß-Modevideo zeigt ein Model in gothischer Kleidu
 
 ```text
 Monochrome high-contrast fashion video, Ilford HP5 Plus 1600 look, young Asian female model with bleached dreadlocks and pigtails, wearing black patent leather outfit, chunky platform boots, gothic accessories. Setting is ancient crumbling stone ruins with classical columns and graffiti. Dynamic camera movements, alternating close-ups and wide shots, film strip transitions, cinematic film grain, moody dark fashion editorial style.
+```
+
+### No. 18: Biker-Hahn gegen Mutantenratte – Actionszene
+
+- **Category:** `Stylized & Non-Real`
+- **Source:** `x`
+- **Author:** Creatorslop
+- **Language:** `de`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2131381769836589536.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131381769836589536.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Ein actionreicher Kampf zwischen einem toughen Biker-Hahn und einer riesigen Mutantenratte in einer Ödlandschaft.
+
+#### Prompt
+
+```text
+Dynamic, fast-paced action sequence in a post-apocalyptic wasteland, featuring an anthropomorphic rooster in a biker outfit riding a motorcycle and fighting a giant, multi-headed mutant rat. The rooster, with white feathers, a red comb, and leather jacket studded with spikes, brandishes a chainsaw and a gatling gun that fires eggs. The rat is monstrous, with pale skin, red eyes, and scars, roaring aggressively. The camera moves rapidly with tracking shots, low angles, and close-ups on action moments, capturing explosions, flying debris, and intense combat. The scene is lit with harsh daylight, casting dramatic shadows and highlighting the gritty textures of leather, fur, and metal.
 ```
 
 <a id="category-5"></a>
@@ -3075,4 +3135,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-12-11.
+> This README is auto-generated. 2026-12-12.

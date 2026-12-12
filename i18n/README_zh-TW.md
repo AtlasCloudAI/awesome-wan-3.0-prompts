@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-104%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-107%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [瀏覽提示詞](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_zh-TW.md#all-prompts) | [提交提示詞](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [取得 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Wan 3.0 是阿里通義萬相影片模型的最新一代。官方創作者手冊
 
 | 指標 | 數量 |
 |--------|-------|
-| 提示詞總數 | **104** |
+| 提示詞總數 | **107** |
 | 分類數 | **11** |
-| 預覽影片數 | **102** |
-| 最後更新 | **2026-12-11** |
+| 預覽影片數 | **105** |
+| 最後更新 | **2026-12-12** |
 
 <a id="browse-by-category"></a>
 
@@ -113,9 +113,9 @@ Wan 3.0 是阿里通義萬相影片模型的最新一代。官方創作者手冊
 
 
 - [`角色表演`](#category-1): **14**
-- [`光影與色彩`](#category-2): **10**
-- [`運鏡與一鏡到底`](#category-3): **10**
-- [`風格化與非真實`](#category-4): **17**
+- [`光影與色彩`](#category-2): **11**
+- [`運鏡與一鏡到底`](#category-3): **11**
+- [`風格化與非真實`](#category-4): **18**
 - [`多鏡頭敘事`](#category-5): **17**
 - [`參考素材驅動`](#category-6): **14**
 - [`音畫同生與台詞`](#category-7): **3**
@@ -432,7 +432,7 @@ A middle-aged man with short grey hair and a blue button-down shirt stands behin
 
 <a id="category-2"></a>
 
-### 光影與色彩 (10)
+### 光影與色彩 (11)
 
 ### No. 1: 女子醫院走廊絕望求助
 
@@ -649,9 +649,29 @@ A cinematic shot of a fashionable blonde woman wearing sunglasses, a white tank 
 A cinematic shot of an elderly woman sitting alone at a snowy bus stop on a cold winter night, gently unwrapping a small foil-wrapped chocolate Santa Claus and smiling, with snow falling around her and city lights blurring in the background.
 ```
 
+### No. 11: 工業空間前衛時尚攝影
+
+- **分類:** `光影與色彩`
+- **來源:** `x`
+- **作者:** Marco
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2131515906794914118.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131515906794914118.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一名時尚女子身著前衛黑色服飾，於黑白工業風時尚攝影中擺出姿勢。
+
+#### 提示詞
+
+```text
+A stylish, dark-haired woman in avant-garde black attire poses in an urban, weathered industrial space with stark lighting. The video is a black-and-white fashion shoot, captured with dynamic camera framing, split screens, and dramatic close-ups, emulating professional photography with high contrast and sharp focus.
+```
+
 <a id="category-3"></a>
 
-### 運鏡與一鏡到底 (10)
+### 運鏡與一鏡到底 (11)
 
 ### No. 1: 片場導演與小鮮肉的極限表情挑戰
 
@@ -883,9 +903,29 @@ Grok Imagine 在 Vercel 平台上於視頻生成數量和請求方面領先，�
 A futuristic humanoid robot holds a gold trophy in one hand and a high-tech camera in the other, standing against a dark blue sci-fi background with glowing data graphs and neon lines. Cinematic lighting, photorealistic style, sharp focus on the robot, subtle camera zoom, and ambient particle effects.
 ```
 
+### No. 11: 政治集會偵探跟拍鏡頭
+
+- **分類:** `運鏡與一鏡到底`
+- **來源:** `x`
+- **作者:** Alex Gant
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2131467212372455935.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131467212372455935.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+兩名偵探穿過擁擠的戶外政治集會，在演講者向觀眾發言時調查現場。
+
+#### 提示詞
+
+```text
+A cinematic tracking shot follows two detectives, a man and a woman in coats, walking through an outdoor public rally event in a park on a sunny day. The camera pans smoothly alongside them as they converse while observing a politician speaking on a stage in the background. The style is dramatic and realistic, emulating a TV crime drama scene.
+```
+
 <a id="category-4"></a>
 
-### 風格化與非真實 (17)
+### 風格化與非真實 (18)
 
 ### No. 1: 遺骸士兵的終末戰場
 
@@ -1420,6 +1460,26 @@ An animated video explaining a 5-step tutorial on making a 15-second coffee adve
 
 ```text
 Monochrome high-contrast fashion video, Ilford HP5 Plus 1600 look, young Asian female model with bleached dreadlocks and pigtails, wearing black patent leather outfit, chunky platform boots, gothic accessories. Setting is ancient crumbling stone ruins with classical columns and graffiti. Dynamic camera movements, alternating close-ups and wide shots, film strip transitions, cinematic film grain, moody dark fashion editorial style.
+```
+
+### No. 18: 公雞騎士大戰突變老鼠動作場面
+
+- **分類:** `風格化與非真實`
+- **來源:** `x`
+- **作者:** Creatorslop
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2131381769836589536.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131381769836589536.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+荒原上一場公雞騎士與巨型突變老鼠的激烈戰鬥。
+
+#### 提示詞
+
+```text
+Dynamic, fast-paced action sequence in a post-apocalyptic wasteland, featuring an anthropomorphic rooster in a biker outfit riding a motorcycle and fighting a giant, multi-headed mutant rat. The rooster, with white feathers, a red comb, and leather jacket studded with spikes, brandishes a chainsaw and a gatling gun that fires eggs. The rat is monstrous, with pale skin, red eyes, and scars, roaring aggressively. The camera moves rapidly with tracking shots, low angles, and close-ups on action moments, capturing explosions, flying debris, and intense combat. The scene is lit with harsh daylight, casting dramatic shadows and highlighting the gritty textures of leather, fur, and metal.
 ```
 
 <a id="category-5"></a>
@@ -2996,4 +3056,4 @@ npx tsc --noEmit
 
 > 所有提示詞僅用於學習、整理與檢索。如有內容需要移除，請提交 issue。
 
-> 此 README 為自動生成。 2026-12-11.
+> 此 README 為自動生成。 2026-12-12.

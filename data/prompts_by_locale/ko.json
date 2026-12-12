@@ -2160,5 +2160,89 @@
       "images": [],
       "video": "media/wan-3.0/x_2130947654310101408.mp4"
     }
+  },
+  {
+    "id": "x_2131515906794914118",
+    "sort_order": 129,
+    "title": "산업 공간에서의 아방가르드 패션 촬영",
+    "description": "세련된 여성이 아방가르드 검은색 의상을 입고 흑백 산업 패션 촬영 중에 포즈를 취하고 있다.",
+    "prompt": "A stylish, dark-haired woman in avant-garde black attire poses in an urban, weathered industrial space with stark lighting. The video is a black-and-white fashion shoot, captured with dynamic camera framing, split screens, and dramatic close-ups, emulating professional photography with high contrast and sharp focus.",
+    "category": "Cinematic Lighting & Color",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2131515906794914118.mp4",
+    "author_name": "Marco",
+    "source_platform": "x",
+    "source_link": "https://x.com/ai_artworkgen/status/2131515906794914118",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2131515906794914118",
+      "x_author_handle": "ai_artworkgen",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Cinematic Lighting & Color"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2131515906794914118.mp4"
+    }
+  },
+  {
+    "id": "x_2131467212372455935",
+    "sort_order": 130,
+    "title": "정치 집회에서의 형사 추적 촬영",
+    "description": "두 명의 형사가 혼잡한 야외 정치 집회를 걸어 다니며, 연사가 청중에게 연설하는 동안 현장을 수사한다.",
+    "prompt": "A cinematic tracking shot follows two detectives, a man and a woman in coats, walking through an outdoor public rally event in a park on a sunny day. The camera pans smoothly alongside them as they converse while observing a politician speaking on a stage in the background. The style is dramatic and realistic, emulating a TV crime drama scene.",
+    "category": "Camera Movement & One-Take",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2131467212372455935.mp4",
+    "author_name": "Alex Gant",
+    "source_platform": "x",
+    "source_link": "https://x.com/AlexGantSE/status/2131467212372455935",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2131467212372455935",
+      "x_author_handle": "AlexGantSE",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Camera Movement & One-Take"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2131467212372455935.mp4"
+    }
+  },
+  {
+    "id": "x_2131381769836589536",
+    "sort_order": 137,
+    "title": "수탉 바이커 대 돌연변이 쥐 액션 시퀀스",
+    "description": "황폐한 땅에서 멋진 바이커 수탉과 거대한 돌연변이 쥐 사이의 액션으로 가득한 전투.",
+    "prompt": "Dynamic, fast-paced action sequence in a post-apocalyptic wasteland, featuring an anthropomorphic rooster in a biker outfit riding a motorcycle and fighting a giant, multi-headed mutant rat. The rooster, with white feathers, a red comb, and leather jacket studded with spikes, brandishes a chainsaw and a gatling gun that fires eggs. The rat is monstrous, with pale skin, red eyes, and scars, roaring aggressively. The camera moves rapidly with tracking shots, low angles, and close-ups on action moments, capturing explosions, flying debris, and intense combat. The scene is lit with harsh daylight, casting dramatic shadows and highlighting the gritty textures of leather, fur, and metal.",
+    "category": "Stylized & Non-Real",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2131381769836589536.mp4",
+    "author_name": "Creatorslop",
+    "source_platform": "x",
+    "source_link": "https://x.com/creatorslop/status/2131381769836589536",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2131381769836589536",
+      "x_author_handle": "creatorslop",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Stylized & Non-Real"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2131381769836589536.mp4"
+    }
   }
 ]

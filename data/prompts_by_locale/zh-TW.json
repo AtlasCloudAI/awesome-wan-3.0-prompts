@@ -2160,5 +2160,89 @@
       "images": [],
       "video": "media/wan-3.0/x_2130947654310101408.mp4"
     }
+  },
+  {
+    "id": "x_2131515906794914118",
+    "sort_order": 129,
+    "title": "工業空間前衛時尚攝影",
+    "description": "一名時尚女子身著前衛黑色服飾，於黑白工業風時尚攝影中擺出姿勢。",
+    "prompt": "A stylish, dark-haired woman in avant-garde black attire poses in an urban, weathered industrial space with stark lighting. The video is a black-and-white fashion shoot, captured with dynamic camera framing, split screens, and dramatic close-ups, emulating professional photography with high contrast and sharp focus.",
+    "category": "光影與色彩",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2131515906794914118.mp4",
+    "author_name": "Marco",
+    "source_platform": "x",
+    "source_link": "https://x.com/ai_artworkgen/status/2131515906794914118",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2131515906794914118",
+      "x_author_handle": "ai_artworkgen",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "光影與色彩"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2131515906794914118.mp4"
+    }
+  },
+  {
+    "id": "x_2131467212372455935",
+    "sort_order": 130,
+    "title": "政治集會偵探跟拍鏡頭",
+    "description": "兩名偵探穿過擁擠的戶外政治集會，在演講者向觀眾發言時調查現場。",
+    "prompt": "A cinematic tracking shot follows two detectives, a man and a woman in coats, walking through an outdoor public rally event in a park on a sunny day. The camera pans smoothly alongside them as they converse while observing a politician speaking on a stage in the background. The style is dramatic and realistic, emulating a TV crime drama scene.",
+    "category": "運鏡與一鏡到底",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2131467212372455935.mp4",
+    "author_name": "Alex Gant",
+    "source_platform": "x",
+    "source_link": "https://x.com/AlexGantSE/status/2131467212372455935",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2131467212372455935",
+      "x_author_handle": "AlexGantSE",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "運鏡與一鏡到底"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2131467212372455935.mp4"
+    }
+  },
+  {
+    "id": "x_2131381769836589536",
+    "sort_order": 137,
+    "title": "公雞騎士大戰突變老鼠動作場面",
+    "description": "荒原上一場公雞騎士與巨型突變老鼠的激烈戰鬥。",
+    "prompt": "Dynamic, fast-paced action sequence in a post-apocalyptic wasteland, featuring an anthropomorphic rooster in a biker outfit riding a motorcycle and fighting a giant, multi-headed mutant rat. The rooster, with white feathers, a red comb, and leather jacket studded with spikes, brandishes a chainsaw and a gatling gun that fires eggs. The rat is monstrous, with pale skin, red eyes, and scars, roaring aggressively. The camera moves rapidly with tracking shots, low angles, and close-ups on action moments, capturing explosions, flying debris, and intense combat. The scene is lit with harsh daylight, casting dramatic shadows and highlighting the gritty textures of leather, fur, and metal.",
+    "category": "風格化與非真實",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2131381769836589536.mp4",
+    "author_name": "Creatorslop",
+    "source_platform": "x",
+    "source_link": "https://x.com/creatorslop/status/2131381769836589536",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2131381769836589536",
+      "x_author_handle": "creatorslop",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "風格化與非真實"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2131381769836589536.mp4"
+    }
   }
 ]
