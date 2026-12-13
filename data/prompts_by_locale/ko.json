@@ -2244,5 +2244,198 @@
       "images": [],
       "video": "media/wan-3.0/x_2131381769836589536.mp4"
     }
+  },
+  {
+    "id": "x_2131938658601046460",
+    "sort_order": 138,
+    "title": "접히는 도시",
+    "description": "접히는 도시\n\nWAN 3.0 | 텍스트-투-비디오 | 15초 | 16:9\n\n초현실적인 할리우드급 공상과학 스펙터클.",
+    "prompt": "The City That Folded\n\nWAN 3.0 | TEXT-TO-VIDEO | 15 SECONDS | 16:9\n\nUltra-photorealistic Hollywood science-fiction spectacle. A colossal futuristic metropolis constructed from interconnected mechanical districts begins folding inward to form an enormous geometric cube. A lone",
+    "category": "Stylized & Non-Real",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2131938658601046460.mp4",
+    "author_name": "DeCat",
+    "source_platform": "x",
+    "source_link": "https://x.com/DeCat2025/status/2131938658601046460",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2131938658601046460",
+      "x_author_handle": "DeCat2025",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Stylized & Non-Real"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2131938658601046460.mp4"
+    }
+  },
+  {
+    "id": "x_2131906812714569815",
+    "sort_order": 139,
+    "title": "지구상 마지막 고객",
+    "description": "지구상 마지막 고객\n\nWAN 3.0 | 텍스트-투-비디오 | 15초 | 16:9\n\n사실적인 재질의 프리미엄 시네마틱 3D 애니메이션 블랙 코미디.",
+    "prompt": "The Last Customer on Earth\n\nWAN 3.0 | TEXT-TO-VIDEO | 15 SECONDS | 16:9\n\nPremium cinematic 3D animated dark comedy with photorealistic materials. An extravagant Art Deco restaurant stands alone amid the ruins of a deserted Earth. Inside, everything is immaculately maintained.\n\nA",
+    "category": "Stylized & Non-Real",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2131906812714569815.mp4",
+    "author_name": "DeCat",
+    "source_platform": "x",
+    "source_link": "https://x.com/DeCat2025/status/2131906812714569815",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2131906812714569815",
+      "x_author_handle": "DeCat2025",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Stylized & Non-Real"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2131906812714569815.mp4"
+    }
+  },
+  {
+    "id": "x_2131852451922022676",
+    "sort_order": 141,
+    "title": "PureShape 웹 인터페이스 데모",
+    "description": "PureShape 웹사이트와 사용자 인터페이스 네비게이션을 보여주는 노트북 화면의 클로즈업.",
+    "prompt": "A close-up shot of a laptop screen displaying a web interface for 'PureShape,' a platform with sections for Explore, Create, Remix, Gallery, Skills, and My Projects. The current page shows 'Monochrome Into the Wind' with a featured black and white photograph of a woman, and a grid of selected photographs below. The cursor navigates to 'Skills' to view various art direction and graphic design categories, then returns to create a new project and clicks 'Create project' to open an empty canvas with options for image, video, and audio generation, before returning to the homepage and switching the interface language to Chinese.",
+    "category": "Commercial & Product",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2131852451922022676.mp4",
+    "author_name": "Bahbol",
+    "source_platform": "x",
+    "source_link": "https://x.com/bahbolai/status/2131852451922022676",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2131852451922022676",
+      "x_author_handle": "bahbolai",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Commercial & Product"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2131852451922022676.mp4"
+    }
+  },
+  {
+    "id": "x_2131806254678884670",
+    "sort_order": 144,
+    "title": "번개의 목동",
+    "description": "번개의 목동\n\nWAN 3.0 | 텍스트-투-비디오 | 15초 | 16:9\n\n초현실적인 할리우드급 원소 판타지 블록버스터.",
+    "prompt": "The Lightning Shepherd\n\nWAN 3.0 | TEXT-TO-VIDEO | 15 SECONDS | 16:9\n\nUltra-photorealistic Hollywood elemental fantasy blockbuster. An immense volcanic plateau of fractured black basalt, glowing magma fissures and monumental mountains beneath a dark crimson sky.\n\nA nomadic",
+    "category": "Stylized & Non-Real",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2131806254678884670.mp4",
+    "author_name": "DeCat",
+    "source_platform": "x",
+    "source_link": "https://x.com/DeCat2025/status/2131806254678884670",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2131806254678884670",
+      "x_author_handle": "DeCat2025",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "prompt_categories": [
+      "Stylized & Non-Real"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2131806254678884670.mp4"
+    }
+  },
+  {
+    "id": "x_2131793202298630486",
+    "sort_order": 145,
+    "title": "모던 소프트웨어 인터페이스 쇼케이스",
+    "description": "Creaa의 가격 구조와 기능을 설명하는 프로모션 비디오.",
+    "prompt": "A modern software interface showcasing pricing and features with clean typography, sleek dark and light gradients, and minimalist branding elements.",
+    "category": "Commercial & Product",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2131793202298630486.mp4",
+    "author_name": "Creaa",
+    "source_platform": "x",
+    "source_link": "https://x.com/Creaa_ai/status/2131793202298630486",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2131793202298630486",
+      "x_author_handle": "Creaa_ai",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Commercial & Product"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2131793202298630486.mp4"
+    }
+  },
+  {
+    "id": "x_2131781409752641793",
+    "sort_order": 146,
+    "title": "얼음과 함께하는 콜라 스플래시 클로즈업",
+    "description": "바 카운터 위에 놓인 콜라 잔에 얼음 조각이 떨어지며 극적인 스플래시를 만드는 클로즈업 샷.",
+    "prompt": "A close-up shot of a tall glass of dark cola filled with ice cubes on a wooden bar counter with a warm, blurry pub background. A hand drops an ice cube into the glass, causing a dynamic splash of cola droplets and fizzing bubbles. The camera remains static, focusing on the splashing liquid and condensation on the glass.",
+    "category": "Cinematic Lighting & Color",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2131781409752641793.mp4",
+    "author_name": "ClipStudios.AI",
+    "source_platform": "x",
+    "source_link": "https://x.com/ClipStudios_AI/status/2131781409752641793",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2131781409752641793",
+      "x_author_handle": "ClipStudios_AI",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Cinematic Lighting & Color"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2131781409752641793.mp4"
+    }
+  },
+  {
+    "id": "x_2131681250377122040",
+    "sort_order": 149,
+    "title": "선물을 배달하는 분홍 고양이 산타",
+    "description": "산타 복장을 한 사랑스러운 분홍 고양이가 썰매를 타고 마법 같은 눈 마을에서 선물을 배달합니다.",
+    "prompt": "A 3D animated video featuring a fluffy pink cat dressed as Santa Claus, delivering gifts in a snowy winter village. The cat loads gifts onto a golden-trimmed red sleigh, climbs in, and flies off into the night sky pulled by two reindeer. The cat drops a gift, catches it, flies down to a snowy cottage, and leaves the present on the doorstep before ringing the bell and returning to the sleigh. The camera follows the action with dynamic tracking shots and wide aerial views of the magical, snow-covered landscape.",
+    "category": "Multi-Shot Storytelling",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2131681250377122040.mp4",
+    "author_name": "neco - AI Anime",
+    "source_platform": "x",
+    "source_link": "https://x.com/neco1751662/status/2131681250377122040",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2131681250377122040",
+      "x_author_handle": "neco1751662",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Multi-Shot Storytelling"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2131681250377122040.mp4"
+    }
   }
 ]

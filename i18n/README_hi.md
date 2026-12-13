@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-107%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-114%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [Browse prompts](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_hi.md#all-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **107** |
+| Total Prompts | **114** |
 | Categories | **11** |
-| Preview Videos | **105** |
-| Last Updated | **2026-12-12** |
+| Preview Videos | **112** |
+| Last Updated | **2026-12-13** |
 
 <a id="browse-by-category"></a>
 
@@ -113,14 +113,14 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 
 - [`Character Performance`](#category-1): **14**
-- [`Cinematic Lighting & Color`](#category-2): **11**
+- [`Cinematic Lighting & Color`](#category-2): **12**
 - [`Camera Movement & One-Take`](#category-3): **11**
-- [`Stylized & Non-Real`](#category-4): **18**
-- [`Multi-Shot Storytelling`](#category-5): **17**
+- [`Stylized & Non-Real`](#category-4): **21**
+- [`Multi-Shot Storytelling`](#category-5): **18**
 - [`Reference-Driven Generation`](#category-6): **14**
 - [`Audio-Synced Dialogue`](#category-7): **3**
 - [`VFX & Transitions`](#category-8): **9**
-- [`Commercial & Product`](#category-9): **8**
+- [`Commercial & Product`](#category-9): **10**
 - [`Creative Fun`](#category-10): **1**
 - [`Chinese Classical & Literary`](#category-11): **1**
 
@@ -434,7 +434,7 @@ A middle-aged man with short grey hair and a blue button-down shirt stands behin
 
 <a id="category-2"></a>
 
-### Cinematic Lighting & Color (11)
+### Cinematic Lighting & Color (12)
 
 ### No. 1: Desperate Hospital Chase In Cold Green Tint
 
@@ -680,6 +680,26 @@ A cinematic shot of an elderly woman sitting alone at a snowy bus stop on a cold
 
 ```text
 A stylish, dark-haired woman in avant-garde black attire poses in an urban, weathered industrial space with stark lighting. The video is a black-and-white fashion shoot, captured with dynamic camera framing, split screens, and dramatic close-ups, emulating professional photography with high contrast and sharp focus.
+```
+
+### No. 12: Close-Up of Cola Splash with Ice
+
+- **Category:** `Cinematic Lighting & Color`
+- **Source:** `x`
+- **Author:** ClipStudios.AI
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2131781409752641793.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131781409752641793.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+A close-up shot of an ice cube dropped into a glass of cola on a bar counter, creating a dramatic splash.
+
+#### Prompt
+
+```text
+A close-up shot of a tall glass of dark cola filled with ice cubes on a wooden bar counter with a warm, blurry pub background. A hand drops an ice cube into the glass, causing a dynamic splash of cola droplets and fizzing bubbles. The camera remains static, focusing on the splashing liquid and condensation on the glass.
 ```
 
 <a id="category-3"></a>
@@ -939,7 +959,7 @@ A cinematic tracking shot follows two detectives, a man and a woman in coats, wa
 
 <a id="category-4"></a>
 
-### Stylized & Non-Real (18)
+### Stylized & Non-Real (21)
 
 ### No. 1: Biomechanical Soldier In Post-Apocalyptic Battle
 
@@ -1489,9 +1509,97 @@ Monochrome high-contrast fashion video, Ilford HP5 Plus 1600 look, young Asian f
 Dynamic, fast-paced action sequence in a post-apocalyptic wasteland, featuring an anthropomorphic rooster in a biker outfit riding a motorcycle and fighting a giant, multi-headed mutant rat. The rooster, with white feathers, a red comb, and leather jacket studded with spikes, brandishes a chainsaw and a gatling gun that fires eggs. The rat is monstrous, with pale skin, red eyes, and scars, roaring aggressively. The camera moves rapidly with tracking shots, low angles, and close-ups on action moments, capturing explosions, flying debris, and intense combat. The scene is lit with harsh daylight, casting dramatic shadows and highlighting the gritty textures of leather, fur, and metal.
 ```
 
+### No. 19: The City That Folded
+
+- **Category:** `Stylized & Non-Real`
+- **Source:** `x`
+- **Author:** DeCat
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2131938658601046460.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131938658601046460.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+The City That Folded
+
+WAN 3.0 | TEXT-TO-VIDEO | 15 SECONDS | 16:9
+
+Ultra-photorealistic Hollywood science-fiction spectacle.
+
+#### Prompt
+
+```text
+The City That Folded
+
+WAN 3.0 | TEXT-TO-VIDEO | 15 SECONDS | 16:9
+
+Ultra-photorealistic Hollywood science-fiction spectacle. A colossal futuristic metropolis constructed from interconnected mechanical districts begins folding inward to form an enormous geometric cube. A lone
+```
+
+### No. 20: The Last Customer on Earth
+
+- **Category:** `Stylized & Non-Real`
+- **Source:** `x`
+- **Author:** DeCat
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2131906812714569815.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131906812714569815.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+The Last Customer on Earth
+
+WAN 3.0 | TEXT-TO-VIDEO | 15 SECONDS | 16:9
+
+Premium cinematic 3D animated dark comedy with photorealistic materials.
+
+#### Prompt
+
+```text
+The Last Customer on Earth
+
+WAN 3.0 | TEXT-TO-VIDEO | 15 SECONDS | 16:9
+
+Premium cinematic 3D animated dark comedy with photorealistic materials. An extravagant Art Deco restaurant stands alone amid the ruins of a deserted Earth. Inside, everything is immaculately maintained.
+
+A
+```
+
+### No. 21: The Lightning Shepherd
+
+- **Category:** `Stylized & Non-Real`
+- **Source:** `x`
+- **Author:** DeCat
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2131806254678884670.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131806254678884670.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+The Lightning Shepherd
+
+WAN 3.0 | TEXT-TO-VIDEO | 15 SECONDS | 16:9
+
+Ultra-photorealistic Hollywood elemental fantasy blockbuster.
+
+#### Prompt
+
+```text
+The Lightning Shepherd
+
+WAN 3.0 | TEXT-TO-VIDEO | 15 SECONDS | 16:9
+
+Ultra-photorealistic Hollywood elemental fantasy blockbuster. An immense volcanic plateau of fractured black basalt, glowing magma fissures and monumental mountains beneath a dark crimson sky.
+
+A nomadic
+```
+
 <a id="category-5"></a>
 
-### Multi-Shot Storytelling (17)
+### Multi-Shot Storytelling (18)
 
 ### No. 1: Night Lake Encounter With Giant Transparent Plant
 
@@ -1938,6 +2046,26 @@ A cinematic, wide-angle tracking shot of an assassin in a white hood and robes p
 
 ```text
 A humorous sci-fi montage in a modern corporate office, featuring a human businessman in a suit and advanced humanoid robots with glowing visor lights. The scene cuts between a tense meeting where a robot taps a document and causes coffee to splash, a massive auditorium filled with robots attending a presentation, and a chaotic corporate meeting where robots dramatically malfunction and flee. The style is cinematic, clean, and satirical, with dynamic camera pans and cuts matching the comedic timing.
+```
+
+### No. 18: Pink Cat Santa Delivers Gifts in Snow
+
+- **Category:** `Multi-Shot Storytelling`
+- **Source:** `x`
+- **Author:** neco - AI Anime
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2131681250377122040.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131681250377122040.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+An adorable pink cat in a Santa suit flies a sleigh to deliver gifts in a magical snowy village.
+
+#### Prompt
+
+```text
+A 3D animated video featuring a fluffy pink cat dressed as Santa Claus, delivering gifts in a snowy winter village. The cat loads gifts onto a golden-trimmed red sleigh, climbs in, and flies off into the night sky pulled by two reindeer. The cat drops a gift, catches it, flies down to a snowy cottage, and leaves the present on the doorstep before ringing the bell and returning to the sleigh. The camera follows the action with dynamic tracking shots and wide aerial views of the magical, snow-covered landscape.
 ```
 
 <a id="category-6"></a>
@@ -2536,7 +2664,7 @@ A split-screen video showing two people with exaggerated shocked expressions, ho
 
 <a id="category-9"></a>
 
-### Commercial & Product (8)
+### Commercial & Product (10)
 
 ### No. 1: Material Design Product Launch With Paper Craft
 
@@ -2718,6 +2846,46 @@ Style: Apple keynote-grade product film, photoreal CGI blended with live-action
 
 ```text
 A modern vertical screen showing bold sans-serif text in white, cyan, and yellow against a dark navy blue background, highlighting AI tool updates and statistics with clean typography and minimalist layout, minimalist motion graphics style.
+```
+
+### No. 9: PureShape Web Interface Demo
+
+- **Category:** `Commercial & Product`
+- **Source:** `x`
+- **Author:** Bahbol
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2131852451922022676.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131852451922022676.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+A close-up of a laptop screen showing the PureShape website and user interface navigation.
+
+#### Prompt
+
+```text
+A close-up shot of a laptop screen displaying a web interface for 'PureShape,' a platform with sections for Explore, Create, Remix, Gallery, Skills, and My Projects. The current page shows 'Monochrome Into the Wind' with a featured black and white photograph of a woman, and a grid of selected photographs below. The cursor navigates to 'Skills' to view various art direction and graphic design categories, then returns to create a new project and clicks 'Create project' to open an empty canvas with options for image, video, and audio generation, before returning to the homepage and switching the interface language to Chinese.
+```
+
+### No. 10: Modern Software Interface Showcase
+
+- **Category:** `Commercial & Product`
+- **Source:** `x`
+- **Author:** Creaa
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2131793202298630486.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131793202298630486.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+A promotional video explaining Creaa's pricing structure and features.
+
+#### Prompt
+
+```text
+A modern software interface showcasing pricing and features with clean typography, sleek dark and light gradients, and minimalist branding elements.
 ```
 
 <a id="category-10"></a>
@@ -3135,4 +3303,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-12-12.
+> This README is auto-generated. 2026-12-13.
