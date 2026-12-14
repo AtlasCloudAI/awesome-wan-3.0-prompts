@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-114%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-124%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [Browse prompts](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_pt.md#all-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,25 +102,25 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **114** |
+| Total Prompts | **124** |
 | Categories | **11** |
-| Preview Videos | **112** |
-| Last Updated | **2026-12-13** |
+| Preview Videos | **122** |
+| Last Updated | **2026-12-14** |
 
 <a id="browse-by-category"></a>
 
 ## 🏷️ Browse by Category
 
 
-- [`Character Performance`](#category-1): **14**
-- [`Cinematic Lighting & Color`](#category-2): **12**
-- [`Camera Movement & One-Take`](#category-3): **11**
-- [`Stylized & Non-Real`](#category-4): **21**
-- [`Multi-Shot Storytelling`](#category-5): **18**
+- [`Character Performance`](#category-1): **15**
+- [`Cinematic Lighting & Color`](#category-2): **13**
+- [`Camera Movement & One-Take`](#category-3): **13**
+- [`Stylized & Non-Real`](#category-4): **25**
+- [`Multi-Shot Storytelling`](#category-5): **19**
 - [`Reference-Driven Generation`](#category-6): **14**
 - [`Audio-Synced Dialogue`](#category-7): **3**
 - [`VFX & Transitions`](#category-8): **9**
-- [`Commercial & Product`](#category-9): **10**
+- [`Commercial & Product`](#category-9): **11**
 - [`Creative Fun`](#category-10): **1**
 - [`Chinese Classical & Literary`](#category-11): **1**
 
@@ -131,7 +131,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 <a id="category-1"></a>
 
-### Character Performance (14)
+### Character Performance (15)
 
 ### No. 1: Graduation Day Worry
 
@@ -432,9 +432,29 @@ Um homem se dirige a uma plateia em uma reunião da câmara municipal, alertando
 A middle-aged man with short grey hair and a blue button-down shirt stands behind a wooden podium in a town hall meeting room, speaking passionately while gesturing with his hands. The camera is positioned at a medium shot, looking past the blurred back of an audience member toward the speaker. The background shows wood-paneled walls and fluorescent lighting. The style is realistic and documentary-like with natural lighting and slight camera stabilization movement.
 ```
 
+### No. 15: Jovem Mulher Falando em Vídeo Selfie no Carro
+
+- **Category:** `Character Performance`
+- **Source:** `x`
+- **Author:** Darius | AI UGC Pipeline
+- **Language:** `pt`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2132128424810647602.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132128424810647602.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Uma mulher entrega uma mensagem em vídeo no estilo selfie de dentro de um carro.
+
+#### Prompt
+
+```text
+A close-up selfie video of a young woman with long brown hair, wearing a white knit top, sitting inside a car. The camera is handheld, slightly shaky, capturing her as she speaks directly to the camera with expressive hand gestures and a warm smile. Natural sunlight streams through the car window, illuminating her face. The background shows a blurred street scene.
+```
+
 <a id="category-2"></a>
 
-### Cinematic Lighting & Color (12)
+### Cinematic Lighting & Color (13)
 
 ### No. 1: Desperate Hospital Chase In Cold Green Tint
 
@@ -702,9 +722,29 @@ Um close-up de um cubo de gelo caindo em um copo de cola em um balcão de bar, c
 A close-up shot of a tall glass of dark cola filled with ice cubes on a wooden bar counter with a warm, blurry pub background. A hand drops an ice cube into the glass, causing a dynamic splash of cola droplets and fizzing bubbles. The camera remains static, focusing on the splashing liquid and condensation on the glass.
 ```
 
+### No. 13: Cena de Taverna Medieval com Iluminação Atmosférica
+
+- **Category:** `Cinematic Lighting & Color`
+- **Source:** `x`
+- **Author:** 🤚🏻😔border boy🤚🏻😔
+- **Language:** `pt`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2132253731311779899.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132253731311779899.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Um taberneiro vestido com trajes medievais conversa com uma nobre em uma taverna de pedra em um dia chuvoso.
+
+#### Prompt
+
+```text
+A cinematic, medium shot of a tavern scene in a medieval stone building, featuring a tavern keeper in brown peasant garb wiping a wooden counter with a rag, and a noblewoman in a dark cloak talking across the bar. In the background, rain pours against the windowpanes, and a warm fire crackles in the stone hearth, creating a moody, atmospheric lighting with shallow depth of field.
+```
+
 <a id="category-3"></a>
 
-### Camera Movement & One-Take (11)
+### Camera Movement & One-Take (13)
 
 ### No. 1: One-Take Actor's Emotional Rollercoaster In A Studio
 
@@ -957,9 +997,49 @@ Dois detetives caminham por um comício político ao ar livre lotado, investigan
 A cinematic tracking shot follows two detectives, a man and a woman in coats, walking through an outdoor public rally event in a park on a sunny day. The camera pans smoothly alongside them as they converse while observing a politician speaking on a stage in the background. The style is dramatic and realistic, emulating a TV crime drama scene.
 ```
 
+### No. 12: Mulher Montando um Grifo em um Céu Fantástico
+
+- **Category:** `Camera Movement & One-Take`
+- **Source:** `x`
+- **Author:** Artificial Analysis
+- **Language:** `pt`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2132296965153296470.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132296965153296470.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Uma mulher montando um grifo alado voa por um mundo fantástico de ilhas flutuantes durante o pôr do sol.
+
+#### Prompt
+
+```text
+Cinematic wide shot of a woman riding a giant winged white griffon soaring through the air between floating islands in a fantastical sky world, passing through stone archways and structures during a golden sunset, with dynamic camera movement following the flight path and dramatic orchestral music.
+```
+
+### No. 13: Mulher em Carrinho de Compras em Plano de Sequência
+
+- **Category:** `Camera Movement & One-Take`
+- **Source:** `x`
+- **Author:** David Sandy
+- **Language:** `pt`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2131956845082521705.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131956845082521705.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Uma mulher desfruta de um passeio rápido em um carrinho de compras descendo uma rua ladeada por palmeiras.
+
+#### Prompt
+
+```text
+A young woman wearing a red, white, and blue striped shirt lies relaxed inside a red shopping cart being pushed down a sunlit street lined with tall palm trees, captured with a dynamic low-angle tracking shot as the cart speeds forward.
+```
+
 <a id="category-4"></a>
 
-### Stylized & Non-Real (21)
+### Stylized & Non-Real (25)
 
 ### No. 1: Biomechanical Soldier In Post-Apocalyptic Battle
 
@@ -1597,9 +1677,89 @@ Ultra-photorealistic Hollywood elemental fantasy blockbuster. An immense volcani
 A nomadic
 ```
 
+### No. 22: Animação de Classificação Dinâmica de Modelos de IA
+
+- **Category:** `Stylized & Non-Real`
+- **Source:** `x`
+- **Author:** Developer Toolbox
+- **Language:** `pt`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2132307218145980453.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132307218145980453.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Uma classificação dinâmica que exibe rankings e mudanças de pontuação em tempo real de modelos de IA de vídeo.
+
+#### Prompt
+
+```text
+A dynamic digital UI leaderboard displaying AI model rankings changing in real-time, with animated bar charts shifting up and down, scores fluctuating, connecting lines and badges indicating score updates, clean tech interface style on a light background, steady static camera view capturing smooth UI data animations.
+```
+
+### No. 23: Gráfico de Dispersão Animado de Modelos de IA
+
+- **Category:** `Stylized & Non-Real`
+- **Source:** `x`
+- **Author:** Artificial Analysis
+- **Language:** `pt`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2132296946362765780.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132296946362765780.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Um gráfico de dispersão 2D dinâmico que visualiza comparações de desempenho e preços para vários modelos de geração de vídeo por IA.
+
+#### Prompt
+
+```text
+A clean, minimalist 2D scatter plot chart comparing AI video models on quality versus price frontier, with axes labeled Arena Elo and Price per Minute on a log scale. Colorful data points shift dynamically across the grid, with connecting lines and highlighted quadrants showing performance updates.
+```
+
+### No. 24: Paisagem Surreal em Preto e Branco com Modelo
+
+- **Category:** `Stylized & Non-Real`
+- **Source:** `x`
+- **Author:** Marco
+- **Language:** `pt`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2132240673659302391.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132240673659302391.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Um vídeo elegante em preto e branco de uma modelo loira caminhando por uma paisagem surreal com cogumelos gigantes.
+
+#### Prompt
+
+```text
+A black and white cinematic video featuring a model with platinum blonde hair and dark lipstick, walking through a surreal landscape with giant camouflage-patterned mushrooms and mountains in the background, with camera UI overlays and dynamic movement.
+```
+
+### No. 25: Garoto de Anime Andando de Bicicleta Descendo a Colina
+
+- **Category:** `Stylized & Non-Real`
+- **Source:** `x`
+- **Author:** dongdong
+- **Language:** `pt`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2131974610799530078.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131974610799530078.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Uma animação no estilo anime de um garoto andando de bicicleta descendo uma colina florida em direção a um castelo majestoso.
+
+#### Prompt
+
+```text
+Anime style animation of a white-haired boy in a white shirt and black pants with a red scarf flowing in the wind, riding a bicycle down a lush green hillside filled with white flowers. The camera follows closely from behind, capturing the fast-paced motion as he descends toward a magnificent white castle nestled in the distance under a bright blue sky with fluffy white clouds.
+```
+
 <a id="category-5"></a>
 
-### Multi-Shot Storytelling (18)
+### Multi-Shot Storytelling (19)
 
 ### No. 1: Night Lake Encounter With Giant Transparent Plant
 
@@ -2066,6 +2226,26 @@ Um adorável gato rosa em um traje de Papai Noel pilota um trenó para entregar 
 
 ```text
 A 3D animated video featuring a fluffy pink cat dressed as Santa Claus, delivering gifts in a snowy winter village. The cat loads gifts onto a golden-trimmed red sleigh, climbs in, and flies off into the night sky pulled by two reindeer. The cat drops a gift, catches it, flies down to a snowy cottage, and leaves the present on the doorstep before ringing the bell and returning to the sleigh. The camera follows the action with dynamic tracking shots and wide aerial views of the magical, snow-covered landscape.
+```
+
+### No. 19: Cena de Sala de Estar do Século XIX com Dois Personagens
+
+- **Category:** `Multi-Shot Storytelling`
+- **Source:** `x`
+- **Author:** GEne X
+- **Language:** `pt`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2131984964795211933.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131984964795211933.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Uma cena de drama de época onde um jovem parece chocado ao encontrar uma jovem em uma sala de estar vitoriana.
+
+#### Prompt
+
+```text
+A cinematic medium shot of a young 19th-century man in a burgundy vest and white shirt looking surprised, cutting to a young woman in a black Victorian dress speaking calmly in a grand, dimly lit parlor with a fireplace and classical paintings on the green walls.
 ```
 
 <a id="category-6"></a>
@@ -2664,7 +2844,7 @@ A split-screen video showing two people with exaggerated shocked expressions, ho
 
 <a id="category-9"></a>
 
-### Commercial & Product (10)
+### Commercial & Product (11)
 
 ### No. 1: Material Design Product Launch With Paper Craft
 
@@ -2886,6 +3066,26 @@ Um vídeo promocional explicando a estrutura de preços e os recursos da Creaa.
 
 ```text
 A modern software interface showcasing pricing and features with clean typography, sleek dark and light gradients, and minimalist branding elements.
+```
+
+### No. 11: Animação de Interface de Comparação de Preços de Vídeo por IA
+
+- **Category:** `Commercial & Product`
+- **Source:** `x`
+- **Author:** 麻衣今天吃什么
+- **Language:** `pt`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2132138757512192452.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132138757512192452.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Uma visualização de dados minimalista e limpa que mostra os preços de geração de vídeo por IA e a quantidade de clipes por trinta dólares.
+
+#### Prompt
+
+```text
+A modern minimalist UI graphic on a dark teal background comparing AI video generation pricing with animated horizontal bar charts and glowing text in white and green, transitioning to a grid of video play icons illustrating take counts, with clean sans-serif typography, subtle UI animations, and a static locked-off camera angle
 ```
 
 <a id="category-10"></a>
@@ -3303,4 +3503,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-12-13.
+> This README is auto-generated. 2026-12-14.

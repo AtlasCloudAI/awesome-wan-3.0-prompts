@@ -2437,5 +2437,285 @@
       "images": [],
       "video": "media/wan-3.0/x_2131681250377122040.mp4"
     }
+  },
+  {
+    "id": "x_2132307218145980453",
+    "sort_order": 151,
+    "title": "動的AIモデルリーダーボードアニメーション",
+    "description": "リアルタイムでAIビデオモデルのランキングとスコア変化を表示する動的リーダーボード。",
+    "prompt": "A dynamic digital UI leaderboard displaying AI model rankings changing in real-time, with animated bar charts shifting up and down, scores fluctuating, connecting lines and badges indicating score updates, clean tech interface style on a light background, steady static camera view capturing smooth UI data animations.",
+    "category": "Stylized & Non-Real",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132307218145980453.mp4",
+    "author_name": "Developer Toolbox",
+    "source_platform": "x",
+    "source_link": "https://x.com/devtoolboxnews/status/2132307218145980453",
+    "language": "ja",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132307218145980453",
+      "x_author_handle": "devtoolboxnews",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Stylized & Non-Real"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132307218145980453.mp4"
+    }
+  },
+  {
+    "id": "x_2132296965153296470",
+    "sort_order": 152,
+    "title": "幻想の空をグリフォンに乗る女性",
+    "description": "夕暮れ時に浮遊島が広がる幻想世界を、翼のあるグリフォンに乗った女性が飛び回る。",
+    "prompt": "Cinematic wide shot of a woman riding a giant winged white griffon soaring through the air between floating islands in a fantastical sky world, passing through stone archways and structures during a golden sunset, with dynamic camera movement following the flight path and dramatic orchestral music.",
+    "category": "Camera Movement & One-Take",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132296965153296470.mp4",
+    "author_name": "Artificial Analysis",
+    "source_platform": "x",
+    "source_link": "https://x.com/ArtificialAnlys/status/2132296965153296470",
+    "language": "ja",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132296965153296470",
+      "x_author_handle": "ArtificialAnlys",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Camera Movement & One-Take"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132296965153296470.mp4"
+    }
+  },
+  {
+    "id": "x_2132296946362765780",
+    "sort_order": 153,
+    "title": "AIモデルのアニメーション散布図",
+    "description": "様々なAIビデオ生成モデルの性能と価格比較を可視化する動的2D散布図。",
+    "prompt": "A clean, minimalist 2D scatter plot chart comparing AI video models on quality versus price frontier, with axes labeled Arena Elo and Price per Minute on a log scale. Colorful data points shift dynamically across the grid, with connecting lines and highlighted quadrants showing performance updates.",
+    "category": "Stylized & Non-Real",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132296946362765780.mp4",
+    "author_name": "Artificial Analysis",
+    "source_platform": "x",
+    "source_link": "https://x.com/ArtificialAnlys/status/2132296946362765780",
+    "language": "ja",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132296946362765780",
+      "x_author_handle": "ArtificialAnlys",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Stylized & Non-Real"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132296946362765780.mp4"
+    }
+  },
+  {
+    "id": "x_2132253731311779899",
+    "sort_order": 155,
+    "title": "ムーディな照明の中世の酒場シーン",
+    "description": "雨の降る石造りの酒場で、中世の服装をした酒場の主人が貴婦人と話している。",
+    "prompt": "A cinematic, medium shot of a tavern scene in a medieval stone building, featuring a tavern keeper in brown peasant garb wiping a wooden counter with a rag, and a noblewoman in a dark cloak talking across the bar. In the background, rain pours against the windowpanes, and a warm fire crackles in the stone hearth, creating a moody, atmospheric lighting with shallow depth of field.",
+    "category": "Cinematic Lighting & Color",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132253731311779899.mp4",
+    "author_name": "🤚🏻😔border boy🤚🏻😔",
+    "source_platform": "x",
+    "source_link": "https://x.com/borderlineboy/status/2132253731311779899",
+    "language": "ja",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132253731311779899",
+      "x_author_handle": "borderlineboy",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Cinematic Lighting & Color"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132253731311779899.mp4"
+    }
+  },
+  {
+    "id": "x_2132240673659302391",
+    "sort_order": 156,
+    "title": "モデルが歩くシュールな白黒の風景",
+    "description": "巨大なキノコが生えるシュールな風景を、ブロンドのモデルが歩くスタイリッシュな白黒ビデオ。",
+    "prompt": "A black and white cinematic video featuring a model with platinum blonde hair and dark lipstick, walking through a surreal landscape with giant camouflage-patterned mushrooms and mountains in the background, with camera UI overlays and dynamic movement.",
+    "category": "Stylized & Non-Real",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132240673659302391.mp4",
+    "author_name": "Marco",
+    "source_platform": "x",
+    "source_link": "https://x.com/ai_artworkgen/status/2132240673659302391",
+    "language": "ja",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132240673659302391",
+      "x_author_handle": "ai_artworkgen",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Stylized & Non-Real"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132240673659302391.mp4"
+    }
+  },
+  {
+    "id": "x_2132138757512192452",
+    "sort_order": 161,
+    "title": "AIビデオ価格比較UIアニメーション",
+    "description": "AIビデオ生成の価格と30ドルあたりのクリップ数を示すクリーンでミニマルなデータ可視化。",
+    "prompt": "A modern minimalist UI graphic on a dark teal background comparing AI video generation pricing with animated horizontal bar charts and glowing text in white and green, transitioning to a grid of video play icons illustrating take counts, with clean sans-serif typography, subtle UI animations, and a static locked-off camera angle",
+    "category": "Commercial & Product",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132138757512192452.mp4",
+    "author_name": "麻衣今天吃什么",
+    "source_platform": "x",
+    "source_link": "https://x.com/MissMaYio/status/2132138757512192452",
+    "language": "ja",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132138757512192452",
+      "x_author_handle": "MissMaYio",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Commercial & Product"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132138757512192452.mp4"
+    }
+  },
+  {
+    "id": "x_2132128424810647602",
+    "sort_order": 162,
+    "title": "車内セルフィービデオで話す若い女性",
+    "description": "女性が車内からセルフィースタイルのビデオメッセージを配信している。",
+    "prompt": "A close-up selfie video of a young woman with long brown hair, wearing a white knit top, sitting inside a car. The camera is handheld, slightly shaky, capturing her as she speaks directly to the camera with expressive hand gestures and a warm smile. Natural sunlight streams through the car window, illuminating her face. The background shows a blurred street scene.",
+    "category": "Character Performance",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132128424810647602.mp4",
+    "author_name": "Darius | AI UGC Pipeline",
+    "source_platform": "x",
+    "source_link": "https://x.com/ownyournext0/status/2132128424810647602",
+    "language": "ja",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132128424810647602",
+      "x_author_handle": "ownyournext0",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Character Performance"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132128424810647602.mp4"
+    }
+  },
+  {
+    "id": "x_2131984964795211933",
+    "sort_order": 164,
+    "title": "二人の登場人物がいる19世紀の応接間シーン",
+    "description": "ヴィクトリア朝の応接間で、若い男性が若い女性と出会って驚いている時代劇シーン。",
+    "prompt": "A cinematic medium shot of a young 19th-century man in a burgundy vest and white shirt looking surprised, cutting to a young woman in a black Victorian dress speaking calmly in a grand, dimly lit parlor with a fireplace and classical paintings on the green walls.",
+    "category": "Multi-Shot Storytelling",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2131984964795211933.mp4",
+    "author_name": "GEne X",
+    "source_platform": "x",
+    "source_link": "https://x.com/GEneX4everY/status/2131984964795211933",
+    "language": "ja",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2131984964795211933",
+      "x_author_handle": "GEneX4everY",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Multi-Shot Storytelling"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2131984964795211933.mp4"
+    }
+  },
+  {
+    "id": "x_2131974610799530078",
+    "sort_order": 165,
+    "title": "丘を下る自転車に乗るアニメ風の少年",
+    "description": "花咲く丘を下り、雄大な城に向かって自転車を走らせる少年のアニメ風アニメーション。",
+    "prompt": "Anime style animation of a white-haired boy in a white shirt and black pants with a red scarf flowing in the wind, riding a bicycle down a lush green hillside filled with white flowers. The camera follows closely from behind, capturing the fast-paced motion as he descends toward a magnificent white castle nestled in the distance under a bright blue sky with fluffy white clouds.",
+    "category": "Stylized & Non-Real",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2131974610799530078.mp4",
+    "author_name": "dongdong",
+    "source_platform": "x",
+    "source_link": "https://x.com/dongdong1361917/status/2131974610799530078",
+    "language": "ja",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2131974610799530078",
+      "x_author_handle": "dongdong1361917",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Stylized & Non-Real"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2131974610799530078.mp4"
+    }
+  },
+  {
+    "id": "x_2131956845082521705",
+    "sort_order": 166,
+    "title": "ショッピングカートに乗る女性のトラッキングショット",
+    "description": "ヤシの木が並ぶ通りを、ショッピングカートに乗って疾走する女性を楽しむ様子。",
+    "prompt": "A young woman wearing a red, white, and blue striped shirt lies relaxed inside a red shopping cart being pushed down a sunlit street lined with tall palm trees, captured with a dynamic low-angle tracking shot as the cart speeds forward.",
+    "category": "Camera Movement & One-Take",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2131956845082521705.mp4",
+    "author_name": "David Sandy",
+    "source_platform": "x",
+    "source_link": "https://x.com/DavidSandy/status/2131956845082521705",
+    "language": "ja",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2131956845082521705",
+      "x_author_handle": "DavidSandy",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Camera Movement & One-Take"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2131956845082521705.mp4"
+    }
   }
 ]

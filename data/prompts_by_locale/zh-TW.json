@@ -2437,5 +2437,285 @@
       "images": [],
       "video": "media/wan-3.0/x_2131681250377122040.mp4"
     }
+  },
+  {
+    "id": "x_2132307218145980453",
+    "sort_order": 151,
+    "title": "動態 AI 模型排行榜動畫",
+    "description": "一個動態排行榜，即時展示 AI 影片模型的排名與分數變化。",
+    "prompt": "A dynamic digital UI leaderboard displaying AI model rankings changing in real-time, with animated bar charts shifting up and down, scores fluctuating, connecting lines and badges indicating score updates, clean tech interface style on a light background, steady static camera view capturing smooth UI data animations.",
+    "category": "風格化與非真實",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132307218145980453.mp4",
+    "author_name": "Developer Toolbox",
+    "source_platform": "x",
+    "source_link": "https://x.com/devtoolboxnews/status/2132307218145980453",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132307218145980453",
+      "x_author_handle": "devtoolboxnews",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "風格化與非真實"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132307218145980453.mp4"
+    }
+  },
+  {
+    "id": "x_2132296965153296470",
+    "sort_order": 152,
+    "title": "女子騎乘獅鷲翱翔奇幻天空",
+    "description": "一名女子騎著帶翼獅鷲，飛越夕陽下漂浮島嶼構成的奇幻世界。",
+    "prompt": "Cinematic wide shot of a woman riding a giant winged white griffon soaring through the air between floating islands in a fantastical sky world, passing through stone archways and structures during a golden sunset, with dynamic camera movement following the flight path and dramatic orchestral music.",
+    "category": "運鏡與一鏡到底",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132296965153296470.mp4",
+    "author_name": "Artificial Analysis",
+    "source_platform": "x",
+    "source_link": "https://x.com/ArtificialAnlys/status/2132296965153296470",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132296965153296470",
+      "x_author_handle": "ArtificialAnlys",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "運鏡與一鏡到底"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132296965153296470.mp4"
+    }
+  },
+  {
+    "id": "x_2132296946362765780",
+    "sort_order": 153,
+    "title": "AI 模型動態散點圖",
+    "description": "一個動態 2D 散點圖，視覺化呈現各種 AI 影片生成模型的效能與價格比較。",
+    "prompt": "A clean, minimalist 2D scatter plot chart comparing AI video models on quality versus price frontier, with axes labeled Arena Elo and Price per Minute on a log scale. Colorful data points shift dynamically across the grid, with connecting lines and highlighted quadrants showing performance updates.",
+    "category": "風格化與非真實",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132296946362765780.mp4",
+    "author_name": "Artificial Analysis",
+    "source_platform": "x",
+    "source_link": "https://x.com/ArtificialAnlys/status/2132296946362765780",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132296946362765780",
+      "x_author_handle": "ArtificialAnlys",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "風格化與非真實"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132296946362765780.mp4"
+    }
+  },
+  {
+    "id": "x_2132253731311779899",
+    "sort_order": 155,
+    "title": "中世紀酒館場景與氛圍燈光",
+    "description": "一位身著中世紀服裝的酒館老闆，在雨中的石砌酒館裡與一名貴族女子交談。",
+    "prompt": "A cinematic, medium shot of a tavern scene in a medieval stone building, featuring a tavern keeper in brown peasant garb wiping a wooden counter with a rag, and a noblewoman in a dark cloak talking across the bar. In the background, rain pours against the windowpanes, and a warm fire crackles in the stone hearth, creating a moody, atmospheric lighting with shallow depth of field.",
+    "category": "光影與色彩",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132253731311779899.mp4",
+    "author_name": "🤚🏻😔border boy🤚🏻😔",
+    "source_platform": "x",
+    "source_link": "https://x.com/borderlineboy/status/2132253731311779899",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132253731311779899",
+      "x_author_handle": "borderlineboy",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "光影與色彩"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132253731311779899.mp4"
+    }
+  },
+  {
+    "id": "x_2132240673659302391",
+    "sort_order": 156,
+    "title": "超現實黑白風景與模特",
+    "description": "一部時尚的黑白影片，一位金髮模特兒漫步在佈滿巨型蘑菇的超現實景觀中。",
+    "prompt": "A black and white cinematic video featuring a model with platinum blonde hair and dark lipstick, walking through a surreal landscape with giant camouflage-patterned mushrooms and mountains in the background, with camera UI overlays and dynamic movement.",
+    "category": "風格化與非真實",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132240673659302391.mp4",
+    "author_name": "Marco",
+    "source_platform": "x",
+    "source_link": "https://x.com/ai_artworkgen/status/2132240673659302391",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132240673659302391",
+      "x_author_handle": "ai_artworkgen",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "風格化與非真實"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132240673659302391.mp4"
+    }
+  },
+  {
+    "id": "x_2132138757512192452",
+    "sort_order": 161,
+    "title": "AI 影片定價比較 UI 動畫",
+    "description": "一個簡潔極簡的數據視覺化，展示 AI 影片生成的定價以及每三十美元可獲得的影片片段數量。",
+    "prompt": "A modern minimalist UI graphic on a dark teal background comparing AI video generation pricing with animated horizontal bar charts and glowing text in white and green, transitioning to a grid of video play icons illustrating take counts, with clean sans-serif typography, subtle UI animations, and a static locked-off camera angle",
+    "category": "商業與產品",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132138757512192452.mp4",
+    "author_name": "麻衣今天吃什么",
+    "source_platform": "x",
+    "source_link": "https://x.com/MissMaYio/status/2132138757512192452",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132138757512192452",
+      "x_author_handle": "MissMaYio",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "商業與產品"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132138757512192452.mp4"
+    }
+  },
+  {
+    "id": "x_2132128424810647602",
+    "sort_order": 162,
+    "title": "年輕女子在車內自拍影片說話",
+    "description": "一名女子在車內以自拍風格錄製了一段影片訊息。",
+    "prompt": "A close-up selfie video of a young woman with long brown hair, wearing a white knit top, sitting inside a car. The camera is handheld, slightly shaky, capturing her as she speaks directly to the camera with expressive hand gestures and a warm smile. Natural sunlight streams through the car window, illuminating her face. The background shows a blurred street scene.",
+    "category": "角色表演",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132128424810647602.mp4",
+    "author_name": "Darius | AI UGC Pipeline",
+    "source_platform": "x",
+    "source_link": "https://x.com/ownyournext0/status/2132128424810647602",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132128424810647602",
+      "x_author_handle": "ownyournext0",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "角色表演"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132128424810647602.mp4"
+    }
+  },
+  {
+    "id": "x_2131984964795211933",
+    "sort_order": 164,
+    "title": "19 世紀客廳場景與兩位角色",
+    "description": "一個時代劇場景，一名年輕男子在維多利亞風格的客廳裡遇見一位年輕女子時，面露震驚。",
+    "prompt": "A cinematic medium shot of a young 19th-century man in a burgundy vest and white shirt looking surprised, cutting to a young woman in a black Victorian dress speaking calmly in a grand, dimly lit parlor with a fireplace and classical paintings on the green walls.",
+    "category": "多鏡頭敘事",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2131984964795211933.mp4",
+    "author_name": "GEne X",
+    "source_platform": "x",
+    "source_link": "https://x.com/GEneX4everY/status/2131984964795211933",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2131984964795211933",
+      "x_author_handle": "GEneX4everY",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "多鏡頭敘事"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2131984964795211933.mp4"
+    }
+  },
+  {
+    "id": "x_2131974610799530078",
+    "sort_order": 165,
+    "title": "動漫少年騎單車滑下山坡",
+    "description": "一部動漫風格動畫，描繪一名少年騎著單車沿著開滿鮮花的山坡滑向一座宏偉的城堡。",
+    "prompt": "Anime style animation of a white-haired boy in a white shirt and black pants with a red scarf flowing in the wind, riding a bicycle down a lush green hillside filled with white flowers. The camera follows closely from behind, capturing the fast-paced motion as he descends toward a magnificent white castle nestled in the distance under a bright blue sky with fluffy white clouds.",
+    "category": "風格化與非真實",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2131974610799530078.mp4",
+    "author_name": "dongdong",
+    "source_platform": "x",
+    "source_link": "https://x.com/dongdong1361917/status/2131974610799530078",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2131974610799530078",
+      "x_author_handle": "dongdong1361917",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "風格化與非真實"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2131974610799530078.mp4"
+    }
+  },
+  {
+    "id": "x_2131956845082521705",
+    "sort_order": 166,
+    "title": "女子坐購物車跟拍鏡頭",
+    "description": "一名女子享受著坐在購物車裡，沿著棕櫚樹林立街道快速滑行的樂趣。",
+    "prompt": "A young woman wearing a red, white, and blue striped shirt lies relaxed inside a red shopping cart being pushed down a sunlit street lined with tall palm trees, captured with a dynamic low-angle tracking shot as the cart speeds forward.",
+    "category": "運鏡與一鏡到底",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2131956845082521705.mp4",
+    "author_name": "David Sandy",
+    "source_platform": "x",
+    "source_link": "https://x.com/DavidSandy/status/2131956845082521705",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2131956845082521705",
+      "x_author_handle": "DavidSandy",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "運鏡與一鏡到底"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2131956845082521705.mp4"
+    }
   }
 ]

@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-114%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-124%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [浏览提示词](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_zh.md#all-prompts) | [提交提示词](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [获取 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,25 +102,25 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 
 | 指标 | 数量 |
 |--------|-------|
-| 提示词总数 | **114** |
+| 提示词总数 | **124** |
 | 分类数 | **11** |
-| 预览视频数 | **112** |
-| 最后更新 | **2026-12-13** |
+| 预览视频数 | **122** |
+| 最后更新 | **2026-12-14** |
 
 <a id="browse-by-category"></a>
 
 ## 🏷️ 按分类浏览
 
 
-- [`角色表演`](#category-1): **14**
-- [`光影与色彩`](#category-2): **12**
-- [`运镜与一镜到底`](#category-3): **11**
-- [`风格化与非真实`](#category-4): **21**
-- [`多镜头叙事`](#category-5): **18**
+- [`角色表演`](#category-1): **15**
+- [`光影与色彩`](#category-2): **13**
+- [`运镜与一镜到底`](#category-3): **13**
+- [`风格化与非真实`](#category-4): **25**
+- [`多镜头叙事`](#category-5): **19**
 - [`参考素材驱动`](#category-6): **14**
 - [`音画同生与台词`](#category-7): **3**
 - [`特效与转场`](#category-8): **9**
-- [`商业与产品`](#category-9): **10**
+- [`商业与产品`](#category-9): **11**
 - [`创意脑洞`](#category-10): **1**
 - [`中式古典与文学意境`](#category-11): **1**
 
@@ -131,7 +131,7 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 
 <a id="category-1"></a>
 
-### 角色表演 (14)
+### 角色表演 (15)
 
 ### No. 1: 毕业女孩的忧虑独白
 
@@ -430,9 +430,29 @@ A confident athletic woman with long brown hair, wearing a black sports bra and 
 A middle-aged man with short grey hair and a blue button-down shirt stands behind a wooden podium in a town hall meeting room, speaking passionately while gesturing with his hands. The camera is positioned at a medium shot, looking past the blurred back of an audience member toward the speaker. The background shows wood-paneled walls and fluorescent lighting. The style is realistic and documentary-like with natural lighting and slight camera stabilization movement.
 ```
 
+### No. 15: 年轻女子在车内自拍视频讲话
+
+- **分类:** `角色表演`
+- **来源:** `x`
+- **作者:** Darius | AI UGC Pipeline
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2132128424810647602.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132128424810647602.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一位女子在车内以自拍风格录制了一段视频信息。
+
+#### 提示词
+
+```text
+A close-up selfie video of a young woman with long brown hair, wearing a white knit top, sitting inside a car. The camera is handheld, slightly shaky, capturing her as she speaks directly to the camera with expressive hand gestures and a warm smile. Natural sunlight streams through the car window, illuminating her face. The background shows a blurred street scene.
+```
+
 <a id="category-2"></a>
 
-### 光影与色彩 (12)
+### 光影与色彩 (13)
 
 ### No. 1: 女子医院走廊绝望求助
 
@@ -689,9 +709,29 @@ A stylish, dark-haired woman in avant-garde black attire poses in an urban, weat
 A close-up shot of a tall glass of dark cola filled with ice cubes on a wooden bar counter with a warm, blurry pub background. A hand drops an ice cube into the glass, causing a dynamic splash of cola droplets and fizzing bubbles. The camera remains static, focusing on the splashing liquid and condensation on the glass.
 ```
 
+### No. 13: 中世纪酒馆场景与氛围灯光
+
+- **分类:** `光影与色彩`
+- **来源:** `x`
+- **作者:** 🤚🏻😔border boy🤚🏻😔
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2132253731311779899.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132253731311779899.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一位身着中世纪服饰的酒馆老板，在雨中的石砌酒馆里与一位贵族女子交谈。
+
+#### 提示词
+
+```text
+A cinematic, medium shot of a tavern scene in a medieval stone building, featuring a tavern keeper in brown peasant garb wiping a wooden counter with a rag, and a noblewoman in a dark cloak talking across the bar. In the background, rain pours against the windowpanes, and a warm fire crackles in the stone hearth, creating a moody, atmospheric lighting with shallow depth of field.
+```
+
 <a id="category-3"></a>
 
-### 运镜与一镜到底 (11)
+### 运镜与一镜到底 (13)
 
 ### No. 1: 片场导演与小鲜肉的极限表情挑战
 
@@ -943,9 +983,49 @@ A futuristic humanoid robot holds a gold trophy in one hand and a high-tech came
 A cinematic tracking shot follows two detectives, a man and a woman in coats, walking through an outdoor public rally event in a park on a sunny day. The camera pans smoothly alongside them as they converse while observing a politician speaking on a stage in the background. The style is dramatic and realistic, emulating a TV crime drama scene.
 ```
 
+### No. 12: 女子骑乘狮鹫翱翔奇幻天空
+
+- **分类:** `运镜与一镜到底`
+- **来源:** `x`
+- **作者:** Artificial Analysis
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2132296965153296470.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132296965153296470.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一位女子骑着有翼狮鹫，在日落时分的浮岛奇幻世界中飞翔。
+
+#### 提示词
+
+```text
+Cinematic wide shot of a woman riding a giant winged white griffon soaring through the air between floating islands in a fantastical sky world, passing through stone archways and structures during a golden sunset, with dynamic camera movement following the flight path and dramatic orchestral music.
+```
+
+### No. 13: 女子坐购物车跟拍镜头
+
+- **分类:** `运镜与一镜到底`
+- **来源:** `x`
+- **作者:** David Sandy
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2131956845082521705.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131956845082521705.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一位女子享受着坐在购物车里，沿着棕榈树成行的街道快速滑行的乐趣。
+
+#### 提示词
+
+```text
+A young woman wearing a red, white, and blue striped shirt lies relaxed inside a red shopping cart being pushed down a sunlit street lined with tall palm trees, captured with a dynamic low-angle tracking shot as the cart speeds forward.
+```
+
 <a id="category-4"></a>
 
-### 风格化与非真实 (21)
+### 风格化与非真实 (25)
 
 ### No. 1: 遗骸士兵的终末战场
 
@@ -1590,9 +1670,89 @@ Ultra-photorealistic Hollywood elemental fantasy blockbuster. An immense volcani
 A nomadic
 ```
 
+### No. 22: 动态AI模型排行榜动画
+
+- **分类:** `风格化与非真实`
+- **来源:** `x`
+- **作者:** Developer Toolbox
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2132307218145980453.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132307218145980453.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个动态排行榜，实时展示AI视频模型的排名与分数变化。
+
+#### 提示词
+
+```text
+A dynamic digital UI leaderboard displaying AI model rankings changing in real-time, with animated bar charts shifting up and down, scores fluctuating, connecting lines and badges indicating score updates, clean tech interface style on a light background, steady static camera view capturing smooth UI data animations.
+```
+
+### No. 23: AI模型动态散点图
+
+- **分类:** `风格化与非真实`
+- **来源:** `x`
+- **作者:** Artificial Analysis
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2132296946362765780.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132296946362765780.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个动态二维散点图，可视化比较多种AI视频生成模型的性能与价格。
+
+#### 提示词
+
+```text
+A clean, minimalist 2D scatter plot chart comparing AI video models on quality versus price frontier, with axes labeled Arena Elo and Price per Minute on a log scale. Colorful data points shift dynamically across the grid, with connecting lines and highlighted quadrants showing performance updates.
+```
+
+### No. 24: 超现实黑白风景与模特
+
+- **分类:** `风格化与非真实`
+- **来源:** `x`
+- **作者:** Marco
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2132240673659302391.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132240673659302391.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一段时尚的黑白视频，一位金发模特穿行在布满巨型蘑菇的超现实景观中。
+
+#### 提示词
+
+```text
+A black and white cinematic video featuring a model with platinum blonde hair and dark lipstick, walking through a surreal landscape with giant camouflage-patterned mushrooms and mountains in the background, with camera UI overlays and dynamic movement.
+```
+
+### No. 25: 动漫少年骑自行车下山坡
+
+- **分类:** `风格化与非真实`
+- **来源:** `x`
+- **作者:** dongdong
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2131974610799530078.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131974610799530078.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一段动漫风格动画，描绘一位少年骑着自行车，沿着开满鲜花的山坡驶向一座宏伟的城堡。
+
+#### 提示词
+
+```text
+Anime style animation of a white-haired boy in a white shirt and black pants with a red scarf flowing in the wind, riding a bicycle down a lush green hillside filled with white flowers. The camera follows closely from behind, capturing the fast-paced motion as he descends toward a magnificent white castle nestled in the distance under a bright blue sky with fluffy white clouds.
+```
+
 <a id="category-5"></a>
 
-### 多镜头叙事 (18)
+### 多镜头叙事 (19)
 
 ### No. 1: 少年夜探发光巨植
 
@@ -2032,6 +2192,26 @@ A humorous sci-fi montage in a modern corporate office, featuring a human busine
 
 ```text
 A 3D animated video featuring a fluffy pink cat dressed as Santa Claus, delivering gifts in a snowy winter village. The cat loads gifts onto a golden-trimmed red sleigh, climbs in, and flies off into the night sky pulled by two reindeer. The cat drops a gift, catches it, flies down to a snowy cottage, and leaves the present on the doorstep before ringing the bell and returning to the sleigh. The camera follows the action with dynamic tracking shots and wide aerial views of the magical, snow-covered landscape.
+```
+
+### No. 19: 19世纪客厅场景中的两位角色
+
+- **分类:** `多镜头叙事`
+- **来源:** `x`
+- **作者:** GEne X
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2131984964795211933.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2131984964795211933.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一段年代剧场景，一位年轻男子在维多利亚式客厅中见到一位年轻女子时露出震惊的表情。
+
+#### 提示词
+
+```text
+A cinematic medium shot of a young 19th-century man in a burgundy vest and white shirt looking surprised, cutting to a young woman in a black Victorian dress speaking calmly in a grand, dimly lit parlor with a fireplace and classical paintings on the green walls.
 ```
 
 <a id="category-6"></a>
@@ -2632,7 +2812,7 @@ A split-screen video showing two people with exaggerated shocked expressions, ho
 
 <a id="category-9"></a>
 
-### 商业与产品 (10)
+### 商业与产品 (11)
 
 ### No. 1: 产品发布动态视频
 
@@ -2847,6 +3027,26 @@ A close-up shot of a laptop screen displaying a web interface for 'PureShape,' a
 
 ```text
 A modern software interface showcasing pricing and features with clean typography, sleek dark and light gradients, and minimalist branding elements.
+```
+
+### No. 11: AI视频定价对比界面动画
+
+- **分类:** `商业与产品`
+- **来源:** `x`
+- **作者:** 麻衣今天吃什么
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2132138757512192452.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132138757512192452.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个简洁极简的数据可视化界面，展示AI视频生成的价格及每三十美元可生成的片段数量。
+
+#### 提示词
+
+```text
+A modern minimalist UI graphic on a dark teal background comparing AI video generation pricing with animated horizontal bar charts and glowing text in white and green, transitioning to a grid of video play icons illustrating take counts, with clean sans-serif typography, subtle UI animations, and a static locked-off camera angle
 ```
 
 <a id="category-10"></a>
@@ -3224,4 +3424,4 @@ npx tsc --noEmit
 
 > 所有提示词仅用于学习、整理和检索。如有内容需要移除，请提交 issue。
 
-> 此 README 为自动生成。 2026-12-13.
+> 此 README 为自动生成。 2026-12-14.
