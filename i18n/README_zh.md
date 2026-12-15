@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-124%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-127%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [浏览提示词](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_zh.md#all-prompts) | [提交提示词](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [获取 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 
 | 指标 | 数量 |
 |--------|-------|
-| 提示词总数 | **124** |
+| 提示词总数 | **127** |
 | 分类数 | **11** |
-| 预览视频数 | **122** |
-| 最后更新 | **2026-12-14** |
+| 预览视频数 | **125** |
+| 最后更新 | **2026-12-15** |
 
 <a id="browse-by-category"></a>
 
@@ -113,9 +113,9 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 
 
 - [`角色表演`](#category-1): **15**
-- [`光影与色彩`](#category-2): **13**
+- [`光影与色彩`](#category-2): **14**
 - [`运镜与一镜到底`](#category-3): **13**
-- [`风格化与非真实`](#category-4): **25**
+- [`风格化与非真实`](#category-4): **27**
 - [`多镜头叙事`](#category-5): **19**
 - [`参考素材驱动`](#category-6): **14**
 - [`音画同生与台词`](#category-7): **3**
@@ -452,7 +452,7 @@ A close-up selfie video of a young woman with long brown hair, wearing a white k
 
 <a id="category-2"></a>
 
-### 光影与色彩 (13)
+### 光影与色彩 (14)
 
 ### No. 1: 女子医院走廊绝望求助
 
@@ -727,6 +727,26 @@ A close-up shot of a tall glass of dark cola filled with ice cubes on a wooden b
 
 ```text
 A cinematic, medium shot of a tavern scene in a medieval stone building, featuring a tavern keeper in brown peasant garb wiping a wooden counter with a rag, and a noblewoman in a dark cloak talking across the bar. In the background, rain pours against the windowpanes, and a warm fire crackles in the stone hearth, creating a moody, atmospheric lighting with shallow depth of field.
+```
+
+### No. 14: 阳光卧室中女性的特写
+
+- **分类:** `光影与色彩`
+- **来源:** `x`
+- **作者:** Sophie
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2132616447478346237.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132616447478346237.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+竖屏特写视频，一位卷发雀斑的年轻女子在卧室中享受晨光。
+
+#### 提示词
+
+```text
+A close-up vertical shot of a young woman with curly brown hair in a messy updo, standing in a brightly lit bedroom. She has freckles, warm brown eyes, and is wearing a yellow ribbed tank top. Strong morning sunlight casts dramatic shadows across her face and body. She poses playfully, touching her lips and smiling gently at the camera as the camera remains mostly static with subtle natural movement.
 ```
 
 <a id="category-3"></a>
@@ -1025,7 +1045,7 @@ A young woman wearing a red, white, and blue striped shirt lies relaxed inside a
 
 <a id="category-4"></a>
 
-### 风格化与非真实 (25)
+### 风格化与非真实 (27)
 
 ### No. 1: 遗骸士兵的终末战场
 
@@ -1748,6 +1768,46 @@ A black and white cinematic video featuring a model with platinum blonde hair an
 
 ```text
 Anime style animation of a white-haired boy in a white shirt and black pants with a red scarf flowing in the wind, riding a bicycle down a lush green hillside filled with white flowers. The camera follows closely from behind, capturing the fast-paced motion as he descends toward a magnificent white castle nestled in the distance under a bright blue sky with fluffy white clouds.
+```
+
+### No. 26: 动漫篮球运动员扣篮场景
+
+- **分类:** `风格化与非真实`
+- **来源:** `x`
+- **作者:** 𝟑𝓮𝓷𝓬𝓱.𝓝𝓐𝓓™️
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2132539833771782382.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132539833771782382.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一位风格化的动漫角色在蓝色球场上展示流畅的篮球技巧并完成扣篮。
+
+#### 提示词
+
+```text
+A 2D anime-style animation of a tall, dark-skinned male character with solid black features, smoking a cigarette, wearing an oversized white letterman jacket with "America" written on it, gray shorts, and colorful sneakers. He is on a blue basketball court with a hoop, spinning a basketball on his finger, dribbling, running, and performing a powerful slam dunk. Dynamic camera angles, energetic motion, vibrant colors, stylish and edgy urban anime aesthetic.
+```
+
+### No. 27: 90年代嘻哈风动漫篮球动画
+
+- **分类:** `风格化与非真实`
+- **来源:** `x`
+- **作者:** GMI.𝟑𝓮𝓷𝓬𝓱.™️
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2132536521056202968.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132536521056202968.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一段时尚的2D动画视频，描绘一位身穿都市街头服饰的帅气篮球运动员在蓝色球场上展示惊人球技。
+
+#### 提示词
+
+```text
+A 2D animated video in the style of 90s hip-hop anime featuring a tall, dark-skinned basketball player with a solid black silhouette for skin, glowing red eyes, and a lit cigarette in his mouth, wearing a white and blue varsity jacket with 'America' written on the front, grey shorts, and colorful sneakers. The background is a solid textured blue with a basketball court floor and a basketball hoop. The camera dynamically moves between close-ups of the player spinning a basketball on his finger, dribbling with style, running across the court, and performing a powerful slam dunk, capturing the raw energy of urban street basketball.
 ```
 
 <a id="category-5"></a>
@@ -3424,4 +3484,4 @@ npx tsc --noEmit
 
 > 所有提示词仅用于学习、整理和检索。如有内容需要移除，请提交 issue。
 
-> 此 README 为自动生成。 2026-12-14.
+> 此 README 为自动生成。 2026-12-15.

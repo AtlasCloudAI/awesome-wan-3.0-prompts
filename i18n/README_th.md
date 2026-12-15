@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-124%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-127%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [Browse prompts](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_th.md#all-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **124** |
+| Total Prompts | **127** |
 | Categories | **11** |
-| Preview Videos | **122** |
-| Last Updated | **2026-12-14** |
+| Preview Videos | **125** |
+| Last Updated | **2026-12-15** |
 
 <a id="browse-by-category"></a>
 
@@ -113,9 +113,9 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 
 - [`Character Performance`](#category-1): **15**
-- [`Cinematic Lighting & Color`](#category-2): **13**
+- [`Cinematic Lighting & Color`](#category-2): **14**
 - [`Camera Movement & One-Take`](#category-3): **13**
-- [`Stylized & Non-Real`](#category-4): **25**
+- [`Stylized & Non-Real`](#category-4): **27**
 - [`Multi-Shot Storytelling`](#category-5): **19**
 - [`Reference-Driven Generation`](#category-6): **14**
 - [`Audio-Synced Dialogue`](#category-7): **3**
@@ -454,7 +454,7 @@ A close-up selfie video of a young woman with long brown hair, wearing a white k
 
 <a id="category-2"></a>
 
-### Cinematic Lighting & Color (13)
+### Cinematic Lighting & Color (14)
 
 ### No. 1: Desperate Hospital Chase In Cold Green Tint
 
@@ -740,6 +740,26 @@ A close-up shot of a tall glass of dark cola filled with ice cubes on a wooden b
 
 ```text
 A cinematic, medium shot of a tavern scene in a medieval stone building, featuring a tavern keeper in brown peasant garb wiping a wooden counter with a rag, and a noblewoman in a dark cloak talking across the bar. In the background, rain pours against the windowpanes, and a warm fire crackles in the stone hearth, creating a moody, atmospheric lighting with shallow depth of field.
+```
+
+### No. 14: ภาพใกล้ของผู้หญิงในห้องนอนที่สว่างด้วยแสงแดด
+
+- **Category:** `Cinematic Lighting & Color`
+- **Source:** `x`
+- **Author:** Sophie
+- **Language:** `th`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2132616447478346237.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132616447478346237.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+วิดีโอแนวตั้งภาพใกล้ของหญิงสาวผมหยิกมีกระ กำลังเพลิดเพลินกับแสงแดดยามเช้าในห้องนอน
+
+#### Prompt
+
+```text
+A close-up vertical shot of a young woman with curly brown hair in a messy updo, standing in a brightly lit bedroom. She has freckles, warm brown eyes, and is wearing a yellow ribbed tank top. Strong morning sunlight casts dramatic shadows across her face and body. She poses playfully, touching her lips and smiling gently at the camera as the camera remains mostly static with subtle natural movement.
 ```
 
 <a id="category-3"></a>
@@ -1039,7 +1059,7 @@ A young woman wearing a red, white, and blue striped shirt lies relaxed inside a
 
 <a id="category-4"></a>
 
-### Stylized & Non-Real (25)
+### Stylized & Non-Real (27)
 
 ### No. 1: Biomechanical Soldier In Post-Apocalyptic Battle
 
@@ -1755,6 +1775,46 @@ A black and white cinematic video featuring a model with platinum blonde hair an
 
 ```text
 Anime style animation of a white-haired boy in a white shirt and black pants with a red scarf flowing in the wind, riding a bicycle down a lush green hillside filled with white flowers. The camera follows closely from behind, capturing the fast-paced motion as he descends toward a magnificent white castle nestled in the distance under a bright blue sky with fluffy white clouds.
+```
+
+### No. 26: ฉากสแลมดังก์ของผู้เล่นบาสเกตบอลในอนิเมะ
+
+- **Category:** `Stylized & Non-Real`
+- **Source:** `x`
+- **Author:** 𝟑𝓮𝓷𝓬𝓱.𝓝𝓐𝓓™️
+- **Language:** `th`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2132539833771782382.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132539833771782382.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+ตัวละครอนิเมะที่มีการออกแบบเฉพาะตัวแสดงทริคบาสเกตบอลที่เฉียบคมและการสแลมดังก์บนสนามสีน้ำเงิน
+
+#### Prompt
+
+```text
+A 2D anime-style animation of a tall, dark-skinned male character with solid black features, smoking a cigarette, wearing an oversized white letterman jacket with "America" written on it, gray shorts, and colorful sneakers. He is on a blue basketball court with a hoop, spinning a basketball on his finger, dribbling, running, and performing a powerful slam dunk. Dynamic camera angles, energetic motion, vibrant colors, stylish and edgy urban anime aesthetic.
+```
+
+### No. 27: อนิเมชั่นบาสเกตบอลอนิเมะสไตล์ฮิปฮอปยุค 90
+
+- **Category:** `Stylized & Non-Real`
+- **Source:** `x`
+- **Author:** GMI.𝟑𝓮𝓷𝓬𝓱.™️
+- **Language:** `th`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2132536521056202968.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132536521056202968.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+วิดีโออนิเมชั่น 2D สไตล์เท่ แสดงผู้เล่นบาสเกตบอลในชุดสตรีทแวร์สไตล์เมือง แสดงทักษะอันน่าทึ่งบนสนามสีน้ำเงิน
+
+#### Prompt
+
+```text
+A 2D animated video in the style of 90s hip-hop anime featuring a tall, dark-skinned basketball player with a solid black silhouette for skin, glowing red eyes, and a lit cigarette in his mouth, wearing a white and blue varsity jacket with 'America' written on the front, grey shorts, and colorful sneakers. The background is a solid textured blue with a basketball court floor and a basketball hoop. The camera dynamically moves between close-ups of the player spinning a basketball on his finger, dribbling with style, running across the court, and performing a powerful slam dunk, capturing the raw energy of urban street basketball.
 ```
 
 <a id="category-5"></a>
@@ -3503,4 +3563,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-12-14.
+> This README is auto-generated. 2026-12-15.
