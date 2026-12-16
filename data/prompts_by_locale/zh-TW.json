@@ -2801,5 +2801,117 @@
       "images": [],
       "video": "media/wan-3.0/x_2132536521056202968.mp4"
     }
+  },
+  {
+    "id": "x_2132868566667907171",
+    "sort_order": 175,
+    "title": "咖啡師在咖啡館製作拿鐵藝術心形拉花",
+    "description": "一段咖啡師倒入蒸氣牛奶以製作拿鐵藝術的特寫影片。",
+    "prompt": "A close-up shot of a barista pouring steamed milk from a metal pitcher into a ceramic coffee cup, creating a white latte art heart pattern on top of rich brown espresso. The scene is set in a warm, sunlit cafe with a rustic wooden table. The camera remains static, focusing on the fluid motion of the pour and the gradual formation of the design.",
+    "category": "光影與色彩",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132868566667907171.mp4",
+    "author_name": "ClipStudios.AI",
+    "source_platform": "x",
+    "source_link": "https://x.com/ClipStudios_AI/status/2132868566667907171",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132868566667907171",
+      "x_author_handle": "ClipStudios_AI",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "光影與色彩"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132868566667907171.mp4"
+    }
+  },
+  {
+    "id": "x_2132841052256240116",
+    "sort_order": 177,
+    "title": "低多邊形城市日落縮放動畫",
+    "description": "一個低多邊形城市的等角視圖，在日落時分平滑過渡到街道層級，車輛和人們在其中移動。",
+    "prompt": "A 3D isometric animation of a bustling low-poly city at sunset, with a smooth camera zoom-in transition from an overhead view down to street level, showing cars driving, pedestrians walking on sidewalks, and streetlights glowing against the warm gradient sky.",
+    "category": "風格化與非真實",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132841052256240116.mp4",
+    "author_name": "Blum",
+    "source_platform": "x",
+    "source_link": "https://x.com/Blum_OG/status/2132841052256240116",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132841052256240116",
+      "x_author_handle": "Blum_OG",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "風格化與非真實"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132841052256240116.mp4"
+    }
+  },
+  {
+    "id": "x_2132841043481759876",
+    "sort_order": 178,
+    "title": "低多邊形夜城縮放動畫",
+    "description": "一個低多邊形夜城的等角視圖，帶有動畫交通和行人。",
+    "prompt": "A 3D isometric animation of a small city at night, featuring low-poly buildings, a central park with a fountain, cars driving on streets, and pedestrians walking, with smooth zoom-in camera movement.",
+    "category": "風格化與非真實",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132841043481759876.mp4",
+    "author_name": "Blum",
+    "source_platform": "x",
+    "source_link": "https://x.com/Blum_OG/status/2132841043481759876",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132841043481759876",
+      "x_author_handle": "Blum_OG",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "風格化與非真實"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132841043481759876.mp4"
+    }
+  },
+  {
+    "id": "x_2132692631335600401",
+    "sort_order": 180,
+    "title": "女子在地板上歌唱聖誕節",
+    "description": "一位年輕女子抱怨沒有禮物的聖誕節。",
+    "prompt": "A young woman wearing a long-sleeved dress lying on the floor in a living room, hands behind her head, singing and complaining about Christmas without presents.",
+    "category": "音畫同生與台詞",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132692631335600401.mp4",
+    "author_name": "Claire Story Cinema",
+    "source_platform": "x",
+    "source_link": "https://x.com/ClaireCinema/status/2132692631335600401",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132692631335600401",
+      "x_author_handle": "ClaireCinema",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "音畫同生與台詞"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132692631335600401.mp4"
+    }
   }
 ]

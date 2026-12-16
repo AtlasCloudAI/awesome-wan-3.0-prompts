@@ -2774,5 +2774,117 @@
       "images": [],
       "video": "media/wan-3.0/x_2132536521056202968.mp4"
     }
+  },
+  {
+    "id": "x_2132868566667907171",
+    "sort_order": 175,
+    "title": "Barista Pouring Latte Art Heart in Cafe",
+    "description": "A close-up video of a barista pouring steamed milk to create latte art.",
+    "prompt": "A close-up shot of a barista pouring steamed milk from a metal pitcher into a ceramic coffee cup, creating a white latte art heart pattern on top of rich brown espresso. The scene is set in a warm, sunlit cafe with a rustic wooden table. The camera remains static, focusing on the fluid motion of the pour and the gradual formation of the design.",
+    "category": "Cinematic Lighting & Color",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132868566667907171.mp4",
+    "author_name": "ClipStudios.AI",
+    "source_platform": "x",
+    "source_link": "https://x.com/ClipStudios_AI/status/2132868566667907171",
+    "language": "en",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132868566667907171",
+      "x_author_handle": "ClipStudios_AI",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Cinematic Lighting & Color"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132868566667907171.mp4"
+    }
+  },
+  {
+    "id": "x_2132841052256240116",
+    "sort_order": 177,
+    "title": "Low-Poly City Sunset Zoom Animation",
+    "description": "An isometric view of a low-poly city transitions smoothly down to street level as cars and people move about at sunset.",
+    "prompt": "A 3D isometric animation of a bustling low-poly city at sunset, with a smooth camera zoom-in transition from an overhead view down to street level, showing cars driving, pedestrians walking on sidewalks, and streetlights glowing against the warm gradient sky.",
+    "category": "Stylized & Non-Real",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132841052256240116.mp4",
+    "author_name": "Blum",
+    "source_platform": "x",
+    "source_link": "https://x.com/Blum_OG/status/2132841052256240116",
+    "language": "en",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132841052256240116",
+      "x_author_handle": "Blum_OG",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Stylized & Non-Real"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132841052256240116.mp4"
+    }
+  },
+  {
+    "id": "x_2132841043481759876",
+    "sort_order": 178,
+    "title": "Low-Poly Night City Zoom Animation",
+    "description": "An isometric view of a low-poly city at night with animated traffic and pedestrians.",
+    "prompt": "A 3D isometric animation of a small city at night, featuring low-poly buildings, a central park with a fountain, cars driving on streets, and pedestrians walking, with smooth zoom-in camera movement.",
+    "category": "Stylized & Non-Real",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132841043481759876.mp4",
+    "author_name": "Blum",
+    "source_platform": "x",
+    "source_link": "https://x.com/Blum_OG/status/2132841043481759876",
+    "language": "en",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132841043481759876",
+      "x_author_handle": "Blum_OG",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Stylized & Non-Real"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132841043481759876.mp4"
+    }
+  },
+  {
+    "id": "x_2132692631335600401",
+    "sort_order": 180,
+    "title": "Woman Singing About Christmas on Floor",
+    "description": "A young woman complains about Christmas without presents.",
+    "prompt": "A young woman wearing a long-sleeved dress lying on the floor in a living room, hands behind her head, singing and complaining about Christmas without presents.",
+    "category": "Audio-Synced Dialogue",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2132692631335600401.mp4",
+    "author_name": "Claire Story Cinema",
+    "source_platform": "x",
+    "source_link": "https://x.com/ClaireCinema/status/2132692631335600401",
+    "language": "en",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2132692631335600401",
+      "x_author_handle": "ClaireCinema",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Audio-Synced Dialogue"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2132692631335600401.mp4"
+    }
   }
 ]

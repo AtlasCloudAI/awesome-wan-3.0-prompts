@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-127%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-131%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [浏览提示词](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_zh.md#all-prompts) | [提交提示词](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [获取 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 
 | 指标 | 数量 |
 |--------|-------|
-| 提示词总数 | **127** |
+| 提示词总数 | **131** |
 | 分类数 | **11** |
-| 预览视频数 | **125** |
-| 最后更新 | **2026-12-15** |
+| 预览视频数 | **129** |
+| 最后更新 | **2026-12-16** |
 
 <a id="browse-by-category"></a>
 
@@ -113,12 +113,12 @@ Wan 3.0 是阿里通义万相视频模型的最新一代。官方创作者手册
 
 
 - [`角色表演`](#category-1): **15**
-- [`光影与色彩`](#category-2): **14**
+- [`光影与色彩`](#category-2): **15**
 - [`运镜与一镜到底`](#category-3): **13**
-- [`风格化与非真实`](#category-4): **27**
+- [`风格化与非真实`](#category-4): **29**
 - [`多镜头叙事`](#category-5): **19**
 - [`参考素材驱动`](#category-6): **14**
-- [`音画同生与台词`](#category-7): **3**
+- [`音画同生与台词`](#category-7): **4**
 - [`特效与转场`](#category-8): **9**
 - [`商业与产品`](#category-9): **11**
 - [`创意脑洞`](#category-10): **1**
@@ -452,7 +452,7 @@ A close-up selfie video of a young woman with long brown hair, wearing a white k
 
 <a id="category-2"></a>
 
-### 光影与色彩 (14)
+### 光影与色彩 (15)
 
 ### No. 1: 女子医院走廊绝望求助
 
@@ -747,6 +747,26 @@ A cinematic, medium shot of a tavern scene in a medieval stone building, featuri
 
 ```text
 A close-up vertical shot of a young woman with curly brown hair in a messy updo, standing in a brightly lit bedroom. She has freckles, warm brown eyes, and is wearing a yellow ribbed tank top. Strong morning sunlight casts dramatic shadows across her face and body. She poses playfully, touching her lips and smiling gently at the camera as the camera remains mostly static with subtle natural movement.
+```
+
+### No. 15: 咖啡师在咖啡馆中倾倒拉花艺术心形图案
+
+- **分类:** `光影与色彩`
+- **来源:** `x`
+- **作者:** ClipStudios.AI
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2132868566667907171.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132868566667907171.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一段咖啡师倾倒蒸汽牛奶制作拉花艺术的近距离视频。
+
+#### 提示词
+
+```text
+A close-up shot of a barista pouring steamed milk from a metal pitcher into a ceramic coffee cup, creating a white latte art heart pattern on top of rich brown espresso. The scene is set in a warm, sunlit cafe with a rustic wooden table. The camera remains static, focusing on the fluid motion of the pour and the gradual formation of the design.
 ```
 
 <a id="category-3"></a>
@@ -1045,7 +1065,7 @@ A young woman wearing a red, white, and blue striped shirt lies relaxed inside a
 
 <a id="category-4"></a>
 
-### 风格化与非真实 (27)
+### 风格化与非真实 (29)
 
 ### No. 1: 遗骸士兵的终末战场
 
@@ -1808,6 +1828,46 @@ A 2D anime-style animation of a tall, dark-skinned male character with solid bla
 
 ```text
 A 2D animated video in the style of 90s hip-hop anime featuring a tall, dark-skinned basketball player with a solid black silhouette for skin, glowing red eyes, and a lit cigarette in his mouth, wearing a white and blue varsity jacket with 'America' written on the front, grey shorts, and colorful sneakers. The background is a solid textured blue with a basketball court floor and a basketball hoop. The camera dynamically moves between close-ups of the player spinning a basketball on his finger, dribbling with style, running across the court, and performing a powerful slam dunk, capturing the raw energy of urban street basketball.
+```
+
+### No. 28: 低多边形城市日落缩放动画
+
+- **分类:** `风格化与非真实`
+- **来源:** `x`
+- **作者:** Blum
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2132841052256240116.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132841052256240116.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个低多边形城市的等距视图，在日落时分平滑过渡到街道层面，汽车和行人在其中移动。
+
+#### 提示词
+
+```text
+A 3D isometric animation of a bustling low-poly city at sunset, with a smooth camera zoom-in transition from an overhead view down to street level, showing cars driving, pedestrians walking on sidewalks, and streetlights glowing against the warm gradient sky.
+```
+
+### No. 29: 低多边形夜城缩放动画
+
+- **分类:** `风格化与非真实`
+- **来源:** `x`
+- **作者:** Blum
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2132841043481759876.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132841043481759876.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个低多边形夜城的等距视图，带有动画交通和行人。
+
+#### 提示词
+
+```text
+A 3D isometric animation of a small city at night, featuring low-poly buildings, a central park with a fountain, cars driving on streets, and pedestrians walking, with smooth zoom-in camera movement.
 ```
 
 <a id="category-5"></a>
@@ -2580,7 +2640,7 @@ replace the apples with honeycomb blocks and change the background to be a honey
 
 <a id="category-7"></a>
 
-### 音画同生与台词 (3)
+### 音画同生与台词 (4)
 
 ### No. 1: 健身房伙伴的日常对话
 
@@ -2650,6 +2710,26 @@ replace the apples with honeycomb blocks and change the background to be a honey
 
 ```text
 编辑视频，将视频中男生的台词改为：“The deal is done.Now... we disappear."
+```
+
+### No. 4: 女子在地板上歌唱圣诞节
+
+- **分类:** `音画同生与台词`
+- **来源:** `x`
+- **作者:** Claire Story Cinema
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2132692631335600401.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132692631335600401.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一位年轻女子抱怨没有礼物的圣诞节。
+
+#### 提示词
+
+```text
+A young woman wearing a long-sleeved dress lying on the floor in a living room, hands behind her head, singing and complaining about Christmas without presents.
 ```
 
 <a id="category-8"></a>
@@ -3484,4 +3564,4 @@ npx tsc --noEmit
 
 > 所有提示词仅用于学习、整理和检索。如有内容需要移除，请提交 issue。
 
-> 此 README 为自动生成。 2026-12-15.
+> 此 README 为自动生成。 2026-12-16.

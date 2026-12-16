@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-127%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-131%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [Browse prompts](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_it.md#all-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **127** |
+| Total Prompts | **131** |
 | Categories | **11** |
-| Preview Videos | **125** |
-| Last Updated | **2026-12-15** |
+| Preview Videos | **129** |
+| Last Updated | **2026-12-16** |
 
 <a id="browse-by-category"></a>
 
@@ -113,12 +113,12 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 
 - [`Character Performance`](#category-1): **15**
-- [`Cinematic Lighting & Color`](#category-2): **14**
+- [`Cinematic Lighting & Color`](#category-2): **15**
 - [`Camera Movement & One-Take`](#category-3): **13**
-- [`Stylized & Non-Real`](#category-4): **27**
+- [`Stylized & Non-Real`](#category-4): **29**
 - [`Multi-Shot Storytelling`](#category-5): **19**
 - [`Reference-Driven Generation`](#category-6): **14**
-- [`Audio-Synced Dialogue`](#category-7): **3**
+- [`Audio-Synced Dialogue`](#category-7): **4**
 - [`VFX & Transitions`](#category-8): **9**
 - [`Commercial & Product`](#category-9): **11**
 - [`Creative Fun`](#category-10): **1**
@@ -454,7 +454,7 @@ A close-up selfie video of a young woman with long brown hair, wearing a white k
 
 <a id="category-2"></a>
 
-### Cinematic Lighting & Color (14)
+### Cinematic Lighting & Color (15)
 
 ### No. 1: Desperate Hospital Chase In Cold Green Tint
 
@@ -762,6 +762,26 @@ Un video verticale in primo piano di una giovane donna con capelli ricci e lenti
 A close-up vertical shot of a young woman with curly brown hair in a messy updo, standing in a brightly lit bedroom. She has freckles, warm brown eyes, and is wearing a yellow ribbed tank top. Strong morning sunlight casts dramatic shadows across her face and body. She poses playfully, touching her lips and smiling gently at the camera as the camera remains mostly static with subtle natural movement.
 ```
 
+### No. 15: Barista che crea un cuore con l'arte del latte in un bar
+
+- **Category:** `Cinematic Lighting & Color`
+- **Source:** `x`
+- **Author:** ClipStudios.AI
+- **Language:** `it`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2132868566667907171.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132868566667907171.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Un video ravvicinato di un barista che versa latte vaporizzato per creare arte del latte.
+
+#### Prompt
+
+```text
+A close-up shot of a barista pouring steamed milk from a metal pitcher into a ceramic coffee cup, creating a white latte art heart pattern on top of rich brown espresso. The scene is set in a warm, sunlit cafe with a rustic wooden table. The camera remains static, focusing on the fluid motion of the pour and the gradual formation of the design.
+```
+
 <a id="category-3"></a>
 
 ### Camera Movement & One-Take (13)
@@ -1059,7 +1079,7 @@ A young woman wearing a red, white, and blue striped shirt lies relaxed inside a
 
 <a id="category-4"></a>
 
-### Stylized & Non-Real (27)
+### Stylized & Non-Real (29)
 
 ### No. 1: Biomechanical Soldier In Post-Apocalyptic Battle
 
@@ -1815,6 +1835,46 @@ Un video animato 2D di stile raffigura un giocatore di basket alla moda in abbig
 
 ```text
 A 2D animated video in the style of 90s hip-hop anime featuring a tall, dark-skinned basketball player with a solid black silhouette for skin, glowing red eyes, and a lit cigarette in his mouth, wearing a white and blue varsity jacket with 'America' written on the front, grey shorts, and colorful sneakers. The background is a solid textured blue with a basketball court floor and a basketball hoop. The camera dynamically moves between close-ups of the player spinning a basketball on his finger, dribbling with style, running across the court, and performing a powerful slam dunk, capturing the raw energy of urban street basketball.
+```
+
+### No. 28: Animazione zoom di una città low-poly al tramonto
+
+- **Category:** `Stylized & Non-Real`
+- **Source:** `x`
+- **Author:** Blum
+- **Language:** `it`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2132841052256240116.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132841052256240116.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Una vista isometrica di una città low-poly transita dolcemente fino al livello della strada, con auto e persone che si muovono al tramonto.
+
+#### Prompt
+
+```text
+A 3D isometric animation of a bustling low-poly city at sunset, with a smooth camera zoom-in transition from an overhead view down to street level, showing cars driving, pedestrians walking on sidewalks, and streetlights glowing against the warm gradient sky.
+```
+
+### No. 29: Animazione zoom di una città low-poly di notte
+
+- **Category:** `Stylized & Non-Real`
+- **Source:** `x`
+- **Author:** Blum
+- **Language:** `it`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2132841043481759876.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132841043481759876.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Una vista isometrica di una città low-poly di notte, con traffico animato e pedoni.
+
+#### Prompt
+
+```text
+A 3D isometric animation of a small city at night, featuring low-poly buildings, a central park with a fountain, cars driving on streets, and pedestrians walking, with smooth zoom-in camera movement.
 ```
 
 <a id="category-5"></a>
@@ -2612,7 +2672,7 @@ replace the apples with honeycomb blocks and change the background to be a honey
 
 <a id="category-7"></a>
 
-### Audio-Synced Dialogue (3)
+### Audio-Synced Dialogue (4)
 
 ### No. 1: Gym Conversation Between Two Friends
 
@@ -2682,6 +2742,26 @@ A video clip is edited to replace a male character's original dialogue with a ne
 
 ```text
 Edit the video, changing the male character's line to: "The deal is done. Now... we disappear."
+```
+
+### No. 4: Donna che canta del Natale sul pavimento
+
+- **Category:** `Audio-Synced Dialogue`
+- **Source:** `x`
+- **Author:** Claire Story Cinema
+- **Language:** `it`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2132692631335600401.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2132692631335600401.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Una giovane donna si lamenta del Natale senza regali.
+
+#### Prompt
+
+```text
+A young woman wearing a long-sleeved dress lying on the floor in a living room, hands behind her head, singing and complaining about Christmas without presents.
 ```
 
 <a id="category-8"></a>
@@ -3563,4 +3643,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-12-15.
+> This README is auto-generated. 2026-12-16.
