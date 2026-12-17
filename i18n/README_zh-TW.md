@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-131%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-136%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [瀏覽提示詞](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_zh-TW.md#all-prompts) | [提交提示詞](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [取得 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,21 +102,21 @@ Wan 3.0 是阿里通義萬相影片模型的最新一代。官方創作者手冊
 
 | 指標 | 數量 |
 |--------|-------|
-| 提示詞總數 | **131** |
+| 提示詞總數 | **136** |
 | 分類數 | **11** |
-| 預覽影片數 | **129** |
-| 最後更新 | **2026-12-16** |
+| 預覽影片數 | **134** |
+| 最後更新 | **2026-12-17** |
 
 <a id="browse-by-category"></a>
 
 ## 🏷️ 按分類瀏覽
 
 
-- [`角色表演`](#category-1): **15**
+- [`角色表演`](#category-1): **16**
 - [`光影與色彩`](#category-2): **15**
-- [`運鏡與一鏡到底`](#category-3): **13**
-- [`風格化與非真實`](#category-4): **29**
-- [`多鏡頭敘事`](#category-5): **19**
+- [`運鏡與一鏡到底`](#category-3): **14**
+- [`風格化與非真實`](#category-4): **30**
+- [`多鏡頭敘事`](#category-5): **21**
 - [`參考素材驅動`](#category-6): **14**
 - [`音畫同生與台詞`](#category-7): **4**
 - [`特效與轉場`](#category-8): **9**
@@ -131,7 +131,7 @@ Wan 3.0 是阿里通義萬相影片模型的最新一代。官方創作者手冊
 
 <a id="category-1"></a>
 
-### 角色表演 (15)
+### 角色表演 (16)
 
 ### No. 1: 畢業女孩的憂慮獨白
 
@@ -448,6 +448,26 @@ A middle-aged man with short grey hair and a blue button-down shirt stands behin
 
 ```text
 A close-up selfie video of a young woman with long brown hair, wearing a white knit top, sitting inside a car. The camera is handheld, slightly shaky, capturing her as she speaks directly to the camera with expressive hand gestures and a warm smile. Natural sunlight streams through the car window, illuminating her face. The background shows a blurred street scene.
+```
+
+### No. 16: 女子在昏暗房間中整理頭髮
+
+- **分類:** `角色表演`
+- **來源:** `x`
+- **作者:** Sophie
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2133278486777258016.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2133278486777258016.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一段特寫垂直影片，展示一位年輕女子在昏暗房間中用髮捲整理她的長棕髮。
+
+#### 提示詞
+
+```text
+A close-up vertical video of a young attractive woman with long brown hair, wearing a white zip-up hoodie over a red lace top, standing in a dimly lit room with a mirror reflection, applying hair products like serum and mousse, sectioning her hair, and curling it with large pink hair rollers, smiling and looking directly at the camera, with a smooth cinematic camera movement and natural lighting.
 ```
 
 <a id="category-2"></a>
@@ -771,7 +791,7 @@ A close-up shot of a barista pouring steamed milk from a metal pitcher into a ce
 
 <a id="category-3"></a>
 
-### 運鏡與一鏡到底 (13)
+### 運鏡與一鏡到底 (14)
 
 ### No. 1: 片場導演與小鮮肉的極限表情挑戰
 
@@ -1063,9 +1083,29 @@ Cinematic wide shot of a woman riding a giant winged white griffon soaring throu
 A young woman wearing a red, white, and blue striped shirt lies relaxed inside a red shopping cart being pushed down a sunlit street lined with tall palm trees, captured with a dynamic low-angle tracking shot as the cart speeds forward.
 ```
 
+### No. 14: 奇幻市集英雄戰鬥
+
+- **分類:** `運鏡與一鏡到底`
+- **來源:** `x`
+- **作者:** Jo Aiba
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2133140092147622022.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2133140092147622022.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個激烈的動作場景，牛仔在市場中與有翅膀的精靈和騎士戰鬥。
+
+#### 提示詞
+
+```text
+An action-packed video in fantasy setting. A group of heroes are fighting against each other in a city marketplace. A man in a cowboy hat dual-wields revolvers, fighting with an armored beast with a sword and a fairy with glowing wings. Dramatic combat, fast-paced action, dynamic camera movement, cinematic lighting, 4k, hyper-realistic.
+```
+
 <a id="category-4"></a>
 
-### 風格化與非真實 (29)
+### 風格化與非真實 (30)
 
 ### No. 1: 遺骸士兵的終末戰場
 
@@ -1870,9 +1910,29 @@ A 3D isometric animation of a bustling low-poly city at sunset, with a smooth ca
 A 3D isometric animation of a small city at night, featuring low-poly buildings, a central park with a fountain, cars driving on streets, and pedestrians walking, with smooth zoom-in camera movement.
 ```
 
+### No. 30: 貓在電影場景中按下編輯按鈕
+
+- **分類:** `風格化與非真實`
+- **來源:** `x`
+- **作者:** @AIDealsDaily
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2133385183252615480.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2133385183252615480.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一隻時尚的橘貓在電影場景中按下編輯按鈕，導致硬幣被吸入罐子中。
+
+#### 提示詞
+
+```text
+A cinematic shot of a cute orange cat wearing sunglasses and a black beret, sitting at a wooden desk on a film set, pressing a large red 'EDIT' button, causing coins to be sucked into a glass jar via a vacuum tube, with warm cinematic studio lighting and a playful mood
+```
+
 <a id="category-5"></a>
 
-### 多鏡頭敘事 (19)
+### 多鏡頭敘事 (21)
 
 ### No. 1: 少年夜探發光巨植
 
@@ -2332,6 +2392,46 @@ A 3D animated video featuring a fluffy pink cat dressed as Santa Claus, deliveri
 
 ```text
 A cinematic medium shot of a young 19th-century man in a burgundy vest and white shirt looking surprised, cutting to a young woman in a black Victorian dress speaking calmly in a grand, dimly lit parlor with a fireplace and classical paintings on the green walls.
+```
+
+### No. 20: 毛絨生物穿越多重景觀的冒險
+
+- **分類:** `多鏡頭敘事`
+- **來源:** `x`
+- **作者:** Normal
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2133363513716580765.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2133363513716580765.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一隻毛茸茸的生物在無縫的風格化冒險中穿越多樣超現實世界。
+
+#### 提示詞
+
+```text
+A cute, fluffy white plush creature with a smiling face walks down a cobblestone city street, jumping into puddles, swimming underwater, flying through space across planets and moons, digging through prehistoric fossil layers, running through a jungle with dinosaur skeletons, and transitioning through various dynamic art styles and landscapes, captured with smooth tracking shots and vibrant cinematic lighting.
+```
+
+### No. 21: 時尚女子在廢墟中的單色風格
+
+- **分類:** `多鏡頭敘事`
+- **來源:** `x`
+- **作者:** Marco
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/wan-3.0/x_2133328090013282741.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2133328090013282741.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一位留著雷鬼頭的時尚女子在高對比度的黑白時尚影片中走過古代廢墟。
+
+#### 提示詞
+
+```text
+A cinematic, black-and-white video of a stylish young woman with long dreadlocks walking down ancient, ruined stone stairs. She wears a fur coat and metallic boots. The scene is filled with subtle fog, and the ruins are decorated with graffiti. The camera captures her full body as she ascends, then cuts to her feet, and finally focuses on her profile and intense facial expressions. The style is edgy and moody, with high contrast monochrome visuals and digital camera interface overlays.
 ```
 
 <a id="category-6"></a>
@@ -3564,4 +3664,4 @@ npx tsc --noEmit
 
 > 所有提示詞僅用於學習、整理與檢索。如有內容需要移除，請提交 issue。
 
-> 此 README 為自動生成。 2026-12-16.
+> 此 README 為自動生成。 2026-12-17.

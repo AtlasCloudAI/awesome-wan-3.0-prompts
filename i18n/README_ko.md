@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-wan-3.0-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-131%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-136%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts)
 
 | [Browse prompts](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/blob/main/i18n/README_ko.md#all-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-wan-3.0-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-wan-3.0-prompts) |
 |---|---|---|---|
@@ -102,21 +102,21 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **131** |
+| Total Prompts | **136** |
 | Categories | **11** |
-| Preview Videos | **129** |
-| Last Updated | **2026-12-16** |
+| Preview Videos | **134** |
+| Last Updated | **2026-12-17** |
 
 <a id="browse-by-category"></a>
 
 ## 🏷️ Browse by Category
 
 
-- [`Character Performance`](#category-1): **15**
+- [`Character Performance`](#category-1): **16**
 - [`Cinematic Lighting & Color`](#category-2): **15**
-- [`Camera Movement & One-Take`](#category-3): **13**
-- [`Stylized & Non-Real`](#category-4): **29**
-- [`Multi-Shot Storytelling`](#category-5): **19**
+- [`Camera Movement & One-Take`](#category-3): **14**
+- [`Stylized & Non-Real`](#category-4): **30**
+- [`Multi-Shot Storytelling`](#category-5): **21**
 - [`Reference-Driven Generation`](#category-6): **14**
 - [`Audio-Synced Dialogue`](#category-7): **4**
 - [`VFX & Transitions`](#category-8): **9**
@@ -131,7 +131,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 <a id="category-1"></a>
 
-### Character Performance (15)
+### Character Performance (16)
 
 ### No. 1: Graduation Day Worry
 
@@ -450,6 +450,26 @@ A middle-aged man with short grey hair and a blue button-down shirt stands behin
 
 ```text
 A close-up selfie video of a young woman with long brown hair, wearing a white knit top, sitting inside a car. The camera is handheld, slightly shaky, capturing her as she speaks directly to the camera with expressive hand gestures and a warm smile. Natural sunlight streams through the car window, illuminating her face. The background shows a blurred street scene.
+```
+
+### No. 16: 어두운 방에서 머리를 스타일링하는 여성
+
+- **Category:** `Character Performance`
+- **Source:** `x`
+- **Author:** Sophie
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2133278486777258016.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2133278486777258016.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+어두운 방에서 롤러로 긴 갈색 머리를 스타일링하는 젊은 여성의 클로즈업 세로 비디오입니다.
+
+#### Prompt
+
+```text
+A close-up vertical video of a young attractive woman with long brown hair, wearing a white zip-up hoodie over a red lace top, standing in a dimly lit room with a mirror reflection, applying hair products like serum and mousse, sectioning her hair, and curling it with large pink hair rollers, smiling and looking directly at the camera, with a smooth cinematic camera movement and natural lighting.
 ```
 
 <a id="category-2"></a>
@@ -784,7 +804,7 @@ A close-up shot of a barista pouring steamed milk from a metal pitcher into a ce
 
 <a id="category-3"></a>
 
-### Camera Movement & One-Take (13)
+### Camera Movement & One-Take (14)
 
 ### No. 1: One-Take Actor's Emotional Rollercoaster In A Studio
 
@@ -1077,9 +1097,29 @@ Cinematic wide shot of a woman riding a giant winged white griffon soaring throu
 A young woman wearing a red, white, and blue striped shirt lies relaxed inside a red shopping cart being pushed down a sunlit street lined with tall palm trees, captured with a dynamic low-angle tracking shot as the cart speeds forward.
 ```
 
+### No. 14: 판타지 시장의 영웅 전투
+
+- **Category:** `Camera Movement & One-Take`
+- **Source:** `x`
+- **Author:** Jo Aiba
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2133140092147622022.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2133140092147622022.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+카우보이가 날개 달린 요정과 기사를 시장에서 상대하는 강렬한 액션 장면입니다.
+
+#### Prompt
+
+```text
+An action-packed video in fantasy setting. A group of heroes are fighting against each other in a city marketplace. A man in a cowboy hat dual-wields revolvers, fighting with an armored beast with a sword and a fairy with glowing wings. Dramatic combat, fast-paced action, dynamic camera movement, cinematic lighting, 4k, hyper-realistic.
+```
+
 <a id="category-4"></a>
 
-### Stylized & Non-Real (29)
+### Stylized & Non-Real (30)
 
 ### No. 1: Biomechanical Soldier In Post-Apocalyptic Battle
 
@@ -1877,9 +1917,29 @@ A 3D isometric animation of a bustling low-poly city at sunset, with a smooth ca
 A 3D isometric animation of a small city at night, featuring low-poly buildings, a central park with a fountain, cars driving on streets, and pedestrians walking, with smooth zoom-in camera movement.
 ```
 
+### No. 30: 영화 세트장에서 편집 버튼을 누르는 고양이
+
+- **Category:** `Stylized & Non-Real`
+- **Source:** `x`
+- **Author:** @AIDealsDaily
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2133385183252615480.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2133385183252615480.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+스타일리시한 주황색 고양이가 영화 세트장에서 편집 버튼을 누르자, 동전이 병으로 빨려 들어갑니다.
+
+#### Prompt
+
+```text
+A cinematic shot of a cute orange cat wearing sunglasses and a black beret, sitting at a wooden desk on a film set, pressing a large red 'EDIT' button, causing coins to be sucked into a glass jar via a vacuum tube, with warm cinematic studio lighting and a playful mood
+```
+
 <a id="category-5"></a>
 
-### Multi-Shot Storytelling (19)
+### Multi-Shot Storytelling (21)
 
 ### No. 1: Night Lake Encounter With Giant Transparent Plant
 
@@ -2366,6 +2426,46 @@ A 3D animated video featuring a fluffy pink cat dressed as Santa Claus, deliveri
 
 ```text
 A cinematic medium shot of a young 19th-century man in a burgundy vest and white shirt looking surprised, cutting to a young woman in a black Victorian dress speaking calmly in a grand, dimly lit parlor with a fireplace and classical paintings on the green walls.
+```
+
+### No. 20: 다양한 풍경을 통과하는 푹신한 생물의 모험
+
+- **Category:** `Multi-Shot Storytelling`
+- **Source:** `x`
+- **Author:** Normal
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2133363513716580765.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2133363513716580765.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+푹신한 생물이 매끄러운 스타일리시한 모험 속에서 다양한 초현실적인 세계를 여행합니다.
+
+#### Prompt
+
+```text
+A cute, fluffy white plush creature with a smiling face walks down a cobblestone city street, jumping into puddles, swimming underwater, flying through space across planets and moons, digging through prehistoric fossil layers, running through a jungle with dinosaur skeletons, and transitioning through various dynamic art styles and landscapes, captured with smooth tracking shots and vibrant cinematic lighting.
+```
+
+### No. 21: 모노크롬 스타일의 스타일리시한 여성이 폐허에서
+
+- **Category:** `Multi-Shot Storytelling`
+- **Source:** `x`
+- **Author:** Marco
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/wan-3.0/x_2133328090013282741.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/wan-3.0/x_2133328090013282741.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+드레드락을 한 스타일리시한 여성이 고대비 흑백 패션 비디오에서 고대 폐허를 걸어다닙니다.
+
+#### Prompt
+
+```text
+A cinematic, black-and-white video of a stylish young woman with long dreadlocks walking down ancient, ruined stone stairs. She wears a fur coat and metallic boots. The scene is filled with subtle fog, and the ruins are decorated with graffiti. The camera captures her full body as she ascends, then cuts to her feet, and finally focuses on her profile and intense facial expressions. The style is edgy and moody, with high contrast monochrome visuals and digital camera interface overlays.
 ```
 
 <a id="category-6"></a>
@@ -3643,4 +3743,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-12-16.
+> This README is auto-generated. 2026-12-17.

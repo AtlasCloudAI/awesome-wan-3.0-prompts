@@ -2913,5 +2913,145 @@
       "images": [],
       "video": "media/wan-3.0/x_2132692631335600401.mp4"
     }
+  },
+  {
+    "id": "x_2133385183252615480",
+    "sort_order": 181,
+    "title": "แมวกดปุ่มแก้ไขบนฉากถ่ายทำ",
+    "description": "แมวส้มสไตล์ดีกดปุ่มแก้ไขบนฉากถ่ายทำ ทำให้เหรียญถูกดูดเข้าไปในขวด",
+    "prompt": "A cinematic shot of a cute orange cat wearing sunglasses and a black beret, sitting at a wooden desk on a film set, pressing a large red 'EDIT' button, causing coins to be sucked into a glass jar via a vacuum tube, with warm cinematic studio lighting and a playful mood",
+    "category": "Stylized & Non-Real",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2133385183252615480.mp4",
+    "author_name": "@AIDealsDaily",
+    "source_platform": "x",
+    "source_link": "https://x.com/AIDealsDaily/status/2133385183252615480",
+    "language": "th",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2133385183252615480",
+      "x_author_handle": "AIDealsDaily",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Stylized & Non-Real"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2133385183252615480.mp4"
+    }
+  },
+  {
+    "id": "x_2133363513716580765",
+    "sort_order": 184,
+    "title": "การผจญภัยของสิ่งมีชีวิตนุ่มนิ่มผ่านภูมิประเทศหลากหลาย",
+    "description": "สิ่งมีชีวิตปุกปุยเดินทางผ่านโลกเหนือจริงที่หลากหลายในการผจญภัยที่มีสไตล์ไร้รอยต่อ",
+    "prompt": "A cute, fluffy white plush creature with a smiling face walks down a cobblestone city street, jumping into puddles, swimming underwater, flying through space across planets and moons, digging through prehistoric fossil layers, running through a jungle with dinosaur skeletons, and transitioning through various dynamic art styles and landscapes, captured with smooth tracking shots and vibrant cinematic lighting.",
+    "category": "Multi-Shot Storytelling",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2133363513716580765.mp4",
+    "author_name": "Normal",
+    "source_platform": "x",
+    "source_link": "https://x.com/0xnormal_/status/2133363513716580765",
+    "language": "th",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2133363513716580765",
+      "x_author_handle": "0xnormal_",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Multi-Shot Storytelling"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2133363513716580765.mp4"
+    }
+  },
+  {
+    "id": "x_2133328090013282741",
+    "sort_order": 186,
+    "title": "ผู้หญิงสไตล์ดีในซากปรักหักพังด้วยสไตล์โมโนโครม",
+    "description": "ผู้หญิงสไตล์ดีที่มีผมเดรดล็อกเดินผ่านซากโบราณในวิดีโอแฟชั่นขาวดำคอนทราสต์สูง",
+    "prompt": "A cinematic, black-and-white video of a stylish young woman with long dreadlocks walking down ancient, ruined stone stairs. She wears a fur coat and metallic boots. The scene is filled with subtle fog, and the ruins are decorated with graffiti. The camera captures her full body as she ascends, then cuts to her feet, and finally focuses on her profile and intense facial expressions. The style is edgy and moody, with high contrast monochrome visuals and digital camera interface overlays.",
+    "category": "Multi-Shot Storytelling",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2133328090013282741.mp4",
+    "author_name": "Marco",
+    "source_platform": "x",
+    "source_link": "https://x.com/ai_artworkgen/status/2133328090013282741",
+    "language": "th",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2133328090013282741",
+      "x_author_handle": "ai_artworkgen",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Multi-Shot Storytelling"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2133328090013282741.mp4"
+    }
+  },
+  {
+    "id": "x_2133278486777258016",
+    "sort_order": 188,
+    "title": "ผู้หญิงจัดแต่งผมในห้องแสงสลัว",
+    "description": "วิดีโอแนวตั้งระยะใกล้ของหญิงสาวจัดแต่งผมยาวสีน้ำตาลด้วยโรลเลอร์ในห้องแสงสลัว",
+    "prompt": "A close-up vertical video of a young attractive woman with long brown hair, wearing a white zip-up hoodie over a red lace top, standing in a dimly lit room with a mirror reflection, applying hair products like serum and mousse, sectioning her hair, and curling it with large pink hair rollers, smiling and looking directly at the camera, with a smooth cinematic camera movement and natural lighting.",
+    "category": "Character Performance",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2133278486777258016.mp4",
+    "author_name": "Sophie",
+    "source_platform": "x",
+    "source_link": "https://x.com/SophieNavarrett/status/2133278486777258016",
+    "language": "th",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2133278486777258016",
+      "x_author_handle": "SophieNavarrett",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Character Performance"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2133278486777258016.mp4"
+    }
+  },
+  {
+    "id": "x_2133140092147622022",
+    "sort_order": 191,
+    "title": "การต่อสู้ของฮีโร่ในตลาดแฟนตาซี",
+    "description": "ฉากแอ็กชันเข้มข้นที่คาวบอยต่อสู้กับนางฟ้ามีปีกและอัศวินในตลาด",
+    "prompt": "An action-packed video in fantasy setting. A group of heroes are fighting against each other in a city marketplace. A man in a cowboy hat dual-wields revolvers, fighting with an armored beast with a sword and a fairy with glowing wings. Dramatic combat, fast-paced action, dynamic camera movement, cinematic lighting, 4k, hyper-realistic.",
+    "category": "Camera Movement & One-Take",
+    "video_url": "https://static.atlascloud.ai/prompt/wan-3.0/x_2133140092147622022.mp4",
+    "author_name": "Jo Aiba",
+    "source_platform": "x",
+    "source_link": "https://x.com/aibabbler/status/2133140092147622022",
+    "language": "th",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2133140092147622022",
+      "x_author_handle": "aibabbler",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "reverse_engineered": true,
+    "prompt_categories": [
+      "Camera Movement & One-Take"
+    ],
+    "local_media": {
+      "images": [],
+      "video": "media/wan-3.0/x_2133140092147622022.mp4"
+    }
   }
 ]
