@@ -3733,6 +3733,8 @@ npx tsc --noEmit
 - [Atlas CLI](https://github.com/AtlasCloudAI/cli)
 - [Atlas Cloud model catalog](https://www.atlascloud.ai/models?utm_source=github&utm_campaign=awesome-wan-3.0-prompts)
 - [Discord](https://discord.gg/MWmMr4q9es)
+- [ComfyUI-vflow-prompts](https://github.com/hao11703/ComfyUI-vflow-prompts) — MIT ComfyUI custom nodes (`comfy node install comfyui-vflow-prompts`) + 6 downloadable Wan 3.0 (`4n+1`) & LTX-2.5 (`8n+1`) legal-frame workflows with prompt linter and live library from [vflow.live/prompts/happy-wan/](https://vflow.live/prompts/happy-wan/).
+
 
 <a id="license"></a>
 
