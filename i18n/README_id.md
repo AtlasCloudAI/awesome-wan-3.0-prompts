@@ -105,7 +105,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 | Total Prompts | **136** |
 | Categories | **11** |
 | Preview Videos | **134** |
-| Last Updated | **2027-01-01** |
+| Last Updated | **2027-01-02** |
 
 <a id="browse-by-category"></a>
 
@@ -3743,4 +3743,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2027-01-01.
+> This README is auto-generated. 2027-01-02.
